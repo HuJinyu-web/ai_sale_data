@@ -1,0 +1,18 @@
+{
+  "key": "8601b721a45209b3885a4e3bd4629516a0d6df34",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞且预计送达已过，客服发起承运商调查并退款加急运费、开启丢件索赔。",
+    "suggested_answer": "I'm sorry your package is delayed. I've opened a carrier investigation for your tracking number and refunded the expedited shipping fee. If there is no movement within 48 hours, I can arrange a free replacement or a full refund—just let me know which you prefer. Thank you for your patience.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, handled with a carrier investigation and refund."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "ffeeaa1d6c1f3c3df5fd9c2491f7c89b73744a7f",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质是否适合敏感肌及洗涤方式，客服回复了尺寸和颜色，未回答材质与洗涤问题。",
+    "suggested_answer": "Thank you for reaching out. I’m sorry our previous reply didn’t address your questions. Could you confirm the exact product title or SKU so I can verify the fabric content? For sensitive skin, we recommend checking the material label before purchase. Once confirmed, I can also share the care instructions, including whether machine washing and low tumble drying are suitable. I’ll make sure you get accurate details before you decide.",
+    "rationale": "Buyer asks about fabric material and care for sensitive skin, but agent replies off-topic, leaving the product consultation unresolved."
+  }
+}

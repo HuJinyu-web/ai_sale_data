@@ -1,0 +1,20 @@
+{
+  "key": "0070c80abad5f7ee50906ba2f7eee7dc178d7666",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因尺码错误要求取消订单，客服确认未发货并已取消退款，买家追问拒收后果。",
+    "suggested_answer": "Your order has been cancelled and the refund is on its way, typically posting within 3–5 business days. If a package is ever delivered after cancellation, you may refuse delivery at no cost, and it will be returned to us for a refund. No further action is needed on your side. Please let us know if you have any other questions.",
+    "rationale": "Buyer's primary request is cancelling an order due to wrong size, which the agent resolved before fulfillment."
+  }
+}

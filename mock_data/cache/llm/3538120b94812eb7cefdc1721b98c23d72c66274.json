@@ -1,0 +1,18 @@
+{
+  "key": "3538120b94812eb7cefdc1721b98c23d72c66274",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，客服致歉并安排优先补发，同时提供退款选项。",
+    "suggested_answer": "I'm very sorry your curtain panel arrived with only six grommets and a crooked hem. That is not the quality we expect. I've arranged a replacement with priority handling, and you may keep the original item. If you would prefer a refund instead, just reply and I'll process it right away. Thank you for letting us make this right.",
+    "rationale": "Buyer reports missing grommets and crooked hem, which is a product defect, and the agent offers replacement or refund."
+  }
+}

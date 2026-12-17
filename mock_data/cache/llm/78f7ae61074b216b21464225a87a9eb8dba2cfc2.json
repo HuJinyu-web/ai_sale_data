@@ -1,0 +1,18 @@
+{
+  "key": "78f7ae61074b216b21464225a87a9eb8dba2cfc2",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单显示已送达但未收到包裹，客服核查物流并升级承运商追踪，承诺次日无更新则免费补发，买家表示接受。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:39C996E2] and see it is marked delivered, but I understand nothing was left at your door. I have opened a trace with the carrier and escalated the case. If the tracking does not update by tomorrow, we will arrange a free replacement for you—no further action is needed on your part. I will follow up with you within 24 hours with an update.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks the agent to check with the carrier, which is a clear order tracking issue."
+  }
+}

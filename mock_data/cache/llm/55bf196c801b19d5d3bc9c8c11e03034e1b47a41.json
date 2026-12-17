@@ -1,0 +1,18 @@
+{
+  "key": "55bf196c801b19d5d3bc9c8c11e03034e1b47a41",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞多日，客服已开查并安排补发，等待后续追踪。",
+    "suggested_answer": "Thank you for your patience. I've confirmed your order is in transit with the carrier, and a trace has been opened with the regional hub. Because the tracking has not updated for several days, we have arranged a replacement shipment with priority handling at no additional cost to you. You will receive a new tracking number by email once it ships. I will also follow up within 24 hours with any carrier update. Please let us know if you need anything else in the meantime.",
+    "rationale": "Buyer's primary concern is stalled shipment tracking, and the agent responded with a trace and replacement plan."
+  }
+}

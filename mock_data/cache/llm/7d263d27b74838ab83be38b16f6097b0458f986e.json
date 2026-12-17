@@ -1,0 +1,21 @@
+{
+  "key": "7d263d27b74838ab83be38b16f6097b0458f986e",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单显示已送达但未收到包裹，要求联系承运商核查；客服确认在途并开查，后因延误退还加急运费并启动丢件索赔。",
+    "suggested_answer": "Hi, thank you for your patience. I've confirmed with the carrier that the parcel has not been delivered and opened a lost-parcel claim. I've also refunded the expedited shipping fee to your original payment method. If you would prefer a reshipment instead of a refund for the item, just reply and I'll arrange it right away. We'll keep you updated on the claim status.",
+    "rationale": "Buyer's primary issue is a delivered-but-missing parcel, handled with carrier trace, shipping-fee refund, and lost-parcel claim."
+  }
+}

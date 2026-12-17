@@ -1,0 +1,18 @@
+{
+  "key": "3279b9f0426901eb72cb9cce3ff9c86b903998c4",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.62,
+    "summary": "买家给出五星好评并复购窗帘，客服回复却提及床单适配问题并免费补发深口袋版本，内容与评价不匹配。",
+    "suggested_answer": "Thank you so much for the 5-star review and for ordering a second pair! We're glad the blackout curtains block the light well and that the grommets feel sturdy. If you ever have questions about fit, care, or sizing on any HomeLoom item, please reach out and we'll be happy to help.",
+    "rationale": "The buyer posted a positive product review, so the segment is a review/complaint-review type, though the agent reply is off-topic and lowers reusability."
+  }
+}

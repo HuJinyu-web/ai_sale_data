@@ -1,0 +1,18 @@
+{
+  "key": "1edca23c3e645c8366792014e9643f3e677ed5ea",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家询问订单物流停滞，客服已核查并开启承运商追踪，承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:CFAA00F0] and it is currently in transit with the carrier; the last scan was at the regional hub. I have opened a trace with the carrier and will follow up with you within 24 hours with an update. If you have any further questions in the meantime, please let me know.",
+    "rationale": "Buyer asks about stalled tracking for a specific order, and the agent provides a concrete trace action."
+  }
+}

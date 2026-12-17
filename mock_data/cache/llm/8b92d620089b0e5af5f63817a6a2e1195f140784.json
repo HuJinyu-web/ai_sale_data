@@ -1,0 +1,19 @@
+{
+  "key": "8b92d620089b0e5af5f63817a6a2e1195f140784",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服称包裹在派送站并已退款加急运费、开启丢件索赔。",
+    "suggested_answer": "Thank you for reaching out. I understand your concern about the tracking not updating. I can confirm your parcel is currently at the local delivery station and should be out for delivery soon. I have also refunded the expedited shipping fee and opened a lost-parcel claim as a precaution. I will continue monitoring the shipment and notify you as soon as there is any movement. If you would prefer a reshipment instead, please reply and I will arrange it.",
+    "rationale": "Buyer primarily asks about stalled tracking, and the agent provides a concrete status update plus refund/claim actions."
+  }
+}

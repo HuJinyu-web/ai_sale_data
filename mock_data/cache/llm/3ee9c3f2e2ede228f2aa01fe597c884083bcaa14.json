@@ -1,0 +1,20 @@
+{
+  "key": "3ee9c3f2e2ede228f2aa01fe597c884083bcaa14",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.72,
+    "summary": "买家因别处更便宜想取消商品，客服却回复已将订单改为两套并会补扣费用，答非所问。",
+    "suggested_answer": "Thank you for reaching out. I understand you'd like to cancel the item because you found it at a lower price elsewhere. I'm sorry for the confusion in our previous reply. Please confirm whether you want the item removed from your order, and I'll check the order status and advise on the available cancellation options. If the order has already shipped, I'll walk you through the return process instead.",
+    "rationale": "Buyer requests cancellation due to a cheaper price elsewhere, but the agent's reply about updating to two sets does not address the request."
+  }
+}

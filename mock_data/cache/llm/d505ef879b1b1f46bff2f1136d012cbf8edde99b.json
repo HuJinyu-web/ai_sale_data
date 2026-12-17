@@ -1,0 +1,22 @@
+{
+  "key": "d505ef879b1b1f46bff2f1136d012cbf8edde99b",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [
+      "quality_issue",
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.72,
+    "summary": "买家因面料与宣传不符向亚马逊举报，客服已升级并承诺全额退款加免费换货。",
+    "suggested_answer": "Thank you for bringing this to our attention. We take product accuracy seriously and have escalated your report to our compliance team for review. To make this right, we can offer a full refund and a replacement at no cost. Please confirm if you would like us to proceed, and we will follow up with the next steps shortly.",
+    "rationale": "Buyer reports the listing to Amazon over advertised fabric mismatch, which is a compliance/advertising accuracy issue rather than a standard return."
+  }
+}

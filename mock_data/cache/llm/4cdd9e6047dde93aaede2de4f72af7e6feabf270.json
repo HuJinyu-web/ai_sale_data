@@ -1,0 +1,16 @@
+{
+  "key": "4cdd9e6047dde93aaede2de4f72af7e6feabf270",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家咨询窗帘是否含枕套及灰色床头板配色推荐，客服回复了窗帘规格并推荐象牙色。",
+    "suggested_answer": "Thanks for reaching out! Our duvet covers include matching pillow shams, and the curtain panels are sold as a pair (52 x 96 inches each) with eight grommets for rods up to 1.6 inches; the rod is not included. For a grey headboard, Ivory is a warm, versatile choice that pairs nicely. I'd be happy to send color swatch photos if that helps you decide.",
+    "rationale": "Buyer asks product details and color advice; agent answers with specs and a recommendation, though the first reply addresses curtains rather than the duvet cover question."
+  }
+}

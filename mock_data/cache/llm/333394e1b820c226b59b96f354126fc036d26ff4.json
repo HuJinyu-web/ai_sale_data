@@ -1,0 +1,18 @@
+{
+  "key": "333394e1b820c226b59b96f354126fc036d26ff4",
+  "payload": {
+    "scenario": "other",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 2,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.55,
+    "summary": "买家在评价渠道留下邮箱要求联系处理，但未说明具体问题，无法归类到明确场景。",
+    "suggested_answer": "Thank you for reaching out. To help you quickly, please share the details of the issue here in the Amazon messaging system rather than by email, so we can review your order and resolve it for you. If your request relates to a recent purchase, please include the order ID and a brief description of what you need. We will follow up as soon as we have that information.",
+    "rationale": "Buyer only asks for email contact without stating a concrete issue, so the scenario is ambiguous and the segment is low-value for training."
+  }
+}

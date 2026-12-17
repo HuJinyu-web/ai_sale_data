@@ -1,0 +1,16 @@
+{
+  "key": "a0cceed657048193de28c8a135ff199e14c314fe",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.98,
+    "summary": "买家询问床品材质是否适合敏感肌，客服说明为100%长绒棉并附认证信息。",
+    "suggested_answer": "Thank you for reaching out. The {sku_title} is made of 100% long-staple cotton with a 400 thread count. It is OEKO-TEX certified, which means it has been tested for harmful substances and is suitable for sensitive skin. The fabric also becomes softer with each wash. If you have any other questions, please let us know.",
+    "rationale": "Buyer asks about product material for sensitive skin and agent gives a clear, policy-compliant answer."
+  }
+}

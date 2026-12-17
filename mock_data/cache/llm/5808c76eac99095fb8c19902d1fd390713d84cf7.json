@@ -1,0 +1,18 @@
+{
+  "key": "5808c76eac99095fb8c19902d1fd390713d84cf7",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因物流轨迹停滞多日而担忧，客服已发起承运商调查、退还加急运费并开启丢件索赔，等待后续处理。",
+    "suggested_answer": "I'm sorry your package still hasn't moved. I've opened a lost-parcel claim with the carrier and refunded your expedited shipping fee. If there is no tracking update within 48 hours, I can ship a replacement at no cost—just reply here and I'll arrange it right away.",
+    "rationale": "Buyer asks about stalled tracking and agent handles carrier investigation and lost-parcel claim, clearly order tracking."
+  }
+}

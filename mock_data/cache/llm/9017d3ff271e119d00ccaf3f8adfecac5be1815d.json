@@ -1,0 +1,18 @@
+{
+  "key": "9017d3ff271e119d00ccaf3f8adfecac5be1815d",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询床品材质是否适合敏感肌及颜色搭配，客服未直接回答材质问题但提供了尺寸和护理建议，买家表示理解。",
+    "suggested_answer": "Thank you for reaching out. This bedding set is made of microfiber, which is soft and gentle for sensitive skin. For a grey headboard, we recommend light grey, white, or navy for a balanced look. If you'd like, you can share a room photo and we can suggest a color. We're also happy to send the care guide.",
+    "rationale": "Buyer asks about material suitability and color recommendation, which is a product consultation; agent partially answered and buyer accepted."
+  }
+}

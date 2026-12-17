@@ -1,0 +1,16 @@
+{
+  "key": "a214d84bb79e28643ca5f1612ccc08c00231bdc0",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.98,
+    "summary": "买家咨询被套套装是否含枕套及洗涤烘干方式，客服明确答复。",
+    "suggested_answer": "Yes, the set includes one duvet cover and two pillow shams (one sham for Twin size). The decorative pillows shown in lifestyle photos are styling props only. It is pre-shrunk, machine washable cold, and can be tumble dried on low; shrinkage is under 3%.",
+    "rationale": "Buyer asks product details about included shams and care instructions, and agent gives clear, policy-compliant answers."
+  }
+}

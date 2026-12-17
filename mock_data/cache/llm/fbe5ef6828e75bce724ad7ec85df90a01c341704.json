@@ -1,0 +1,20 @@
+{
+  "key": "fbe5ef6828e75bce724ad7ec85df90a01c341704",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，要求退款，客服已批准退款并承担退货运费。",
+    "suggested_answer": "I'm very sorry the curtain arrived with missing grommets and a crooked hem. I've approved your refund today, and return shipping is on us. Please keep the item for now; no need to send it back unless you prefer. I've also logged this for our quality team so it doesn't happen again. Thank you for letting us know.",
+    "rationale": "Buyer reports a manufacturing defect (missing grommets, crooked hem), which is a quality issue even though a refund was requested."
+  }
+}

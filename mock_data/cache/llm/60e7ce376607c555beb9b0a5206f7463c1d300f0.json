@@ -1,0 +1,20 @@
+{
+  "key": "60e7ce376607c555beb9b0a5206f7463c1d300f0",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "complaint_review"
+    ],
+    "sentiment": "negative",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 4,
+    "flags": [
+      "complaint_risk"
+    ],
+    "confidence": 0.82,
+    "summary": "买家留1星评价，称冷水洗一次后被套不均匀褪色，并认为商品图片有误导性。",
+    "suggested_answer": "Thank you for sharing your experience. We're sorry the duvet cover faded unevenly after a cold wash, and that the listing photos did not meet your expectations. Please reach out to us through your Amazon order so we can review the issue and discuss the available options under our return policy. We also appreciate your feedback on the product images and will share it with our team.",
+    "rationale": "The buyer reports uneven fading after washing, which is a product quality defect rather than a return or logistics issue."
+  }
+}

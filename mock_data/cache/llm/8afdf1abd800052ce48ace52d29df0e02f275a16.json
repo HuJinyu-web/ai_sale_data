@@ -1,0 +1,18 @@
+{
+  "key": "8afdf1abd800052ce48ace52d29df0e02f275a16",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家申请将商品换为King尺寸并询问退货流程，客服确认在30天窗口内并已发放预付退货标签。",
+    "suggested_answer": "Thanks for reaching out. Since your order is within our 30-day return window, I've placed a prepaid return label in your account under Your Orders. Once the return is scanned by the carrier, your refund will post within 3–5 business days. To exchange for a King size, you can place a new order for the King size at your convenience, or let us know if you'd like help with that.",
+    "rationale": "Buyer asks about exchange/return process and agent gives a clear policy-compliant resolution with label and refund timeline."
+  }
+}

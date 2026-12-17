@@ -1,0 +1,18 @@
+{
+  "key": "67ca03b29bdf1592066b20010059770cc2fadb17",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单显示已送达但未收到包裹，客服已向承运商发起追踪并承诺次日无更新则免费补发。",
+    "suggested_answer": "Hi, thank you for your patience. I've confirmed your order is still with the carrier and opened a trace on your behalf. I've also escalated the case and flagged your account for a free replacement if the tracking does not update by tomorrow. No further action is needed from you — I'll follow up with an update within 24 hours.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks the agent to check with the carrier, which is a clear order-tracking issue."
+  }
+}

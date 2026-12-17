@@ -1,0 +1,20 @@
+{
+  "key": "4f78a8a9a0a4a52fa786237e0528ec07d3d16143",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因颜色与图片不符申请退款，客服主动提供免费换货及预付退货标签。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry the color appears darker than expected. I can arrange a replacement in the King size and send you a prepaid return label for the original item at no extra charge. If you would prefer a refund instead, please let me know and I'll be happy to process that for you.",
+    "rationale": "Buyer requests a refund due to color mismatch, which is a return/refund matter with a secondary quality concern; agent resolves with an exchange."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "63bcbc14f1b3c5d8dd1c6fb8381629c990477713",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码错误申请退货，客服确认退货已入库并已退款。",
+    "suggested_answer": "Thank you for reaching out. I've checked order A8E734F2 and can confirm your return has been received at our facility. Your refund has been released to your original payment method and should appear within 3–5 business days, depending on your bank. If you don't see it after that window, please reply here and we'll be glad to look into it further. We appreciate your patience and hope to serve you again.",
+    "rationale": "Buyer requests a return for wrong size and agent confirms receipt and refund, so the segment is a resolved return_refund case."
+  }
+}

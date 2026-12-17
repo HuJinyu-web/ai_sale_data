@@ -1,0 +1,18 @@
+{
+  "key": "9395bc7ee31ca8273eb7c0164a1261afbe97c3e8",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家称两周前已退货但未收到退款，客服回复退款时效并提及换货与预付标签，但未确认退货状态。",
+    "suggested_answer": "Thank you for your patience. I can see you returned the item and are waiting on your refund. Refunds typically post within 3–5 business days after we receive the return, and some banks may take up to 10 business days. I’ll check the return status for order [ORDER:05327832] and follow up. If the refund has not posted by day 10, please reply here and I’ll escalate. Regarding the label, I can email it to the address on file; a printer-free QR code option may also be available.",
+    "rationale": "Buyer's main issue is a missing refund after return, which maps to return_refund; the agent reply is partially relevant but does not confirm the return/refund status."
+  }
+}

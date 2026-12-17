@@ -1,0 +1,18 @@
+{
+  "key": "f38b331988384bb9e2466302a5a414bbfbfb92ec",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家反映捆绑商品显示20%折扣但购物车仅应用10%，客服解释价格匹配和优惠券叠加规则。",
+    "suggested_answer": "Thank you for reaching out. I understand the bundle shows 20% off but the cart applies only 10%. Our on-page coupons cannot be combined with Subscribe & Save, but the subscription already saves 5% on every delivery. If you believe the price dropped on our own listing, please share your order ID and we will review a price match within our 14-day policy. We cannot guarantee additional discounts beyond the listed promotions.",
+    "rationale": "Buyer asks about a discount discrepancy, which is a pricing/promotion issue; agent explains coupon stacking and price match policy."
+  }
+}

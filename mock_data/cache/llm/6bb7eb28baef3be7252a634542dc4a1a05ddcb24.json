@@ -1,0 +1,21 @@
+{
+  "key": "6bb7eb28baef3be7252a634542dc4a1a05ddcb24",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞多日，已付加急运费，客服已开查并安排补发。",
+    "suggested_answer": "I'm sorry for the continued delay and the frustration with the expedited shipping you paid for. I've escalated the carrier trace and confirmed your replacement is scheduled to ship today with priority handling. You'll receive tracking by email as soon as it's available. I'll also follow up within 24 hours to make sure the shipment is moving. If there's anything else I can do in the meantime, please let me know.",
+    "rationale": "Buyer's primary issue is stalled tracking on an order, with a secondary mention of paid expedited shipping."
+  }
+}

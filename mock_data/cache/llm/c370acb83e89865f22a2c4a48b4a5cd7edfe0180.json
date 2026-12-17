@@ -1,0 +1,16 @@
+{
+  "key": "c370acb83e89865f22a2c4a48b4a5cd7edfe0180",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问商品是否有优惠券并提到上周价格更低，客服说明当前页面优惠券为九折且不可叠加。",
+    "suggested_answer": "Thanks for reaching out. The current offer on this item is a 10% off on-page coupon, and it cannot be combined with other discounts. I'm unable to adjust the price to match a previous week's promotion, but I can notify you if the price changes again. Please let me know if you have any other questions.",
+    "rationale": "Buyer asks about a coupon and prior lower price; agent gives a clear, policy-compliant promotion answer."
+  }
+}

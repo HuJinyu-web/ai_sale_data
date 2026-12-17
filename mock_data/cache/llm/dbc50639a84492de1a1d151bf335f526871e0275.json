@@ -1,0 +1,23 @@
+{
+  "key": "dbc50639a84492de1a1d151bf335f526871e0275",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk",
+      "escalate"
+    ],
+    "confidence": 0.86,
+    "summary": "买家因未获解决威胁联系律师，客服升级主管并承诺全额退款加免费换货，买家提供邮箱要求发送确认。",
+    "suggested_answer": "Thank you for your patience. I understand how frustrating this has been, and I want to make sure it is fully resolved for you. I have escalated your case to a supervisor and our compliance team. As discussed, we will process a full refund and send a replacement at no cost. A confirmation has been sent to the email address you provided, and a supervisor will review the full thread and follow up with you today. Please let us know if you need anything else in the meantime.",
+    "rationale": "Buyer threatens legal action over an unresolved order issue, making complaint_review the primary scenario with high urgency and legal risk."
+  }
+}

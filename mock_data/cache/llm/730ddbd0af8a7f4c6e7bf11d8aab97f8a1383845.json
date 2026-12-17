@@ -1,0 +1,23 @@
+{
+  "key": "730ddbd0af8a7f4c6e7bf11d8aab97f8a1383845",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk",
+      "escalate"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因问题未解决威胁联系律师，客服已全额退款并承诺主管跟进。",
+    "suggested_answer": "I understand your frustration, and I'm sorry for the trouble with your order. I've processed a full refund and removed the shipping charge. I've also flagged the listing for a description audit, and a supervisor will follow up with you within 24 hours. You'll receive a confirmation email shortly. Thank you for your patience while we review this.",
+    "rationale": "Buyer threatens legal action over an unresolved issue, making complaint_review the primary scenario with high urgency and legal risk."
+  }
+}

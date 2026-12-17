@@ -1,0 +1,18 @@
+{
+  "key": "fb9f77e9c335fec26a5e8fc59590f5dac96cc7ae",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家退货两周仍未收到退款，客服确认在退货窗口内并已发放预付退货标签，同时提供了无打印机时的二维码退货选项。",
+    "suggested_answer": "I'm sorry your refund hasn't posted yet. Your return is within the 30-day window, and a prepaid return label is available in Your Orders. Once the carrier scans the package, the refund is issued within 3–5 business days. If you don't have a printer, select the QR code option on the return page and show the code at your nearest UPS location. If the tracking shows the item was already scanned, please reply with the return tracking number so we can check the refund status for you.",
+    "rationale": "Buyer asks about a missing refund after returning an item, which is a return/refund matter, and the agent provides clear policy-compliant guidance."
+  }
+}

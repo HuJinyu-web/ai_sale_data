@@ -1,0 +1,18 @@
+{
+  "key": "6a70db8357693634177d310b1e273e82be4dc5d8",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家订单物流停滞且预计送达已过，询问包裹位置并要求若丢失则补发；客服已发起承运商追踪并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Hi, thanks for reaching out. I checked order [ORDER:83CA409D]: it is in transit with the carrier, and the last scan was at the regional hub. I've opened a trace with the carrier and will update you within 24 hours. If the tracking does not update by tomorrow, I've flagged your order for a free replacement so you can still receive it in time for the weekend. No action is needed from you right now.",
+    "rationale": "Buyer asks about a stalled shipment and possible replacement; agent gives a concrete trace and replacement plan, so scenario is order_tracking."
+  }
+}

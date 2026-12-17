@@ -1,0 +1,18 @@
+{
+  "key": "ff10ac1af66867e45cd292f4d56aa31bd710e589",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流长期停留在“标签已创建”，因周六前需使用而催促；客服发起承运商调查、退还加急运费并开启丢件索赔，买家表示接受。",
+    "suggested_answer": "I'm sorry your order still shows only 'label created' and that it hasn't arrived in time for Saturday. I've opened a carrier investigation and a lost-parcel claim for your shipment. I've also refunded the expedited shipping fee you paid. If you'd prefer a replacement shipment instead of waiting on the claim, just reply and I'll arrange it right away. Thank you for your patience.",
+    "rationale": "Buyer's core issue is stalled shipment tracking with a deadline, and the agent resolved it with a carrier investigation, shipping-fee refund, and lost-parcel claim."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "2edaded8f69e9c0a7b36d8a18197561e06a3c3ca",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "quality_issue",
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.82,
+    "summary": "买家愤怒投诉面料与宣传不符并已向亚马逊举报，客服已升级主管并承诺全额退款加免费换货。",
+    "suggested_answer": "Thank you for bringing this to our attention. I'm sorry the fabric did not match what was advertised. I have escalated your case to a supervisor and our compliance team. To make this right, we can arrange a full refund and a replacement at no cost to you. Please confirm whether you would like the replacement shipped to the same address, and we will follow up with the next steps shortly.",
+    "rationale": "Buyer's primary issue is an angry complaint about a misleading listing with a report to Amazon, while the agent escalates and offers refund plus replacement."
+  }
+}

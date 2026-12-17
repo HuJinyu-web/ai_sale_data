@@ -1,0 +1,21 @@
+{
+  "key": "35b39946a415b0ee8628cc1de6d22fd09579d80f",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞，要求周六前送达，客服已发起承运商调查并退还加急运费，但问题尚未完全解决。",
+    "suggested_answer": "I'm sorry your order still shows 'label created' and hasn't moved. I've opened a lost-parcel claim with the carrier and refunded your expedited shipping fee. Since you need it by Saturday, I can arrange a free replacement shipment right away—just confirm and I'll process it. If the original parcel starts moving, you can keep it or refuse delivery at no cost. I'll also follow up with the carrier within 48 hours and update you by email.",
+    "rationale": "Buyer's primary issue is stalled tracking and delivery delay, with a secondary refund request for expedited shipping."
+  }
+}

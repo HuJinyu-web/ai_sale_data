@@ -1,0 +1,18 @@
+{
+  "key": "4deafa61ace7662085c8641adf0e9f4cc17f30fa",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流仍显示标签已创建，需在周六前收到，客服已发起承运商追踪并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:2EB5F4A7] and see it is in transit with the carrier; the latest scan was at the regional hub. I have opened a trace with the carrier and will follow up with you within 24 hours with an update. If the package does not show movement by then, please reply here and we will review the next available options for you.",
+    "rationale": "Buyer asks about a stalled shipment with a deadline, and the agent gives a concrete trace action and follow-up timeline."
+  }
+}

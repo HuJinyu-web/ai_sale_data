@@ -1,0 +1,14 @@
+{
+  "key": "0756cd002354bc8f693b260a6637079672c44ed8",
+  "payload": {
+    "customer_says": "The fitted sheet does not fit properly on a deep mattress, and the buyer asks for follow-up contact to resolve the issue.",
+    "recommended_response": "Thank you for your feedback. Fitted sheet fit on deep mattresses is a known issue with this model. I have arranged to send you the deep pocket version at no charge. Please let us know if you need any further assistance.",
+    "key_points": [
+      "判断口径：确认床垫为深床垫且该型号存在已知贴合问题。",
+      "处理动作：免费补发深口袋版本，并告知买家。",
+      "红线：不承诺额外补偿或未经授权的价格/日期信息。",
+      "沟通：避免在回复中索要或暴露个人联系方式。"
+    ],
+    "confidence": 0.9
+  }
+}

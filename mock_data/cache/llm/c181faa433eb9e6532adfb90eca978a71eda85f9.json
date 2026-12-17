@@ -1,0 +1,20 @@
+{
+  "key": "c181faa433eb9e6532adfb90eca978a71eda85f9",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家称两周前已退货但未收到退款，询问退货标签及退款进度，客服回复退款时效。",
+    "suggested_answer": "Thank you for reaching out. I can see your return was shipped using the tracking number provided. Refunds are typically issued within 3–5 business days after the return is received, though some banks may take up to 10 business days to post the credit. Since it has been two weeks, I will escalate this to our returns team to check the status and follow up with you. Regarding the label, I can email it to the address on file; if you don't have a printer, the carrier can scan the QR code at drop-off. Please reply if the refund hasn't posted by day 10.",
+    "rationale": "Buyer's primary issue is a missing refund after return, which maps to return_refund; the agent's reply addresses refund timing but does not resolve the label request or confirm escalation."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "key": "c42fbf509124c3f6bbbe8cefa5b1f68c11a951df",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.78,
+    "summary": "买家询问能否修改订单收货地址，并追问拒收后的退款流程，客服回复了拒收自动退款政策。",
+    "suggested_answer": "Thanks for reaching out. I can help with the shipping address on order D8202BA1. If the package has not yet shipped, we can update the address; if it is already in transit, you may refuse delivery. Once the package returns to our warehouse, your refund will be processed automatically and no return label is needed. Please confirm the correct address and we will check the current status for you.",
+    "rationale": "Buyer's primary request is changing the shipping address on an existing order, with refusal/refund as a follow-up."
+  }
+}

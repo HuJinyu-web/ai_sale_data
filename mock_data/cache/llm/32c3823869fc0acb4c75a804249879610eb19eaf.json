@@ -1,0 +1,20 @@
+{
+  "key": "32c3823869fc0acb4c75a804249879610eb19eaf",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色商品，要求退款而非换货，客服已批准退款并承担退货运费。",
+    "suggested_answer": "I'm very sorry we sent the wrong color. I've approved your refund, which has been released today, and the return shipping is on us—please use the prepaid label provided. I've also shared your feedback with our QC team so this doesn't happen again. If there's anything else I can help with, please let me know.",
+    "rationale": "Buyer received the wrong color item, which is a fulfillment/quality issue, and the agent resolved it with a refund."
+  }
+}

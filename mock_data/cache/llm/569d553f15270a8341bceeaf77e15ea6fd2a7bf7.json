@@ -1,0 +1,20 @@
+{
+  "key": "569d553f15270a8341bceeaf77e15ea6fd2a7bf7",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，属制造缺陷，客服已批准全额退款并上报质检。",
+    "suggested_answer": "Thank you for sending the photos and for your patience. I'm sorry the curtain panel arrived with only six grommets and a crooked hem — that is a manufacturing defect and not the quality we expect. I've approved a full refund of {refund_amount} to your original payment method, and there's no need to return the item. I've also reported this batch to our QC team so it can be corrected. Please allow a few business days for the refund to appear. If you'd like help choosing a replacement, just let me know.",
+    "rationale": "Buyer reports a defective curtain (missing grommets, crooked hem), which is a quality issue; agent resolved with a full refund and QC report."
+  }
+}

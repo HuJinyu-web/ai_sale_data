@@ -1,0 +1,18 @@
+{
+  "key": "0a85f81381fe17818d8b4af1f717409dd99dc76f",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家给出五星好评，称赞遮光窗帘遮光效果好、金属扣眼结实，并已回购第二套；随后留下邮箱要求联系。",
+    "suggested_answer": "Thank you so much for the 5-star review and for ordering a second pair! We're thrilled the blackout panels and grommets met your expectations. For your privacy, please avoid sharing personal contact details in reviews—if you need anything, simply reach out through Amazon's Buyer-Seller Messaging and our team will be happy to help.",
+    "rationale": "Buyer's main message is a positive product review with a repurchase, though the trailing email request adds minor PII/complaint ambiguity."
+  }
+}

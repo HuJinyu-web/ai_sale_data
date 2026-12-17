@@ -1,0 +1,21 @@
+{
+  "key": "df9b7eca28664b8d333a5500b36643e0d0f40f3f",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“label created”，急需周六前收到，客服已发起承运商调查并退还加急运费，但问题尚未完全解决。",
+    "suggested_answer": "I'm sorry your order is still stuck at 'label created' and that it hasn't arrived in time for your guests. I've escalated this with the carrier and opened a lost-parcel claim. As a next step, I can either reship the item at no cost or issue a full refund—please let me know which you prefer. I've also refunded the expedited shipping fee. I'll follow up with you within 48 hours with an update.",
+    "rationale": "Buyer's primary issue is stalled tracking and urgent delivery, with a secondary refund request; agent response is concrete and policy-compliant."
+  }
+}

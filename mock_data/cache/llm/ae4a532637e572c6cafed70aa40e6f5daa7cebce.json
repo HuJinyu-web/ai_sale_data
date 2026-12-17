@@ -1,0 +1,18 @@
+{
+  "key": "ae4a532637e572c6cafed70aa40e6f5daa7cebce",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“label created”，需周六前收到，客服已发起承运商追踪并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:2EB5F4A7] and see it is in transit with the carrier; the latest scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If there is no movement by then, please reply here and we will review the next available options to help you receive it in time for Saturday.",
+    "rationale": "Buyer asks about a stalled shipment with a deadline; agent gives a concrete trace action and follow-up timeline."
+  }
+}

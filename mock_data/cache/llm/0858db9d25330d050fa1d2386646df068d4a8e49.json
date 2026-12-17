@@ -1,0 +1,16 @@
+{
+  "key": "0858db9d25330d050fa1d2386646df068d4a8e49",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 2,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套，客服答非所问地回复了床笠尺寸。",
+    "suggested_answer": "Thank you for reaching out. Our duvet cover sets typically include matching pillow shams; the exact quantity depends on the size you select. For the King size, the set includes two pillow shams. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks a product detail question about included pillow shams, but the agent's reply is off-topic and does not resolve it."
+  }
+}

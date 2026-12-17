@@ -1,0 +1,18 @@
+{
+  "key": "e900734ea3b25cb2c329ed13a579d9e69a44d432",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，询问包裹下落；客服已查询并开启承运商追踪。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:167EC52E] and see it is in transit with the carrier, with the last scan at the regional hub. Since the tracking has not updated and the estimated delivery date has passed, I have opened a trace with the carrier and will follow up with you within 24 hours. If the package is confirmed lost, we will arrange a replacement or refund per our policy. We appreciate your patience.",
+    "rationale": "Buyer asks about a stalled shipment past its estimated delivery date, and the agent opens a carrier trace, so the scenario is order tracking."
+  }
+}

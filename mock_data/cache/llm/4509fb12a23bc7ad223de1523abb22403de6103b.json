@@ -1,0 +1,18 @@
+{
+  "key": "4509fb12a23bc7ad223de1523abb22403de6103b",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流仍显示标签已创建，需在周六前收到；客服称包裹已在本地配送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I understand you need this order before Saturday. I can see the tracking shows the label was created, and I am checking with the carrier for the latest status. I will monitor the shipment and update you as soon as there is movement. If it does not arrive in time, please contact us and we will review the available options for you.",
+    "rationale": "Buyer asks about a shipment still showing label created with a deadline, so the primary scenario is order tracking."
+  }
+}

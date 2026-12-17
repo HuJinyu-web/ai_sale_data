@@ -1,0 +1,23 @@
+{
+  "key": "e1fba3e8b5b7ef6d6e23a49ed53c907694f293d3",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因连续两单延迟且一周无人回复而愤怒，已留一星评价并考虑拒付；客服致歉并完成全额退款、免除运费、标记商品审核，承诺主管24小时内跟进。",
+    "suggested_answer": "I'm truly sorry for the repeated late deliveries and the week-long delay in our response. I've processed a full refund and removed the shipping charge. I've also flagged the listing for a description audit and logged the root cause so this doesn't happen again. A supervisor will follow up within 24 hours. Your review is entirely your decision, and we appreciate your feedback.",
+    "rationale": "Buyer's main issue is a complaint about repeated late orders and poor service, with a chargeback threat, and the agent resolved it with refund and escalation."
+  }
+}

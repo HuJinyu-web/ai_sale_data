@@ -1,0 +1,21 @@
+{
+  "key": "e8d632f1caebbd9cfed62c4189903bfa76cba165",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund",
+      "pricing_promo"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因别处更便宜要求取消订单，客服说明已交承运商并安排取消确认及退款。",
+    "suggested_answer": "Thank you for confirming. Your cancellation confirmation has been sent to the email address on file, and the refund will post within 3 to 5 business days. If the package still arrives, you may refuse delivery or use the prepaid return label we can provide. Please let us know if you need anything else.",
+    "rationale": "Buyer requests cancellation due to a lower price elsewhere, and the agent resolves it with a cancellation confirmation and refund timeline."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "68c74cd0e359e98bc7469aa450833c746d528daa",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.82,
+    "summary": "买家反馈毛巾抽丝，客服已安排换货并转达工厂，买家留下邮箱要求联系。",
+    "suggested_answer": "Thank you for your message. We're glad the replacement towel set is already on its way, and your feedback about the pulled thread has been shared with our production team. For any further assistance, please continue to reach us through Amazon's messaging system so we can keep your details secure and respond promptly. We appreciate your patience and hope the replacement meets your expectations.",
+    "rationale": "The buyer's issue is a pulled thread defect, which is a quality issue, and the agent already arranged a replacement."
+  }
+}

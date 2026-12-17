@@ -1,0 +1,20 @@
+{
+  "key": "685ca39453b685f9b681e19484c06484e5a8d441",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，要求查询包裹；客服发起承运商调查、退款加急运费并开启丢件索赔。",
+    "suggested_answer": "I'm sorry your package still hasn't moved. I've refunded the expedited shipping fee and opened a lost-parcel claim with the carrier. If you'd prefer a replacement shipment instead of a refund, just reply and I'll arrange it at no cost. You'll receive an update once the carrier investigation is complete.",
+    "rationale": "Buyer's primary issue is stalled tracking and missing delivery, with the agent resolving via carrier claim and shipping-fee refund."
+  }
+}

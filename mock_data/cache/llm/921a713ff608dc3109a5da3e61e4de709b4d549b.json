@@ -1,0 +1,21 @@
+{
+  "key": "921a713ff608dc3109a5da3e61e4de709b4d549b",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.86,
+    "summary": "买家请求修改订单收货地址，客服说明包裹已交承运商无法改址，并解释拒收与退款流程。",
+    "suggested_answer": "Thanks for reaching out. Since this order has already been handed to the carrier, the shipping address can no longer be changed. You have two options: refuse the delivery when it arrives, or wait for delivery and then request a prepaid return label. If you refuse the delivery, the carrier will return the package to us, and your refund will be issued within 3 to 5 business days after we receive it. Please let us know if you'd like us to note the refusal on your order.",
+    "rationale": "Buyer's primary request is to change the shipping address on an existing order, which the agent addresses with refusal/return options."
+  }
+}

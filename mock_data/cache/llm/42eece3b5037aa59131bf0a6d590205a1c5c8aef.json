@@ -1,0 +1,21 @@
+{
+  "key": "42eece3b5037aa59131bf0a6d590205a1c5c8aef",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因面料与描述不符愤怒投诉并已向亚马逊举报，客服已全额退款并升级处理，承诺书面确认。",
+    "suggested_answer": "I'm truly sorry the fabric did not match the listing and that you had to escalate this. I have issued a full refund for your order and escalated your case to our support lead. You will receive written confirmation by email today, along with a goodwill credit that you are under no obligation to use. We are also reviewing the listing details to ensure accuracy. Please reply if you need anything further.",
+    "rationale": "Buyer angrily reports a misrepresented fabric and has reported the listing to Amazon, making this a complaint review with quality issue secondary."
+  }
+}

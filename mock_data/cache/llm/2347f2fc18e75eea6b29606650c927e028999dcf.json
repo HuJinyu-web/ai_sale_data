@@ -1,0 +1,18 @@
+{
+  "key": "2347f2fc18e75eea6b29606650c927e028999dcf",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家称订单显示已送达但门口无包裹，要求联系承运商核查，并询问若丢失能否补发；客服已开查件并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked your order and see it is still in transit with the carrier, with the last scan at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the tracking does not update by tomorrow, we will arrange a free replacement so it arrives in time for your weekend need. No further action is needed from you right now.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks the agent to trace it with the carrier, which is a clear order-tracking issue."
+  }
+}

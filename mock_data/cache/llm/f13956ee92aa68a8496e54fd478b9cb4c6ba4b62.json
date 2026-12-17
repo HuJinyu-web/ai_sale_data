@@ -1,0 +1,20 @@
+{
+  "key": "f13956ee92aa68a8496e54fd478b9cb4c6ba4b62",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.72,
+    "summary": "买家因别处更便宜想取消商品，客服却回复已将订单改为两套并会补扣费用，回复与诉求不符。",
+    "suggested_answer": "Thank you for reaching out. I understand you'd like to cancel the item because you found it at a lower price elsewhere. I'm sorry for the confusion in our previous reply. Please confirm whether you want the order canceled or adjusted, and I'll review the order details and available options for you right away. If the order has already shipped, I'll walk you through the return process instead.",
+    "rationale": "Buyer requests cancellation due to a cheaper price elsewhere, making order_change the primary intent with pricing_promo secondary, and the agent reply mismatches the request."
+  }
+}

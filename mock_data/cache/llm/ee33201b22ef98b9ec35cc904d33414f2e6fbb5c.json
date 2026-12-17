@@ -1,0 +1,19 @@
+{
+  "key": "ee33201b22ef98b9ec35cc904d33414f2e6fbb5c",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因订单物流轨迹停滞且需在周六前收到货而联系客服，客服已发起承运商追踪并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:13B3E741] and it is in transit with the carrier; the last scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the tracking does not update by tomorrow, I have flagged your account for a free replacement. No action is needed from you at this time.",
+    "rationale": "Buyer's primary issue is stalled shipment tracking with a delivery deadline, and the agent provided a concrete trace and follow-up plan."
+  }
+}

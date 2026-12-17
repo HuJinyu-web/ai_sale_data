@@ -1,0 +1,20 @@
+{
+  "key": "875f32bea47e3e9bbb4e607720a5b7c46969e86a",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈床品洗涤后起球掉色，客服确认为制造缺陷并批准全额退款，无需退货。",
+    "suggested_answer": "Thank you for the photos. This is a manufacturing defect, so I've approved a full refund of {refund_amount} and reported the batch to our QC team. No need to return the item. I've confirmed the refund and noted the seam defect in the batch report so it doesn't repeat.",
+    "rationale": "Buyer reports pilling and color fading after one wash, which is a quality defect; agent resolves with full refund and QC report."
+  }
+}

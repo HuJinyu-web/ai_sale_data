@@ -1,0 +1,19 @@
+{
+  "key": "d620ad98b250ea93e8939c5eef62c0b0f67fdff0",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "escalate"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“label created”，需周六前收到，已催促并获承运商升级处理。",
+    "suggested_answer": "Hi, thank you for your patience. I understand this is time-sensitive. I have escalated the trace with the carrier and flagged your order for priority handling. If the tracking does not update by tomorrow, we will arrange a free replacement at no cost to you. I will follow up with you within 24 hours with the latest status. No action is needed from you right now.",
+    "rationale": "Buyer's primary issue is stalled shipment tracking with a deadline, and the agent escalated to the carrier with a replacement contingency."
+  }
+}

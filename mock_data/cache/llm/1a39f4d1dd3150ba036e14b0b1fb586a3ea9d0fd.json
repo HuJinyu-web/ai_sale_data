@@ -1,0 +1,18 @@
+{
+  "key": "1a39f4d1dd3150ba036e14b0b1fb586a3ea9d0fd",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流仍显示标签已创建，需在周六前收到，客服已发起承运商追踪并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:2EB5F4A7] and it is in transit with the carrier; the latest scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the package does not show movement by then, please reply here and we will review the next available options for you.",
+    "rationale": "Buyer asks about delayed tracking status for an order needed by a deadline; agent provides a concrete trace action."
+  }
+}

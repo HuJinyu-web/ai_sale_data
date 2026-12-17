@@ -1,0 +1,18 @@
+{
+  "key": "82dc5029e2b3c3b7e638f34f349823b18c05faee",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但门口无包裹，追踪显示在配送站滞留多日，已付加急运费，客服称将安排优先补发。",
+    "suggested_answer": "Thank you for your patience. I understand your order shows delivered but no package was left, and it has been several days since the delay. I have escalated this with the carrier and arranged a replacement with priority handling. You will receive tracking by email once it ships. I will continue monitoring and update you as soon as there is movement. If the original parcel arrives in the meantime, please let us know so we can adjust the replacement.",
+    "rationale": "Buyer reports a delivered-but-missing parcel and carrier delay, which is an order tracking/delivery exception."
+  }
+}

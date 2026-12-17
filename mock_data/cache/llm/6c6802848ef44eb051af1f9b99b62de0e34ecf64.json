@@ -1,0 +1,20 @@
+{
+  "key": "6c6802848ef44eb051af1f9b99b62de0e34ecf64",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流停滞在“label created”，需周六前收到，客服已开查件并退款运费，等待是否补发。",
+    "suggested_answer": "Hi, thanks for reaching out. I checked order [ORDER:02DD08C4] and see the tracking has not updated since the label was created. I have opened a trace with the carrier and will follow up within 24 hours. Since you need it by Saturday, I can also arrange a reshipment or a refund if the parcel is confirmed lost. Please reply with your preference and I will take care of it right away.",
+    "rationale": "Buyer's main issue is stalled tracking and delivery before a deadline, with a secondary reshipment/refund request."
+  }
+}

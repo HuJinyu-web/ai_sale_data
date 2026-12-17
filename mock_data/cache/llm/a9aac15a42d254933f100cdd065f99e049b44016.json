@@ -1,0 +1,21 @@
+{
+  "key": "a9aac15a42d254933f100cdd065f99e049b44016",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因尺码错误要求取消订单，客服说明已交承运商无法改址，提供拒收或退货标签方案，并确认取消及退款时效。",
+    "suggested_answer": "I'm sorry for the inconvenience. Since this order has already been handed to the carrier, it can no longer be canceled or have its address changed. You may refuse delivery when it arrives, or I can issue a prepaid return label once it is delivered. I've sent the cancellation confirmation to your email, and your refund will post within 3 to 5 business days after the carrier returns the package. Please let me know if you'd like the return label.",
+    "rationale": "Buyer requests cancellation due to wrong size; agent explains carrier-stage limitation and offers refusal/return label, resolving the request."
+  }
+}

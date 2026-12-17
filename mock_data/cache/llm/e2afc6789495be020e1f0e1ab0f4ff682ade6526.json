@@ -1,0 +1,18 @@
+{
+  "key": "e2afc6789495be020e1f0e1ab0f4ff682ade6526",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因物流轨迹停滞多日且加急运费未达预期而催促，客服核查后安排优先补发并承诺邮件提供追踪号。",
+    "suggested_answer": "Hi, thank you for your patience. I checked order [ORDER:CFAA00F0] and confirmed the tracking has not updated since the last regional hub scan. I have escalated a trace with the carrier and arranged a replacement shipment with priority handling today. You will receive the new tracking number by email shortly. I am sorry for the delay and the inconvenience with the expedited shipping. Please reply if you do not see the tracking email within 24 hours, and I will follow up for you.",
+    "rationale": "Buyer's primary issue is stalled tracking and delayed delivery, which the agent resolved with a trace and priority replacement."
+  }
+}

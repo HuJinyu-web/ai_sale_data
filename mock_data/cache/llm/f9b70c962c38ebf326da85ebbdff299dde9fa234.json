@@ -1,0 +1,18 @@
+{
+  "key": "f9b70c962c38ebf326da85ebbdff299dde9fa234",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“label created”，急需周末前收到，询问若丢失能否补发；客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Thank you for your patience. I understand you need this before Saturday. I have escalated the shipment with the carrier and will monitor the tracking closely. If there is no scan update by tomorrow, I will arrange a free replacement for you. No further action is needed from you at this time, and I will contact you as soon as there is any movement.",
+    "rationale": "Buyer's primary issue is stalled shipment tracking with a deadline, and the agent provides a concrete escalation and replacement plan."
+  }
+}

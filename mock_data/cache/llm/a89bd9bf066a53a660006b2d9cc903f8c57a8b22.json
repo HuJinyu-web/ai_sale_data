@@ -1,0 +1,19 @@
+{
+  "key": "a89bd9bf066a53a660006b2d9cc903f8c57a8b22",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家询问订单物流停滞，客服已发起承运商调查并承诺48小时内无更新则免费补发。",
+    "suggested_answer": "Thank you for reaching out. I've opened a carrier investigation for your package and flagged your account for a free replacement if the tracking does not update within 48 hours. No further action is needed from you right now. I'll follow up as soon as the carrier responds, and if there is still no movement by then, we will ship a replacement at no cost.",
+    "rationale": "Buyer asks about a stalled tracking link and the agent handles it with a carrier investigation and replacement promise."
+  }
+}

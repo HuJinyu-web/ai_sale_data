@@ -1,0 +1,18 @@
+{
+  "key": "3a9c12bc9281675b8cbe604e764cfcf071ef78b8",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞且预计送达已过，询问包裹位置；客服已发起承运商追踪并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:24FCDD72] and see it is in transit with the carrier; the last scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the tracking does not update by tomorrow, we will arrange a free replacement for you. No action is needed from you at this time. We will contact you through Amazon messages with any update.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, which the agent handled by opening a carrier trace and offering a replacement."
+  }
+}

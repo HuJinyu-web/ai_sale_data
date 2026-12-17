@@ -1,0 +1,16 @@
+{
+  "key": "bc0ce4725c5149b91f3f2c3e01dc6f58f6350892",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.98,
+    "summary": "买家询问商品优惠券及能否与订阅省叠加，客服说明当前优惠及不可叠加规则。",
+    "suggested_answer": "Thanks for reaching out. The current offer is 10% off with the on-page coupon. This coupon cannot be combined with Subscribe & Save, but Subscribe & Save already provides a 5% discount on every delivery. If you'd like, I can notify you when the price changes next.",
+    "rationale": "Buyer asks about coupon eligibility and discount stacking, and the agent gives a clear policy-compliant answer."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b501ba236d7a2c93b52aa54cd2958ac0939004d3",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套及洗涤后是否缩水，客服回复了窗帘规格和预缩水信息，但未直接回答枕套问题。",
+    "suggested_answer": "Thank you for your question. The duvet cover set includes matching pillow shams; the exact quantity is listed in the product details. Regarding washing, the fabric is pre-shrunk and machine washable cold with tumble dry low, with less than 3% shrinkage. Please let us know if you need further assistance.",
+    "rationale": "Buyer asks product feature questions about included shams and shrinkage; agent provides care info but misses the sham question, so scenario is product_consult."
+  }
+}

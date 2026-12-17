@@ -1,0 +1,20 @@
+{
+  "key": "dc5a37e1a04f9bbd0ba9f4e0ad4ce13023d2a942",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“标签已创建”，急需周六前收到，询问若丢失能否补发；客服已退加急运费并开丢件索赔，等待买家确认是否补发。",
+    "suggested_answer": "Thanks for your patience. I've opened a lost-parcel claim and refunded the expedited shipping fee. Since you need it before Saturday, I can arrange a reshipment right away if you confirm. Please reply and I'll process it and share the new tracking details as soon as they're available.",
+    "rationale": "Buyer's primary issue is stalled tracking with a deadline, and the agent handled it with a claim and refund while offering reshipment."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "376d725538576c8943e49520b78953d9d382484c",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家收到错误颜色（炭灰色而非所订颜色），客服确认为生产缺陷并批准全额退款，买家表示换货也可但要求发货前检查。",
+    "suggested_answer": "Thank you for confirming. I understand a replacement is acceptable, but please note that the full refund has already been approved and no return is required. If you still prefer a replacement, I can arrange for a new unit to be inspected before shipping. Please let me know which option you would like to proceed with, and I will make sure the batch issue is documented with our QC team.",
+    "rationale": "Buyer reports wrong color received, which is a quality/fulfillment defect; agent resolves with refund and QC report."
+  }
+}

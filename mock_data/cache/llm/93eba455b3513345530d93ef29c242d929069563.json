@@ -1,0 +1,16 @@
+{
+  "key": "93eba455b3513345530d93ef29c242d929069563",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问面料阻燃性及合规证书，客服提供OEKO-TEX证书并待确认签署声明需求。",
+    "suggested_answer": "Thank you for your interest. Our fabric is certified to OEKO-TEX Standard 100 Class II for harmful substances; however, this is not a flame-retardant certification. If your hotel project requires flame retardancy, please confirm the applicable standard (e.g., NFPA 701) so we can advise on suitable options. We can also provide the OEKO-TEX certificate PDF and, if available, a signed compliance declaration. Please let us know which documents you need.",
+    "rationale": "Buyer asks about flame retardancy and compliance certificates for a hotel project, and the agent provides certificate details but the signed declaration request remains pending."
+  }
+}

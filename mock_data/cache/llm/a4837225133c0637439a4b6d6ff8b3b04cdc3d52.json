@@ -1,0 +1,19 @@
+{
+  "key": "a4837225133c0637439a4b6d6ff8b3b04cdc3d52",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺寸错误申请退货换货，客服已安排换货并发送预付退货标签。",
+    "suggested_answer": "Thank you for reaching out. I've arranged an exchange for the King size and will send a prepaid return label for the original item at no extra charge. Please use the label to return the original item, and the replacement will be shipped to the address on file. You'll receive a confirmation email with tracking details shortly. If you have any questions, feel free to reply.",
+    "rationale": "Buyer requests a return/exchange due to wrong size, and agent resolves it with a prepaid label and replacement."
+  }
+}

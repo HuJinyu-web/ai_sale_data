@@ -1,0 +1,16 @@
+{
+  "key": "31c2088a754a12a494a67621bf04fb42f325720d",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家咨询被套是否含枕套及灰色床头板配色推荐，客服回复了窗帘规格并推荐象牙色。",
+    "suggested_answer": "Thank you for reaching out. Our duvet cover sets include matching pillow shams—the listing photos may only show one for styling. For a grey headboard, we recommend the Ivory option, which pairs warmly with grey tones. I'd be happy to send color swatch photos if that would help you decide. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks product details and color recommendation; agent answers, though the first reply addresses curtains rather than the duvet cover question."
+  }
+}

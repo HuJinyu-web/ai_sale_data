@@ -1,0 +1,20 @@
+{
+  "key": "fcf828569c8ceff37e607ed59ac5bb9a879e310a",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因别处更便宜要求取消订单，客服确认订单未进入履约并已取消退款。",
+    "suggested_answer": "Thank you for reaching out. I've confirmed that order [ORDER:39C996E2] had not yet entered fulfillment, so I have cancelled it for you. Your refund is now being processed and should appear on your original payment method within the standard timeframe. If you need anything else, please let us know.",
+    "rationale": "Buyer requests cancellation due to a lower price elsewhere, and the agent confirms cancellation before fulfillment, making order_change the primary scenario."
+  }
+}

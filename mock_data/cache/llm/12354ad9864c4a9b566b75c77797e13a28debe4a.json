@@ -1,0 +1,20 @@
+{
+  "key": "12354ad9864c4a9b566b75c77797e13a28debe4a",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流停滞多日且预计送达已过，催促包裹并提及加急运费，客服已开查并安排补发。",
+    "suggested_answer": "Hi, thank you for your patience. I understand your frustration with the delayed tracking and the missed delivery estimate. I have escalated the carrier trace and confirmed that a replacement is being processed with priority handling. You will receive the new tracking number by email once it ships. I will continue monitoring this and follow up with you within 24 hours. If the original package arrives in the meantime, please let us know so we can advise on the next steps.",
+    "rationale": "Buyer's main issue is a stalled shipment past the delivery estimate, with a secondary mention of expedited shipping cost."
+  }
+}

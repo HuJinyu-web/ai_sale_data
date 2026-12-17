@@ -1,0 +1,22 @@
+{
+  "key": "32199dd1d5c1361bbf9c49a3c3d047d9b0ede804",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "has_pii"
+    ],
+    "confidence": 0.92,
+    "summary": "买家因连续两单延迟且一周无人回复而留下差评并考虑拒付，客服致歉并完成全额退款、免除运费、上报主管跟进。",
+    "suggested_answer": "I'm truly sorry for the repeated late deliveries and the week-long silence — that's not the experience we want for you. I've processed a full refund and removed the shipping charge, and a supervisor will follow up within 24 hours. Your review is entirely your decision, and we've logged the root cause so this doesn't happen again. Please let us know if there's anything else we can do.",
+    "rationale": "Buyer's main issue is a complaint about repeated late orders and poor service, with a chargeback threat, and the agent resolved it with a refund and escalation."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "532292d7a93f078914a3faa8f71b3a686d78ce57",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家收到错误颜色（订{color}却收到Charcoal），客服确认为制造缺陷并批准全额退款，买家表示换货也可以但要求发货前检查。",
+    "suggested_answer": "Thank you for confirming. Since you prefer a replacement, I will arrange for a new {color} item to be inspected by our team before shipping. Please allow 1-2 business days for the inspection and shipment confirmation. I have also noted the color mismatch and seam issue in our QC report to prevent recurrence. You will receive tracking information once the replacement ships. If you have any further questions, please let us know.",
+    "rationale": "Buyer received wrong color item, which is a quality/fulfillment defect; agent resolved with refund but buyer requested replacement, so scenario is quality_issue with return_refund secondary."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "378ad86410b7731b1ea14843b78558314bd26e73",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因尺码错误要求取消订单，客服说明包裹已交承运商，建议拒收或到货后退货，买家询问取消确认邮件，客服确认拒收即可自动退款。",
+    "suggested_answer": "Thank you for reaching out. Since your order has already been handed to the carrier, we are unable to cancel it or change the address at this stage. You may refuse delivery when the carrier attempts to deliver, and once the package returns to our warehouse, your refund will be processed automatically—no return label is needed. If you prefer, we can also issue a prepaid return label after delivery. Please let us know which option works best for you.",
+    "rationale": "Buyer requests cancellation due to wrong size; agent explains carrier status and offers refusal/return options, resolving the request."
+  }
+}

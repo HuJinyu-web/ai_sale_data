@@ -1,0 +1,18 @@
+{
+  "key": "4c010ae9e74d56ad0f92893b815492505f924c46",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家询问销售税为何高于上一单，并追问预授权冻结是否会自动解除；客服仅发送了商业发票，未回答冻结问题。",
+    "suggested_answer": "Thank you for reaching out. Sales tax is calculated based on the tax rate and rules applicable to your shipping address at the time of purchase, so it can differ between orders. Regarding the authorization hold, it is typically released automatically by your bank once the order is processed; timing depends on your card issuer. I've sent the business invoice to your email on file. If you need a different format, just reply and I'll reissue it.",
+    "rationale": "Buyer asks about sales tax discrepancy and an authorization hold, which is a payment/tax matter; the agent's invoice reply leaves the hold question unanswered."
+  }
+}

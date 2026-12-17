@@ -1,0 +1,18 @@
+{
+  "key": "5bd553d914b52cd75a5533cc1e0829b9e51abed0",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流仍显示仅创建标签，需在周六前收到，客服已向承运商发起查询并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:673805CE] and see it is in transit with the carrier; the latest scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the package does not show movement by then, please reply here and we will review the next available options for you.",
+    "rationale": "Buyer asks about a shipment stuck at label created with a deadline, and the agent provides tracking status and opens a carrier trace."
+  }
+}

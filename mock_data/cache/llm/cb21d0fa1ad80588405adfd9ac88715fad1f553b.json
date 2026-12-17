@@ -1,0 +1,20 @@
+{
+  "key": "cb21d0fa1ad80588405adfd9ac88715fad1f553b",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [
+      "complaint_review"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家反馈床笠尺寸适配问题，客服已免费补发深口袋版本，买家留下邮箱要求进一步联系。",
+    "suggested_answer": "Thank you for your feedback. We're glad the deep-pocket fitted sheet has been sent at no charge to resolve the fit issue with your deep mattress. If you need any further assistance once it arrives, please reply here through Amazon Messages so we can help you directly and keep your contact details secure.",
+    "rationale": "Buyer's main need is resolving a fitted-sheet fit issue, which the agent addressed as a product consultation, with a secondary complaint-review element."
+  }
+}

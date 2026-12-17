@@ -1,0 +1,16 @@
+{
+  "key": "e23711e082ad0e83ce5731d889bf51725a5cb292",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家咨询床品材质是否适合敏感肌及洗涤缩水问题，客服回答了材质认证但未回应缩水问题。",
+    "suggested_answer": "Great question! This set is 100% long staple cotton, 400 thread count, and OEKO-TEX certified, so it's a good choice for sensitive skin. As for shrinkage, cotton may shrink slightly (about 2-3%) on the first wash. To minimize it, wash cold on a gentle cycle and tumble dry low or line dry. It also gets softer with each wash. Let me know if you'd like care instructions or color swatch photos.",
+    "rationale": "Buyer asks about fabric material and shrinkage; agent answered material but missed the shrinkage question."
+  }
+}

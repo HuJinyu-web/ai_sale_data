@@ -1,0 +1,21 @@
+{
+  "key": "ecfd8888e82ac6d04a18b639a6ced97dbc0ad701",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家愤怒投诉并要求全额退款，威胁投诉卖家；客服已退款并承诺主管跟进。",
+    "suggested_answer": "I'm truly sorry this purchase disappointed you. I've processed a full refund and removed the shipping charge. Your feedback has been logged for a listing description audit, and a supervisor will follow up within 24 hours. You will receive written confirmation of the refund by email. Please know that leaving a review is entirely your choice. We appreciate you bringing this to our attention and are committed to preventing this issue from recurring.",
+    "rationale": "Buyer expresses strong dissatisfaction and threatens a complaint, making complaint_review the primary scenario with return_refund secondary."
+  }
+}

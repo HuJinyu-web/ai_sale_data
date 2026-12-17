@@ -1,0 +1,20 @@
+{
+  "key": "34a02db48b765e1a85724aea2658a42d6833b84f",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "complaint_risk"
+    ],
+    "confidence": 0.72,
+    "summary": "买家留1星评价称冷水洗一次后被套褪色不均且图片误导，客服回复却答非所问地寄了深口袋床单。",
+    "suggested_answer": "Thank you for your review, and I'm sorry the duvet cover faded after a cold wash. Uneven fading is not the quality we expect, so please reach out through your order so we can arrange a replacement or refund. I also want to clarify that the listing photos are meant to represent color accurately, and we'll pass your feedback to our product team. If you'd like, we can also confirm the correct fitted-sheet size for your mattress depth.",
+    "rationale": "Buyer posts a negative review about fading and misleading photos, while the agent's reply addresses an unrelated fitted-sheet issue."
+  }
+}

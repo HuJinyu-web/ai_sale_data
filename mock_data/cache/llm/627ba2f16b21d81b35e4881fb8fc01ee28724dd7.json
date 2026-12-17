@@ -1,0 +1,18 @@
+{
+  "key": "627ba2f16b21d81b35e4881fb8fc01ee28724dd7",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码错误申请退货，客服提供换货及免打印退货标签方案。",
+    "suggested_answer": "I'm sorry the size wasn't right. I can set up an exchange for the King size and email you a prepaid return label for the original at no extra charge. For the refund, once the return is scanned by the carrier, your bank typically posts it within 5–10 business days. If you don't have a printer, choose the QR code option on the return page and show it at a UPS location. Let me know if you'd like me to proceed with the exchange.",
+    "rationale": "Buyer requests a return due to wrong size, and the agent clearly explains exchange and return-label options."
+  }
+}

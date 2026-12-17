@@ -1,0 +1,16 @@
+{
+  "key": "b59c6316dcb74d3b89716597aa3a615575ce7901",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 2,
+    "flags": [],
+    "confidence": 0.55,
+    "summary": "仅有一段客服回复，感谢买家回购第二套遮光窗帘，无买家提问或明确诉求。",
+    "suggested_answer": "Thank you for coming back for a second pair of our blackout panels! We're glad the first set worked out well for you. If you have any questions about installation, care, or pairing them with other HomeLoom items, just let us know — we're happy to help.",
+    "rationale": "Only an agent thank-you message with no buyer request, so the segment is low-value and scenario is inferred from the product mention."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "22e33d0b54b25c0bcdb0646c6ca8453f31dabc12",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家退货两周未收到退款，客服核实退货已入库并确认退款已释放。",
+    "suggested_answer": "Thank you for reaching out. I checked your order and can confirm that your return was received at our facility. The refund of {refund_amount} has been released to your original payment method. Depending on your bank, it may take a few business days to appear on your statement. If you don't see it after that, please contact us again and we'll be happy to look into it further.",
+    "rationale": "Buyer's primary issue is a missing refund after return, which is a return/refund matter, and the agent resolved it by confirming the refund release."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "012acbf888bc253f45a4391e36f710712e81668e",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家要求将订单商品换成King尺寸并询问退货流程，客服承诺免费换货并发送预付标签，但未回应无打印机问题，且回复内容偏离到退款时效。",
+    "suggested_answer": "I've set up the King-size exchange and will email the prepaid return label to the address on file. Since you don't have a printer, you can show the label on your phone at the drop-off location, or I can mail you a printed label—just let me know which you prefer. Once the original is scanned by the carrier, the replacement will ship. Please reply here if you need anything else.",
+    "rationale": "Buyer asks for an exchange and return process, which is a return/refund scenario; the agent's final reply about refund timing does not address the no-printer question."
+  }
+}

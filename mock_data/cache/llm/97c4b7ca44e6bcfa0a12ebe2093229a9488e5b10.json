@@ -1,0 +1,18 @@
+{
+  "key": "97c4b7ca44e6bcfa0a12ebe2093229a9488e5b10",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套，客服说明套装含两个枕套（Twin为一个）并澄清装饰枕为拍摄道具。",
+    "suggested_answer": "Thank you for reaching out! Our duvet cover set includes one duvet cover and two pillow shams for Full/Queen/King sizes; the Twin size includes one sham. The decorative pillows shown in the lifestyle photos are styling props only and are not included. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks about included pillow shams and the agent gives a clear, accurate product clarification."
+  }
+}

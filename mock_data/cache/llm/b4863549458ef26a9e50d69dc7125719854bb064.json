@@ -1,0 +1,18 @@
+{
+  "key": "b4863549458ef26a9e50d69dc7125719854bb064",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈订单显示已送达但门口未收到包裹，要求向承运商核实；客服称包裹在本地派送站并会持续跟进。",
+    "suggested_answer": "Thanks for reaching out. I'm sorry your order shows as delivered but wasn't at your door. I've noted the tracking details and will check with the carrier about the delivery scan and current location. Please also check around your property and with neighbors, as carriers sometimes leave parcels in a safe spot. I'll follow up as soon as I have an update from the carrier.",
+    "rationale": "Buyer reports a delivered-but-not-received parcel and asks the agent to check with the carrier, which is an order tracking issue."
+  }
+}

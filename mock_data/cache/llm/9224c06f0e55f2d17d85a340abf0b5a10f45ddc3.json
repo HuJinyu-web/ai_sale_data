@@ -1,0 +1,18 @@
+{
+  "key": "9224c06f0e55f2d17d85a340abf0b5a10f45ddc3",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服已开查并安排补发，但买家仍不满，等待后续更新。",
+    "suggested_answer": "I'm sorry for the continued delay and the frustration with the stalled tracking. I've escalated the trace with the carrier and confirmed your replacement is scheduled to ship today with priority handling. You'll receive tracking by email as soon as it's available. If you don't see an update within 24 hours, please reply here and I'll follow up directly.",
+    "rationale": "Buyer's primary issue is stalled tracking for an order, with agent opening a trace and arranging replacement; resolution still pending."
+  }
+}

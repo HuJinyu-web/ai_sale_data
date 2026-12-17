@@ -1,0 +1,18 @@
+{
+  "key": "d3feed4461af7d1f80b5e0af72b0670a8112ee64",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映捆绑商品页面显示8折但购物车仅应用9折，客服说明14天价保并索要订单号处理差价。",
+    "suggested_answer": "Thanks for flagging this. The bundle discount shown on the product page should apply at checkout, so I'd like to look into why only 10% was applied. Please share your order ID and a screenshot of the cart, and I'll verify the promotion and honor the correct discount or refund the difference per our 14-day price match policy.",
+    "rationale": "Buyer asks about a promo discount mismatch, which is a pricing/promotion issue; agent offers a policy-based price match."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "e449e6709a6631fc8b9907bdc2b4d2846bfa4b7a",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家询问订单物流轨迹多日未更新，客服已提交承运商调查并承诺48小时无进展则免费补发。",
+    "suggested_answer": "I'm sorry for the worry caused by the stalled tracking on your order. I've opened a carrier investigation for the tracking number and will monitor it closely. If there is no movement within 48 hours, I will arrange a free replacement shipment for you. I'll follow up with you as soon as the carrier responds.",
+    "rationale": "Buyer asks about a stalled tracking link for an order, which is a clear order_tracking case with a concrete agent resolution."
+  }
+}

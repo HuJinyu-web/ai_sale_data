@@ -1,0 +1,23 @@
+{
+  "key": "5cb1e76107cda69ec4fd76dfe5a82da60e10ff08",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因问题未解决威胁联系律师并坚持留差评，客服已全额退款并升级处理，但买家仍不满。",
+    "suggested_answer": "I understand your frustration, and I'm sorry this has not been resolved to your satisfaction. Your order has been refunded in full, and I have escalated your case to our support lead, who will follow up with you today. A written confirmation is being sent to your email, and a goodwill credit has been applied with no obligation to use it. We take your feedback seriously and will use it to improve our service.",
+    "rationale": "Buyer threatens legal action and insists on leaving a negative review despite a full refund, making this a high-urgency complaint-review case."
+  }
+}

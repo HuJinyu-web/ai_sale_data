@@ -1,0 +1,18 @@
+{
+  "key": "f737bb754154da230378791d507d0c1386a40096",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询遮光窗帘尺寸、是否含杆及洗涤缩水问题，客服回复了床品尺寸和预缩水信息，但未直接回答窗帘问题。",
+    "suggested_answer": "Thank you for reaching out. Our blackout curtains are available in multiple widths; for a 96-inch window, we recommend the 100-inch wide panel set for full coverage. The curtain rod is not included. Regarding care, the fabric is pre-shrunk and machine washable cold; tumble dry low to minimize shrinkage. Please let us know if you need help selecting the right size.",
+    "rationale": "Buyer asks product fit and care questions; agent replies with product details, though partially mismatched."
+  }
+}

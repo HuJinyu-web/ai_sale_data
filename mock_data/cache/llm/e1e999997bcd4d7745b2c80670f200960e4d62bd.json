@@ -1,0 +1,16 @@
+{
+  "key": "e1e999997bcd4d7745b2c80670f200960e4d62bd",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问床品是否符合加州65号提案，客服确认合规并说明警示标签位置。",
+    "suggested_answer": "Thank you for reaching out. Yes, this bedding set is compliant with California Proposition 65. The required warning labeling is included on the packaging insert. If you have any further questions, please let us know.",
+    "rationale": "Buyer asks a direct compliance certification question and agent provides a clear, policy-compliant answer."
+  }
+}

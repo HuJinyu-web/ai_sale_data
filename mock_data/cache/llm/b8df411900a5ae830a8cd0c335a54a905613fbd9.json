@@ -1,0 +1,18 @@
+{
+  "key": "b8df411900a5ae830a8cd0c335a54a905613fbd9",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流停滞在“label created”，需周六前收到，客服已开查件并退运费，等待后续处理。",
+    "suggested_answer": "Hi, thanks for your patience. I've confirmed order [ORDER:02DD08C4] is still showing only a label scan, so I've opened a trace with the carrier and refunded the expedited shipping fee. I'll update you within 24 hours. If the parcel is confirmed lost, I can arrange a reshipment or a refund per your preference—just reply to let me know. I understand you need it before Saturday and will prioritize this.",
+    "rationale": "Buyer's main issue is stalled tracking with a weekend deadline, and the agent handled it with a trace and shipping refund."
+  }
+}

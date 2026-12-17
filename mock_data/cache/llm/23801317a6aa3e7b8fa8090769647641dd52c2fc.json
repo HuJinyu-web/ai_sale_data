@@ -1,0 +1,16 @@
+{
+  "key": "23801317a6aa3e7b8fa8090769647641dd52c2fc",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.98,
+    "summary": "买家咨询遮光窗帘尺寸、是否含杆及配色建议，客服给出具体规格并主动提供色卡。",
+    "suggested_answer": "Our blackout curtain panels are sold as a pair, each measuring 52 by 96 inches, with eight grommets that fit a rod up to 1.6 inches in diameter. The rod is not included. For a grey headboard, the Ivory color reads warm and pairs nicely with grey. I'd be happy to send color swatch photos if that would help you decide.",
+    "rationale": "Buyer asks product fit and color advice; agent gives concrete specs and a helpful recommendation."
+  }
+}

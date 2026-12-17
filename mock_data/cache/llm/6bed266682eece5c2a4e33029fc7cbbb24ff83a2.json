@@ -1,0 +1,18 @@
+{
+  "key": "6bed266682eece5c2a4e33029fc7cbbb24ff83a2",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单显示已送达但未收到包裹，客服已向承运商发起查询并升级，承诺若轨迹无更新将免费补发。",
+    "suggested_answer": "Hi, thank you for your patience. I've checked order [ORDER:39C996E2] and confirmed the last carrier scan was at the regional hub. I have escalated a trace with the carrier and flagged your order for a free replacement if the tracking does not update by tomorrow. No action is needed from you—I will follow up with you within 24 hours with an update.",
+    "rationale": "Buyer reports a delivered-but-missing package and the agent handles it with a carrier trace and replacement escalation, clearly an order tracking issue."
+  }
+}

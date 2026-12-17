@@ -1,0 +1,20 @@
+{
+  "key": "5b76e295d53323c35f3f43fd6bbe623afb17ee3e",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家想将订单商品换成King尺寸并询问退货流程，客服已发放预付退货标签并说明退款时效，但未回应买家关于无打印机及发送标签到邮箱的请求。",
+    "suggested_answer": "I'm glad to help with the exchange. Since you don't have a printer, you can show the QR code from the return label in Your Orders at a participating drop-off location, and they will print it for you. I can't send the label to an email address, but it's always available in your account. Once the return is scanned, your refund will post within 3–5 business days, though some banks may take up to 10. If it hasn't appeared by day 10, reply here and I'll escalate.",
+    "rationale": "Buyer asks about exchanging an order for a different size and the return process, which is a return/exchange request; the agent answered partially but missed the printer/email question."
+  }
+}

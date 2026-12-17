@@ -1,0 +1,18 @@
+{
+  "key": "ab5563350cc85627dd155c17f3a2b9ba7e9db875",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映捆绑商品页面显示8折但购物车仅减10%，客服表示可做14天价保并索要订单号。",
+    "suggested_answer": "Thanks for flagging this. The bundle discount shown on the product page should apply at checkout, but cart promotions can sometimes differ. Please send me your order ID and a screenshot of the cart, and I'll review the promotion and confirm whether a price adjustment is available under our 14-day price match policy.",
+    "rationale": "Buyer asks about a promotion discount mismatch, which is a pricing/promo issue; agent offers a price match but resolution is still pending order details."
+  }
+}

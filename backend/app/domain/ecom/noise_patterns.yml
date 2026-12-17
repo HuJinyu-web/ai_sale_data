@@ -1,0 +1,62 @@
+# 清洗噪声规则（Amazon 买家消息 / 邮件 / 评价）
+version: noise_v1
+
+min_length: 12
+
+# 整条消息命中即视为噪声（正则，从行首匹配）
+drop_patterns:
+  - '^[\W_]+$'
+  - '^(ok|okay|k|thanks|thank you|thx|ty|got it|sure|no problem|great|perfect|sounds good|will do)[\s.!,]*$'
+  - '^\[image[^\]]*\]$'
+  - '^<a[^>]*>.*</a>$'
+  - '^https?://\S+$'
+  - '^[A-Z0-9]{8,}$'          # 纯单号 / 纯大写标识
+  - '^[\d\s\-+()]{7,}$'       # 纯电话号码
+
+# 自动回复 / 机器人
+auto_reply_markers:
+  - 'automatic reply'
+  - 'auto-reply'
+  - 'autoreply'
+  - 'out of office'
+  - 'do not reply to this email'
+  - 'this is an automated message'
+  - "we're currently offline"
+  - 'we are currently offline'
+  - 'mail delivery failed'
+  - 'undeliverable'
+
+# 引用行前缀（整行丢弃）
+quote_line_prefixes:
+  - '>'
+  - '|'
+
+# 引用块 / 签名 / 平台页脚起始标记（命中后其后内容全部丢弃）
+quote_block_markers:
+  - '^on .{5,120} wrote:?$'
+  - '^on .{5,120} at .{3,40} wrote:?$'
+  - '^-{2,}\s*original message\s*-{2,}$'
+  - '^-{2,}\s*forwarded message\s*-{2,}$'
+  - '^from:\s'
+  - '^sent:\s'
+  - '^subject:\s'
+  - '^to:\s'
+
+signature_markers:
+  - '^--\s*$'
+  - '^sent from my '
+  - '^sent from outlook'
+  - '^get outlook for'
+  - '^best regards,?$'
+  - '^kind regards,?$'
+  - '^regards,?$'
+
+platform_footers:
+  - 'this email was sent to you'
+  - 'please do not reply to this message'
+  - 'amazon\.com, inc\.'
+  - 'you are receiving this email because'
+  - 'unsubscribe'
+  - 'privacy notice'
+  - 'help center'
+  - 'copyright \d{4}'

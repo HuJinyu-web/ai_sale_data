@@ -1,0 +1,19 @@
+{
+  "key": "1b598cf7ba0e77ededcaa02135bdff9d2fe30c21",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码不合适申请换King码并询问退货流程，客服已发预付退货标签，买家追问无打印机是否有二维码选项但客服未直接回应。",
+    "suggested_answer": "Thanks for reaching out. Yes — you can use a QR code instead of printing a label. In Your Orders, select the return, choose the QR code option, and show the code at a participating drop-off location; they will print the label for you. Once the return is scanned, your refund will post within 3–5 business days (some banks may take up to 10). If it hasn't appeared by day 10, reply here and we'll escalate for you.",
+    "rationale": "Buyer asks about exchange/return process and label options, which is a return_refund scenario; agent answered partially but missed the QR code question."
+  }
+}

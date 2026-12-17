@@ -1,0 +1,18 @@
+{
+  "key": "58cbc1adc24ddda8cd678c5fe1b2d2002c2704de",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家称订单显示已送达但未收到，要求联系承运商核查，并希望若丢失则补发。",
+    "suggested_answer": "Hi, thank you for reaching out. I've checked your order and see it is still in transit with the carrier, with the last scan at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the tracking does not update by tomorrow, I will arrange a free replacement for you. No further action is needed on your part. We appreciate your patience.",
+    "rationale": "Buyer reports a delivery discrepancy and requests carrier investigation and possible replacement, which is an order tracking issue."
+  }
+}

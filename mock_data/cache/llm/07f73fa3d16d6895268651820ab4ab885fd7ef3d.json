@@ -1,0 +1,18 @@
+{
+  "key": "07f73fa3d16d6895268651820ab4ab885fd7ef3d",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流停滞且预计送达已过，询问包裹位置并要求若丢失则补发，客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Thanks for reaching out. I can see your parcel is at the local delivery station, and I've escalated the stalled tracking with the carrier. I've also flagged your order for a free replacement if the scan does not update by tomorrow. No action is needed from you right now. I'll keep monitoring and update you as soon as there is movement. If you need it for the weekend, please reply and we'll review the fastest available option for you.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, with a conditional replacement request, so order_tracking is the driving scenario."
+  }
+}

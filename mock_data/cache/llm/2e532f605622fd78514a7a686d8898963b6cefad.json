@@ -1,0 +1,18 @@
+{
+  "key": "2e532f605622fd78514a7a686d8898963b6cefad",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质（棉或超细纤维）及是否可机洗烘干，客服未直接回答材质问题。",
+    "suggested_answer": "Thank you for reaching out. This set is made of [material], which is a good choice for sensitive skin. It is machine washable; please tumble dry on low and follow the care label. If you have any other questions, we're happy to help.",
+    "rationale": "Buyer asks about product material and care instructions, which is a product consultation; agent reply did not fully address the material question."
+  }
+}

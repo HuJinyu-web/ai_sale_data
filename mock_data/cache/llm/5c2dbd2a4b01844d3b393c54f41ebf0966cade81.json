@@ -1,0 +1,18 @@
+{
+  "key": "5c2dbd2a4b01844d3b393c54f41ebf0966cade81",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，询问包裹位置；客服称包裹在本地派送站并将持续跟进。",
+    "suggested_answer": "Thank you for reaching out about order [ORDER:81183BE0]. I understand your concern since the tracking has not updated and the estimated delivery date has passed. Your package is currently at the local delivery station, and it should be out for delivery soon. I will continue monitoring the tracking and notify you as soon as there is any movement. If there is no update within the next 48 hours, please reply here and we will investigate further with the carrier.",
+    "rationale": "Buyer's primary issue is stalled tracking and a missed delivery estimate, which is order tracking; the agent gave a concrete status and follow-up plan."
+  }
+}

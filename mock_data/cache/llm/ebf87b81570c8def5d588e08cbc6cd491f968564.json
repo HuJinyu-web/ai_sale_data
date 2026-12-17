@@ -1,0 +1,18 @@
+{
+  "key": "ebf87b81570c8def5d588e08cbc6cd491f968564",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家因物流轨迹停滞多日而担忧，客服查询后发起承运商追踪并安排优先补发。",
+    "suggested_answer": "Thank you for your patience. I understand how frustrating a stalled tracking update is, especially with expedited shipping. I have escalated this with the carrier and opened a trace on your order. As a resolution, a replacement is being prepared with priority handling and will ship today; you will receive the new tracking number by email. If the original package arrives in the meantime, please let us know so we can update the case. We will follow up within 24 hours to confirm movement.",
+    "rationale": "Buyer's primary issue is a stalled shipment, and the agent provided a trace plus replacement with tracking follow-up."
+  }
+}

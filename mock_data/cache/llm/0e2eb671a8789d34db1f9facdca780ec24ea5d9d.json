@@ -1,0 +1,21 @@
+{
+  "key": "0e2eb671a8789d34db1f9facdca780ec24ea5d9d",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码错误要求取消订单，客服说明已发货无法改地址，提供拒收或退货标签方案，并确认取消及退款时效。",
+    "suggested_answer": "Thank you for confirming. Your cancellation confirmation has been sent to the email address on file, and the refund will post within 3 to 5 business days. If the package still arrives, you may refuse delivery or use the prepaid return label we can provide. Please let us know if you need anything else.",
+    "rationale": "Buyer requests cancellation due to wrong size, and agent resolves it with cancellation confirmation and refund timeline."
+  }
+}

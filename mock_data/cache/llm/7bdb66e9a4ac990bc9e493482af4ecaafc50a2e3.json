@@ -1,0 +1,16 @@
+{
+  "key": "7bdb66e9a4ac990bc9e493482af4ecaafc50a2e3",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问为何销售税比上一单高，客服解释税费由亚马逊按收货地址和当地税率计算。",
+    "suggested_answer": "Thank you for reaching out. Sales tax on Amazon orders is calculated automatically by Amazon based on the ship-to address and the applicable state and local tax rates, so the amount can differ from a previous order if the delivery address or local rates changed. The tax breakdown is shown at checkout and on your order invoice. If you believe the charge is incorrect, please contact Amazon Customer Service directly, as they manage tax collection and can review the specific order for you.",
+    "rationale": "Buyer asks about sales tax calculation and agent gives a clear policy-based explanation."
+  }
+}

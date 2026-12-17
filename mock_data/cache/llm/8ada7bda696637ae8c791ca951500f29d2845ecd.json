@@ -1,0 +1,18 @@
+{
+  "key": "8ada7bda696637ae8c791ca951500f29d2845ecd",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家要求将订单数量从1件改为2件，客服称订单未进入履约已取消并退款，买家随后要求发送取消确认邮件，客服回复偏离问题。",
+    "suggested_answer": "Thank you for your request. Since order [ORDER:72BCED47] had not yet entered fulfillment, we cancelled it and the refund is being processed to your original payment method. To order two units instead, please place a new order for quantity 2 on the product page. A cancellation confirmation will be sent to the email address on file for this order. If you need anything else, just reply here.",
+    "rationale": "Buyer asks to change order quantity, which is an order modification request; agent cancelled instead and later reply was off-topic."
+  }
+}

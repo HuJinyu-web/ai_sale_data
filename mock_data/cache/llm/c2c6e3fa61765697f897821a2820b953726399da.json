@@ -1,0 +1,16 @@
+{
+  "key": "c2c6e3fa61765697f897821a2820b953726399da",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家咨询窗帘尺寸差异及洗涤是否缩水，客服未直接回答缩水问题。",
+    "suggested_answer": "Thanks for your questions! The Full/Queen and King options differ in panel width; both are sold as a pair with eight grommets fitting a rod up to 1.6 inches (rod not included). For a 14-inch-deep mattress, the panel length should still work well. Regarding washing, please follow the care guide included with the product; our curtains are designed to minimize shrinkage when washed cold and hung to dry. I’m happy to share the full care guide if helpful.",
+    "rationale": "Buyer asks product sizing and care questions; agent partially answers but misses shrinkage question."
+  }
+}

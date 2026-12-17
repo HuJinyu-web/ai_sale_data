@@ -1,0 +1,18 @@
+{
+  "key": "d2617dcf18fb73b4c7f2c046ae4c211eb15db2ec",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家退货两周仍未收到退款，询问退款时长，客服回复偏离问题未给出明确退款时间。",
+    "suggested_answer": "Thank you for your patience. I can see your return was shipped using the tracking number provided. Refunds are issued once the return is received and inspected at our warehouse, and then typically post to your original payment method within 3–5 business days. Since your bank mentioned up to ten days, please allow that window for the funds to appear. I'll flag your return for priority processing and follow up with you by email once the refund is confirmed. If you don't see it after ten business days, please reply here and we'll investigate further.",
+    "rationale": "Buyer's primary issue is a missing refund after a return, which falls under return_refund; the agent's reply about an exchange and QR code does not address the refund timeline."
+  }
+}

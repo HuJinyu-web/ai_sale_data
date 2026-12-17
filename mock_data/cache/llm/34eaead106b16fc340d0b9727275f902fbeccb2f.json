@@ -1,0 +1,21 @@
+{
+  "key": "34eaead106b16fc340d0b9727275f902fbeccb2f",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "escalate"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞多日，已付加急运费，要求周六前送达；客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "I'm sorry your order is still stalled after {stall_days} days, especially since you paid for expedited shipping. I've escalated the trace with the carrier and flagged your order for a free replacement if the tracking does not update by tomorrow. No action is needed from you. I'll follow up within 24 hours with the next update.",
+    "rationale": "Buyer's primary issue is a stalled shipment with a deadline, and the agent escalated with a replacement promise."
+  }
+}

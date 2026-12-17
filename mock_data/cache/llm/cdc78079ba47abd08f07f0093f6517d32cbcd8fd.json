@@ -1,0 +1,18 @@
+{
+  "key": "cdc78079ba47abd08f07f0093f6517d32cbcd8fd",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服已提交承运商调查并承诺48小时无更新则免费补发。",
+    "suggested_answer": "Thank you for reaching out. I've submitted a carrier investigation for your tracking number. If there is no movement within 48 hours, I will arrange a replacement shipment at no cost to you. I'll follow up with you as soon as I have an update.",
+    "rationale": "Buyer asks about stalled tracking for an order, which is clearly order_tracking."
+  }
+}

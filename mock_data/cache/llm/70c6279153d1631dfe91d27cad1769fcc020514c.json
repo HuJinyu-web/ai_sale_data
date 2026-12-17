@@ -1,0 +1,16 @@
+{
+  "key": "70c6279153d1631dfe91d27cad1769fcc020514c",
+  "payload": {
+    "scenario": "stock_availability",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问King尺寸何时补货，客服告知补货日期并已加入到货通知列表。",
+    "suggested_answer": "Thanks for reaching out! The King size is expected to restock on the 18th, and we prioritize backorders. I've added you to our notify list, so you'll receive an email as soon as it's available. Full/Queen typically arrives first, with King about a week later. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks about restock timing for a specific size, and agent provides a clear date and notification enrollment."
+  }
+}

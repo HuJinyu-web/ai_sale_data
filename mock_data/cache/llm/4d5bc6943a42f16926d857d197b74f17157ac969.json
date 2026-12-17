@@ -1,0 +1,22 @@
+{
+  "key": "4d5bc6943a42f16926d857d197b74f17157ac969",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因连续两单延迟且一周无人回复而愤怒，已留一星评价并威胁拒付，客服已全额退款并升级处理，买家要求书面确认。",
+    "suggested_answer": "Thank you for your patience. I understand your frustration with the repeated late deliveries and the delayed response. I have escalated your case to our support lead and confirmed that a full refund for the affected order has been processed. A written confirmation will be sent to your email today. We are also reviewing our response times to prevent this from happening again. Please reply if you need anything else.",
+    "rationale": "Buyer's primary issue is a complaint about repeated late deliveries and poor service, with a chargeback threat, making complaint_review the dominant scenario."
+  }
+}

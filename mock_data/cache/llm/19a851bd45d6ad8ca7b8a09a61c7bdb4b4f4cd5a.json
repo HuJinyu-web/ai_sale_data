@@ -1,0 +1,18 @@
+{
+  "key": "19a851bd45d6ad8ca7b8a09a61c7bdb4b4f4cd5a",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.72,
+    "summary": "买家给出五星好评并复购窗帘，客服回复却提及床单适配问题并免费补发深口袋版本，内容与评价不匹配。",
+    "suggested_answer": "Thank you so much for the 5-star review and for ordering a second pair! We're glad the blackout curtains block the light well and that the grommets feel sturdy. If you ever have questions about fit or care for any of our products, please reach out—we're happy to help.",
+    "rationale": "The buyer posted a positive product review, so the segment is best classified as complaint_review with product_consult secondary, though the agent reply is mismatched."
+  }
+}

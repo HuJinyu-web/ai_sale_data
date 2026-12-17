@@ -1,0 +1,19 @@
+{
+  "key": "74c8fb1a1c476b92c01cb71987f0074ffa61899c",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“标签已创建”，需周六前收到，客服已发起承运商调查并承诺48小时无进展则免费补发。",
+    "suggested_answer": "Thank you for reaching out. I understand you need the order before Saturday. I have submitted a carrier investigation for your tracking number. If there is no movement within 48 hours, I will arrange a replacement at no cost to you. I have also refunded the expedited shipping fee and opened a lost-parcel claim. If you would prefer a reshipment instead, please reply and I will arrange it. We will keep you updated on the investigation status.",
+    "rationale": "Buyer reports stalled tracking and a deadline, which is an order-tracking issue; agent response is concrete and policy-compliant."
+  }
+}

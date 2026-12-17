@@ -1,0 +1,18 @@
+{
+  "key": "f9334348e88e09833c84b60d7dcfb408a8e2fd8e",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈订单显示已送达但门口无包裹，要求联系承运商核查；客服称包裹在本地站点并将持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry your order shows as delivered but wasn't at your door. I've noted the tracking details and will contact the carrier to confirm the parcel's location and delivery status. I'll monitor the case and update you as soon as I have information. If the package doesn't appear within the next 24–48 hours, please let us know so we can review the next steps with you.",
+    "rationale": "Buyer reports a delivered-but-missing parcel and asks the agent to check with the carrier, which is an order tracking issue."
+  }
+}

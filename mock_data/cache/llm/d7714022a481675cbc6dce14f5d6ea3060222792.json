@@ -1,0 +1,19 @@
+{
+  "key": "d7714022a481675cbc6dce14f5d6ea3060222792",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反馈订单显示已送达但门口无包裹，要求联系承运商核查；客服已发起承运商调查并承诺48小时内无进展则免费补发。",
+    "suggested_answer": "Hello, thank you for reaching out. I'm sorry your order shows as delivered but was not left at your door. I have submitted a carrier investigation for tracking number AB57856B. If there is no tracking movement within 48 hours, we will ship a replacement at no cost. I have also escalated this to the carrier and flagged your account for a free replacement if the scan does not update by tomorrow. No action is needed from you at this time. We will follow up with any updates.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks the agent to check with the carrier, which is a clear order-tracking/delivery-exception case."
+  }
+}

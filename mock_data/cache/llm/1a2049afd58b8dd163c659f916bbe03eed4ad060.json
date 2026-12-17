@@ -1,0 +1,20 @@
+{
+  "key": "1a2049afd58b8dd163c659f916bbe03eed4ad060",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因尺码错误要求取消订单，客服说明包裹已交承运商，提供拒收或退货标签方案并确认退款时效。",
+    "suggested_answer": "I'm sorry the size wasn't right. Since the order is already with the carrier, we can't change the address. You may refuse the delivery, and once it is returned to us, your refund will post within 3 to 5 business days. Alternatively, once it arrives, I can issue a prepaid return label so you can send it back. Please let me know which option you prefer.",
+    "rationale": "Buyer requests cancellation due to wrong size, and the agent explains refusal/return options and refund timing."
+  }
+}

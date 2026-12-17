@@ -1,0 +1,16 @@
+{
+  "key": "20c469b9fd3bf8c5d4c5ec5716ddfaaa59fb58b0",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问面料阻燃性及合规声明，客服提供Prop 65合规信息并发送证书，但未明确回应阻燃问题。",
+    "suggested_answer": "Thank you for your inquiry. Our fabric is Prop 65 compliant, and the required warning labeling is included on the packaging insert. Regarding flame retardancy, please note that this product is not certified as flame retardant unless explicitly stated. We have sent the compliance certificate; if you need a signed compliance declaration for your hotel project, please confirm and we will arrange it.",
+    "rationale": "Buyer explicitly requests flame retardancy and a signed compliance declaration, making compliance_cert the primary scenario."
+  }
+}

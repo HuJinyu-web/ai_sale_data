@@ -1,0 +1,18 @@
+{
+  "key": "b6bb111463ad4dc75ca79f01e90198f1e817683f",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服发起承运商调查并退款加急运费，提供补发选项。",
+    "suggested_answer": "I'm sorry for the worry caused by the stalled tracking. I've opened a carrier investigation for your package. If there's no movement within 48 hours, I'll arrange a free replacement. I've also refunded the expedited shipping fee. Please reply if you'd prefer a reshipment now, and I'll take care of it.",
+    "rationale": "Buyer asks about stalled tracking; agent handles with carrier investigation and refund, so scenario is order_tracking."
+  }
+}

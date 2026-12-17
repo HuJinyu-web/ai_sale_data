@@ -1,0 +1,21 @@
+{
+  "key": "31427ee86a72e60bb4e1dd54a50df9eb532b7648",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related",
+      "escalate"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞多日，急需周六前收到，并已支付加急运费，客服称将优先补发但尚未解决。",
+    "suggested_answer": "Thank you for your patience. I understand this is time-sensitive for your guests on Saturday. I have escalated your order to our logistics team for priority handling and will monitor it closely. You will receive updated tracking information by email as soon as it becomes available. If the package does not show movement within the next 24 hours, please reply here and we will review the best available option for you, including your expedited shipping charge.",
+    "rationale": "Buyer's main issue is stalled shipment tracking with a deadline, while the expedited shipping fee is secondary."
+  }
+}

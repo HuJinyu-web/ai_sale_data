@@ -1,0 +1,21 @@
+{
+  "key": "d59dcfb2cbd728a1dd31120457426c9a590bb894",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "escalate"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞多日，急需周六前收到，并已支付加急运费；客服称已安排优先补发但尚未解决。",
+    "suggested_answer": "I'm sorry for the delay and understand you need this before Saturday. I can see the shipment has not moved as expected. I have escalated this to our logistics team for priority handling and will follow up with you as soon as there is a confirmed update. Because you paid for expedited shipping, I will also review your order for any applicable shipping adjustment once the delivery outcome is confirmed. Thank you for your patience.",
+    "rationale": "Buyer's primary issue is stalled shipment tracking with a deadline, while expedited shipping cost is secondary."
+  }
+}

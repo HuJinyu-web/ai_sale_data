@@ -1,0 +1,18 @@
+{
+  "key": "61c66a9607a1e86de3ed5a48881d73a882a32a35",
+  "payload": {
+    "scenario": "stock_availability",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.85,
+    "summary": "买家询问窗帘是否接受预订及补货尺寸顺序，客服告知补货日期并加入通知名单。",
+    "suggested_answer": "Thank you for reaching out. We do not currently accept preorders for the {color} curtains, but the King size is scheduled to restock on the 18th. I have added you to the notify list so you will receive an email as soon as it is available. I have also noted your King size preference so fulfillment can prioritize it. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks about preorders and restock timing, which is primarily stock availability with a product consult secondary."
+  }
+}

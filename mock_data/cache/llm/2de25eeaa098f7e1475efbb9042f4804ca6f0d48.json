@@ -1,0 +1,20 @@
+{
+  "key": "2de25eeaa098f7e1475efbb9042f4804ca6f0d48",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.82,
+    "summary": "买家因颜色与图片不符申请退款，并询问无打印机时是否有二维码退货方式；客服回复了换货与退款时效但未直接回答二维码问题。",
+    "suggested_answer": "Thanks for reaching out. I'm sorry the color arrived darker than expected. I can set up a return or exchange for order [ORDER:4247A6D6] and send a prepaid return label at no cost. Since you don't have a printer, a QR code return option is available at many drop-off locations—please confirm and I'll provide the QR code instead of a printable label. Once the return is scanned, refunds typically post in 3–5 business days, though some banks may take up to 10. If it hasn't posted by day 10, reply here and I'll escalate.",
+    "rationale": "Buyer requests a refund due to color mismatch, which is a return/refund request with a secondary quality concern, and the agent's reply leaves the QR-code question unresolved."
+  }
+}

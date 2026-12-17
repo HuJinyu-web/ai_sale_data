@@ -1,0 +1,18 @@
+{
+  "key": "86eb96a0ba7bf286cab374d0be34286e79242d21",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，客服发起承运商调查、退款加急运费并开启丢件索赔。",
+    "suggested_answer": "I'm sorry your package has not moved and that the estimated delivery date has passed. I have opened a carrier investigation and a lost-parcel claim for your order. I have also refunded the expedited shipping fee. If there is no tracking movement within 48 hours, I can arrange a replacement shipment at no cost. Please reply if you would prefer a reshipment now, and I will take care of it.",
+    "rationale": "Buyer's primary issue is stalled tracking and a missed delivery date, handled with a carrier investigation, shipping-fee refund, and lost-parcel claim."
+  }
+}

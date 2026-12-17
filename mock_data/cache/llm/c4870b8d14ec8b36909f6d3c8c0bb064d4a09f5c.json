@@ -1,0 +1,16 @@
+{
+  "key": "c4870b8d14ec8b36909f6d3c8c0bb064d4a09f5c",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套及洗涤烘干方式，客服回复了材质认证与洗护说明但未直接回答枕套数量。",
+    "suggested_answer": "Thank you for your question. The duvet cover set includes matching pillow shams; the exact quantity depends on the size you select, and the product listing photos show the full set contents. It is 100% long staple cotton, 400 thread count, OEKO-TEX certified, pre-shrunk, machine washable cold, and can be tumble dried on low with less than 3% shrinkage. Please let us know if you need help choosing the right size.",
+    "rationale": "Buyer asks product details about included shams and care instructions; agent answered care but missed the sham count, so scenario is product_consult."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "979d6423e607dbaa52640bb0c9f4b505c8341377",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.62,
+    "summary": "客服确认买家反馈的褪色不均属于染色批次缺陷，已全额退款并上报质检。",
+    "suggested_answer": "Thank you for letting us know about the uneven fade. That is not the quality we expect, and we have flagged the dye lot to our QC team. A full refund has been issued to your original payment method; please allow a few business days for it to appear. If you would like a replacement from a different batch instead, just reply and we will arrange it.",
+    "rationale": "Agent identifies uneven fade as a dye-lot defect and issues a refund, so the driver is a quality defect rather than a return request."
+  }
+}

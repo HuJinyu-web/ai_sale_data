@@ -1,0 +1,18 @@
+{
+  "key": "12bd88fc0daa173e5e1a6f9cc8a8a3c31c63e866",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问换King尺寸的退货流程及退款时长，客服提供预付退货标签和QR码选项。",
+    "suggested_answer": "Thanks for reaching out. Since you're within the 30-day window, I've issued a prepaid return label under Your Orders. Once the return is scanned, your refund is posted within 3–5 business days, though your bank may take up to 10 days to show it. For a printer-free option, select 'No printer' on the return page and show the QR code at your nearest UPS location. If you'd like to exchange for a King size, please let me know and I can guide you through placing the new order.",
+    "rationale": "Buyer asks about return process and refund timing; agent gives clear policy-compliant steps, so scenario is return_refund."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "key": "30e2336e699d36c019f4df5b487d37dc7a9ece36",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但门口无包裹，要求联系承运商核查；客服称包裹仍在运输中并已发起承运商追踪，24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I'm sorry to hear your order shows as delivered but was not at your door. I've opened a trace with the carrier and will follow up within 24 hours. In the meantime, please check around your property and with neighbors, and confirm the shipping address on the order. If the package is not located, we will make it right per our delivery policy.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks the agent to check with the carrier, which is an order tracking/delivery exception issue."
+  }
+}

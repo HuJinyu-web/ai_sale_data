@@ -1,0 +1,16 @@
+{
+  "key": "40ce2d7ddde6e9d1e827c7cdbf7720601ed23e44",
+  "payload": {
+    "scenario": "stock_availability",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问King尺寸何时补货，客服说明为暂时缺货并告知大致补货顺序，未承诺具体日期。",
+    "suggested_answer": "Thanks for reaching out. The King size is temporarily out of stock rather than discontinued, and our next shipment is expected to clear customs this week. Full/Queen typically restocks first, with King following about a week later. I can't confirm an exact date yet, but I'll email you as soon as King is available again.",
+    "rationale": "Buyer asks about restock timing for a specific size, which is a clear stock availability inquiry."
+  }
+}

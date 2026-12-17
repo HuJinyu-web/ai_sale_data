@@ -1,0 +1,18 @@
+{
+  "key": "1045c5c50d22c2534e13c394a22cbfa0dd9f1531",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家要求将订单商品换为King尺寸并询问退货流程，客服已安排换货并发送预付退货标签。",
+    "suggested_answer": "I'd be happy to help you exchange this for a King size. I'll create the replacement order and send you a prepaid return label for the original item at no extra charge. Once you receive the label, please pack the original item securely and drop it off at the carrier. Your King-size replacement will be processed right away. Let me know if you have any other questions.",
+    "rationale": "Buyer explicitly requests an exchange and asks about the return process, which the agent resolves with a prepaid label."
+  }
+}

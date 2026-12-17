@@ -1,0 +1,18 @@
+{
+  "key": "32c1c184bbab94f6c28f7cf0541011ff914c8aad",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，询问包裹去向，客服称已安排优先补发但尚未送达。",
+    "suggested_answer": "Thank you for your patience. I understand your frustration with the delayed tracking and missed delivery estimate. I have escalated this to our logistics team and confirmed that a replacement is being processed with priority handling. You will receive updated tracking information by email as soon as it ships. If the package does not show movement within the next 24–48 hours, please reply here and we will review further options for you.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, which maps to order_tracking; agent response is concrete but resolution is still pending."
+  }
+}

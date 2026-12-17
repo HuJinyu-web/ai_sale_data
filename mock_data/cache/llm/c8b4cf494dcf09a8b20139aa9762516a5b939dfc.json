@@ -1,0 +1,16 @@
+{
+  "key": "c8b4cf494dcf09a8b20139aa9762516a5b939dfc",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套，客服未直接回答，仅介绍产品材质和认证。",
+    "suggested_answer": "Thank you for your question. The duvet cover set includes matching pillow shams. For this specific SKU, the set typically includes one duvet cover and two pillow shams, though the exact contents can vary by size. Please check the 'What's Included' section on the product page for confirmation. If you need further assistance, feel free to ask.",
+    "rationale": "Buyer asks about included pillow shams, a product detail question, but agent reply is off-topic and does not resolve it."
+  }
+}

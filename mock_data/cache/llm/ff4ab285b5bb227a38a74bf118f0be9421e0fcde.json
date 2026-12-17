@@ -1,0 +1,16 @@
+{
+  "key": "ff4ab285b5bb227a38a74bf118f0be9421e0fcde",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问捆绑折扣与优惠券叠加规则，客服说明价格匹配及订阅优惠不可叠加。",
+    "suggested_answer": "Thanks for reaching out. The bundle discount shown on the product page should apply at checkout; if it doesn't, please send us your order ID and we'll review it. Our on-page coupons cannot be combined with Subscribe & Save, but Subscribe & Save already includes a 5% discount on every delivery. We also honor a 14-day price match on our own listings—if the price drops within that window, send us the order ID and we'll refund the difference.",
+    "rationale": "Buyer asks about discount and coupon stacking, and agent gives clear policy-compliant pricing guidance."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "key": "99e1b9fd0a3c9738898289d62e1b3d3aa99b1df6",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund",
+      "quality_issue"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因面料与宣传不符愤怒投诉并威胁留差评，客服已全额退款并升级处理。",
+    "suggested_answer": "I'm truly sorry the fabric did not match what was advertised, and I understand why you're upset. Your order has been fully refunded, and I've escalated this to our support lead so you'll hear from us today. A written confirmation is on its way to your email, and we've added a goodwill credit with no obligation to use it. We take your feedback seriously and will review the listing details. If there's anything else we can do, please let us know.",
+    "rationale": "Buyer's primary issue is an angry complaint about a misleading listing with a review threat, which the agent resolved via refund and escalation."
+  }
+}

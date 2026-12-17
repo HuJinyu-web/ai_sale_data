@@ -1,0 +1,16 @@
+{
+  "key": "c730fe071397ed963422559885e2acedd43d004f",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问Full/Queen与King尺寸差异及14英寸床垫适配性，客服回复未直接回答尺寸问题。",
+    "suggested_answer": "Thanks for reaching out! The Full/Queen set includes one duvet cover and two pillow shams, while the King set includes one larger duvet cover and two king-size shams. For a 14-inch-deep mattress, we recommend checking the product's size chart for the recommended mattress depth; if you share the exact product listing, we can confirm the fit for you.",
+    "rationale": "Buyer asks a sizing question about duvet cover sets, but the agent reply does not address the size difference or mattress depth."
+  }
+}

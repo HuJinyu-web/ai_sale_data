@@ -1,0 +1,18 @@
+{
+  "key": "7eade756ccdfaaf3c4ae62e530e1571ec41f0a17",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家询问为何销售税比上一单高，客服解释可能是预授权冻结并请其提供截图。",
+    "suggested_answer": "Thank you for reaching out. Sales tax is calculated based on the item price and the shipping address at checkout, so it can vary between orders. I can only see one settled charge on our side; the additional line is most likely a temporary authorization hold that should drop off within 3–5 business days. If it does settle, please send us a screenshot and we will review it and refund any duplicate charge right away.",
+    "rationale": "Buyer asks about a higher sales tax charge, which is a payment/tax billing question handled by the agent with a hold explanation."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "c6dff3d0c13d0be45177737b1a4a35a8b2d21c83",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞且预计送达已过，询问包裹去向并要求若丢失则补发；客服已发起承运商调查、退款加急运费并开启丢件索赔，补发待买家确认。",
+    "suggested_answer": "I'm sorry your package hasn't moved and missed its estimated delivery. I've opened a carrier investigation for your tracking number and refunded the expedited shipping fee. If there is no movement within 48 hours, I can arrange a free replacement shipment. Since you need it for the weekend, please reply confirming whether you'd prefer a reshipment now or a full refund, and I'll take care of it right away.",
+    "rationale": "Buyer's primary issue is stalled tracking and a missing package, which maps to order_tracking; the agent responded with investigation and refund/reship options."
+  }
+}

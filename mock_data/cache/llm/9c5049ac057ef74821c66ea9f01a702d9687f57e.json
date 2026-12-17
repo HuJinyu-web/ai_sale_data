@@ -1,0 +1,18 @@
+{
+  "key": "9c5049ac057ef74821c66ea9f01a702d9687f57e",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞且预计送达已过，要求尽快补发；客服已发起承运商调查并安排优先补发。",
+    "suggested_answer": "I'm sorry your package has been delayed. I've opened a carrier investigation for your tracking number. Since you need it for the weekend, I've arranged a replacement to ship today with priority handling, and you'll receive tracking by email. If the original package arrives later, please let us know so we can help with the return.",
+    "rationale": "Buyer asks about a stalled shipment and replacement; agent resolves with investigation and priority reshipment."
+  }
+}

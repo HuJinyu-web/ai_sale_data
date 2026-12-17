@@ -1,0 +1,20 @@
+{
+  "key": "c398db29044816f2ff98eb60b19dd95530313a84",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因颜色与图片不符申请退款，客服提供换货及免打印退货标签方案。",
+    "suggested_answer": "I'm sorry the color arrived darker than expected. I can process an exchange for the King size and send a prepaid return label for the original at no extra charge. Since you don't have a printer, please choose the 'No printer' option on the return page and show the QR code at your nearest UPS location. Let me know if you'd prefer a refund instead, and I'll be glad to help.",
+    "rationale": "Buyer requests refund due to color mismatch, which is a return/refund matter with a quality-related secondary issue; agent resolves with exchange and QR return label."
+  }
+}

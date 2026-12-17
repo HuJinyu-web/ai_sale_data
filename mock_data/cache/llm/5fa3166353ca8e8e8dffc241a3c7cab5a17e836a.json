@@ -1,0 +1,18 @@
+{
+  "key": "5fa3166353ca8e8e8dffc241a3c7cab5a17e836a",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家要求将订单商品换成King尺寸并询问退货流程，客服承诺免费换货并发送预付标签，但未回应无打印机问题且回复内容偏离换货主题。",
+    "suggested_answer": "I've set up the King size exchange and a prepaid return label will be emailed to you. Since you don't have a printer, you can show the QR code at a nearby drop-off location, or I can mail you a physical label. Once the original item is scanned by the carrier, your replacement will ship. Please reply if you'd prefer the mailed label.",
+    "rationale": "Buyer explicitly requests a size exchange and return process, which is a return/refund scenario, though the agent's final reply is off-topic and leaves the no-printer question unresolved."
+  }
+}

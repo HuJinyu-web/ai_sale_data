@@ -1,0 +1,18 @@
+{
+  "key": "3d750427e88fd573b7c91a8d9c13e98e3219b08f",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家咨询购买后降价能否价保，以及优惠券能否与订阅省叠加，客服均给出明确政策答复。",
+    "suggested_answer": "We offer a 14-day price match on our own listings. If the price drops within that window, please send us the order ID and we will refund the difference. Regarding coupons, the on-page coupon cannot be combined with Subscribe & Save, but the subscription itself already saves 5% on every delivery. Let us know if you have any other questions.",
+    "rationale": "Buyer asks about price match and coupon stacking, both pricing/promotion topics, and agent provides clear policy answers."
+  }
+}

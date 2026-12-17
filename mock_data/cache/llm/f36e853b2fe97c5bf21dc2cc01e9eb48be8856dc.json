@@ -1,0 +1,20 @@
+{
+  "key": "f36e853b2fe97c5bf21dc2cc01e9eb48be8856dc",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "complaint_risk"
+    ],
+    "confidence": 0.72,
+    "summary": "买家留1星评价称冷水洗一次后被套褪色不均、图片误导；客服回复却答非所问地提到床笠尺寸问题并免费补发深口袋款。",
+    "suggested_answer": "Thank you for your review, and I'm sorry the duvet cover faded unevenly after a cold wash. That isn't the experience we want for you. Please check your messages so we can review your order and make this right, including replacement or refund options under our policy. We'll also share your feedback about the listing photos with our product team.",
+    "rationale": "Buyer posts a 1-star review about fading and misleading photos, while the agent reply addresses an unrelated fitted-sheet issue, making this a complaint-review segment with a quality concern."
+  }
+}

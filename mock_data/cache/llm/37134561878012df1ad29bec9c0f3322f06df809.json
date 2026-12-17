@@ -1,0 +1,20 @@
+{
+  "key": "37134561878012df1ad29bec9c0f3322f06df809",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色（订的是{color}却收到Charcoal），客服确认属生产缺陷并批准全额退款、无需退货。",
+    "suggested_answer": "Thank you for letting us know, and I'm sorry you received the wrong color. I've reviewed the photos and confirmed this is a fulfillment/quality error on our side. I've approved a full refund of {refund_amount} to your original payment method, and you do not need to return the item. I've also reported this batch to our QC team to prevent it from happening again. Please allow a few business days for the refund to appear. If you'd like to reorder the correct color, I'm happy to help confirm availability.",
+    "rationale": "Buyer reports receiving the wrong color item, which is a quality/fulfillment defect, and the agent resolved it with a full refund."
+  }
+}

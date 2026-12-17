@@ -1,0 +1,18 @@
+{
+  "key": "15df10edf081a2bc198d87318ec0ca5ca5b7cc83",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询床品材质是否适合敏感肌及洗涤烘干方式，客服未直接回答材质问题。",
+    "suggested_answer": "Thank you for reaching out. I want to make sure you get accurate information for your sensitive skin. Could you please confirm the exact product title or SKU so I can verify the material composition? In general, our cotton options are breathable and gentle, while microfiber is soft and lightweight. For care, most of our bedding sets are machine washable; tumble drying on low is typically safe, but I will confirm the specific care instructions for your item once you share the SKU.",
+    "rationale": "Buyer asks about material and care for sensitive skin; agent replies are off-topic and do not resolve the product question."
+  }
+}

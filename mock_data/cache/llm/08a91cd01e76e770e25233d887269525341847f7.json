@@ -1,0 +1,20 @@
+{
+  "key": "08a91cd01e76e770e25233d887269525341847f7",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.82,
+    "summary": "买家反馈染色不均的色差缺陷，客服已全额退款并上报质检，买家留下邮箱要求联系。",
+    "suggested_answer": "Thank you for your patience. We're sorry again about the uneven fade, which we've confirmed as a dye lot defect. A full refund has been issued, and the batch has been reported to our QC team. For any further questions, please reply here through Amazon messages so we can assist you securely. We appreciate your feedback and hope to serve you better next time.",
+    "rationale": "Buyer's issue is a dye-lot defect (quality), already refunded by the agent, with a PII email request."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "9a0227acefb7a9ffa0fbb97d77e9ee7657654179",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 2,
+    "flags": [],
+    "confidence": 0.55,
+    "summary": "仅有一条客服回复，感谢买家再次购买遮光窗帘，无买家提问或明确诉求。",
+    "suggested_answer": "Thank you for coming back for a second pair of our blackout panels! We're glad the first set worked out well for you. If you need help with sizing, care instructions, or matching accessories for the new pair, just let us know and we'll be happy to assist.",
+    "rationale": "Only an agent message is present with no buyer request, so the segment is low-value and the scenario is inferred from the product-related context."
+  }
+}

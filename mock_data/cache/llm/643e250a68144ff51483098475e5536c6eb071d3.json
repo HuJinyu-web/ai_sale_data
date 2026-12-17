@@ -1,0 +1,18 @@
+{
+  "key": "643e250a68144ff51483098475e5536c6eb071d3",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流停滞多日且预计送达已过，询问包裹位置并抱怨加急运费，客服已开查并安排补发。",
+    "suggested_answer": "Hi, thank you for your patience. I understand your frustration with the stalled tracking and the missed delivery estimate. I have escalated the carrier trace and confirmed your replacement is scheduled to ship today with priority handling. You will receive tracking by email as soon as it is available. I will continue monitoring this order and update you within 24 hours. If the original package arrives in the meantime, please let us know so we can advise on the next steps.",
+    "rationale": "Buyer's primary issue is a stalled shipment past the delivery estimate, handled with a carrier trace and replacement."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "0d347c8c05a8d4e5d51e688e0289e6ae0a2c811b",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因物流轨迹多日未更新而担忧，询问订单位置并要求若丢失则补发；客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Thanks for reaching out. I understand your concern about the tracking not updating. Your parcel is currently at the local delivery station and should be out for delivery soon. I've escalated this to the carrier and will monitor it closely. If the tracking does not update by tomorrow, we will arrange a free replacement for you—no further action is needed on your end. I'll keep you posted as soon as there is any movement.",
+    "rationale": "Buyer's primary issue is stalled tracking and delivery timing, with a conditional replacement request; agent response is concrete and policy-compliant."
+  }
+}

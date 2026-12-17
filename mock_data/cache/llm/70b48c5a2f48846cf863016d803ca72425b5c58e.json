@@ -1,0 +1,18 @@
+{
+  "key": "70b48c5a2f48846cf863016d803ca72425b5c58e",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，询问包裹位置；客服说明包裹在本地派送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I understand your concern about the delayed tracking on order [ORDER:81183BE0]. The latest update shows the parcel is at the local delivery station and should be out for delivery soon. I will continue monitoring the shipment and notify you as soon as there is any movement. If there is no update within the next 48 hours, please reply here and we will investigate further with the carrier.",
+    "rationale": "Buyer asks where a stalled, overdue package is, which is clearly order tracking; agent gives a concrete status and follow-up commitment."
+  }
+}

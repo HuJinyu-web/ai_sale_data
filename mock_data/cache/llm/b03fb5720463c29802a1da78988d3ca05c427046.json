@@ -1,0 +1,18 @@
+{
+  "key": "b03fb5720463c29802a1da78988d3ca05c427046",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家订单物流停滞在“标签已创建”，急需周六前收到；客服发起承运商调查并安排免费优先补发。",
+    "suggested_answer": "I'm sorry your order is still showing 'label created.' I've submitted a carrier investigation for your tracking number. Since you need it before Saturday, I've scheduled a replacement to ship today with priority handling at no cost. You'll receive tracking by email. If the original package later arrives, please let us know so we can help with return instructions.",
+    "rationale": "Buyer reports stalled tracking and urgent delivery need; agent resolves with carrier investigation and free replacement."
+  }
+}

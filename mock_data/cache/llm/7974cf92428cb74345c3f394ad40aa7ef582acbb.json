@@ -1,0 +1,20 @@
+{
+  "key": "7974cf92428cb74345c3f394ad40aa7ef582acbb",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "complaint_risk"
+    ],
+    "confidence": 0.72,
+    "summary": "买家给3星评价，称毛巾偏薄且有一条抽丝；客服回复却误谈床笠深袋问题并称已免费补发，答非所问。",
+    "suggested_answer": "Thank you for your feedback. We're sorry the towels arrived thinner than expected and that one had a pulled thread. We'd like to make this right—please reach out through your order so we can arrange a replacement or refund for the defective towel. We'll also share your comments on thickness with our product team.",
+    "rationale": "Buyer's main issue is product quality (thin towels, pulled thread), while the agent reply is off-topic and mentions an unrelated free replacement."
+  }
+}

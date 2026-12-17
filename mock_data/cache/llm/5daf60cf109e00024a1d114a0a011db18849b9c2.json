@@ -1,0 +1,20 @@
+{
+  "key": "5daf60cf109e00024a1d114a0a011db18849b9c2",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "negative",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.72,
+    "summary": "买家给2星评价，反映床单柔软但床笠尺寸偏小、每晚滑脱，且配送延迟四天。",
+    "suggested_answer": "Thank you for your feedback. We're sorry the fitted sheet doesn't stay on your 14-inch mattress and that your order arrived late. Our fitted sheets are designed for mattresses up to 14 inches, but fit can vary by mattress type. Please reach out to us through your order page so we can review your order and help with a suitable solution, including checking the delivery delay.",
+    "rationale": "The main complaint is a product fit/quality issue (fitted sheet popping off), with late delivery as a secondary order-tracking concern."
+  }
+}

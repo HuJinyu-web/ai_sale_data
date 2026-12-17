@@ -1,0 +1,18 @@
+{
+  "key": "e0388dd78b8f6d80cd0e2ad4a5076f0e7f2cfc2e",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.82,
+    "summary": "买家在评论中给出3星，称毛巾价格尚可但比预期薄，且有一条抽丝。",
+    "suggested_answer": "Thank you for sharing your feedback. We're sorry the towels arrived thinner than expected and that one had a pulled thread. A pulled thread can usually be trimmed carefully with scissors without affecting use, but if it's unraveling or the thickness isn't what you hoped for, please reach out to us through your order so we can review options such as a replacement or return under our standard policy. We appreciate the chance to make this right.",
+    "rationale": "Buyer reports a product defect (thin fabric, pulled thread) in a review, which is a quality issue rather than a pricing matter."
+  }
+}

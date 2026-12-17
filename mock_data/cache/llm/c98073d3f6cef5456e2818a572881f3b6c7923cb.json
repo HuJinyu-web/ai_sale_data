@@ -1,0 +1,20 @@
+{
+  "key": "c98073d3f6cef5456e2818a572881f3b6c7923cb",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色商品，要求退款，客服已确认退款并记录问题。",
+    "suggested_answer": "I'm very sorry you received the wrong color. I've processed your refund as requested, and it should appear within 3-5 business days. I've also reported this to our fulfillment team to prevent similar errors. Thank you for letting us know, and we apologize for the inconvenience.",
+    "rationale": "Buyer reports receiving wrong color item, which is a quality/fulfillment issue, and requests refund; agent resolves it."
+  }
+}

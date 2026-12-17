@@ -1,0 +1,20 @@
+{
+  "key": "c2ca79a1ce16d7717944c867861bb8e71c077e3d",
+  "payload": {
+    "scenario": "other",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 2,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.55,
+    "summary": "买家在评价中留下邮箱要求联系，未说明具体问题，无法归类到明确场景。",
+    "suggested_answer": "Thank you for reaching out. For your privacy and security, please avoid sharing personal contact details in reviews. To help you quickly, please reply here with the specific issue you'd like us to resolve (for example, product question, order status, or return request), or contact us through the Amazon Message Center so we can assist you properly.",
+    "rationale": "Buyer only asks for email contact without stating a concrete issue, so the scenario is ambiguous and the segment has low training value."
+  }
+}

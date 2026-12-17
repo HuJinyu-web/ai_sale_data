@@ -1,0 +1,18 @@
+{
+  "key": "a19945dd4e00272a3598374bc1e024e0b98e6cc2",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家申请将订单商品换为King尺寸并询问退货流程，随后询问无打印机时是否有二维码退货标签；客服已安排换货并发送预付标签，但未直接回答二维码问题。",
+    "suggested_answer": "I've set up the King size exchange and a prepaid return label for the original item at no extra charge. For the QR code option: yes, we can provide a printer-free QR return code instead of a printable label. Please confirm and I'll send the QR code to your email so you can drop the package at the carrier. Refunds typically post in 3–5 business days, and some banks may hold up to 10; if it hasn't posted by day 10, reply here and I'll escalate.",
+    "rationale": "Buyer requests an exchange and return-label process, which is a return/refund matter; the agent's final reply missed the QR-code question."
+  }
+}

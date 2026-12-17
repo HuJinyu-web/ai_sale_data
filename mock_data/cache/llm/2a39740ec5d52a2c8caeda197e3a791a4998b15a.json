@@ -1,0 +1,18 @@
+{
+  "key": "2a39740ec5d52a2c8caeda197e3a791a4998b15a",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问商品是否有优惠券并提到上周价格更低，客服转交业务团队提供批量报价并确认已发送邮件。",
+    "suggested_answer": "Thanks for reaching out. I'm sorry we can't confirm a coupon for this item right now, but I've forwarded your request to our business team for a volume pricing quote. They will email you within one business day. If you don't see the quote, just reply here and I'll follow up for you.",
+    "rationale": "Buyer asks about a coupon and lower prior price, and the agent routes a volume-pricing quote, making this a pricing/promo case."
+  }
+}

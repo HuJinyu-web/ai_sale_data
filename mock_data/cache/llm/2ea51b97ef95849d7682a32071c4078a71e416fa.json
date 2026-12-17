@@ -1,0 +1,18 @@
+{
+  "key": "2ea51b97ef95849d7682a32071c4078a71e416fa",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家订单物流停滞且超预计送达，询问包裹位置；客服发起承运商调查并安排免费补发，买家确认周末前需要。",
+    "suggested_answer": "I'm sorry your package has stalled in transit. I've opened a carrier investigation for your tracking number. If there is no movement within 48 hours, I will ship a replacement at no cost. Since you need it for the weekend, I've scheduled the replacement to ship today with priority handling, and you'll receive tracking by email.",
+    "rationale": "Buyer's primary issue is stalled tracking and missing delivery, and the agent resolved it with a carrier investigation and replacement."
+  }
+}

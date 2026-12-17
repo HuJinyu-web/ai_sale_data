@@ -1,0 +1,18 @@
+{
+  "key": "12e2d288aae7293fcebbde1d221efc7cc34beeb6",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.72,
+    "summary": "买家反馈产品染色不均/褪色，客服确认为染料批次缺陷并已全额退款、上报质检。",
+    "suggested_answer": "Thank you for letting us know about the uneven fade on your item. That is not the quality we expect, and we have recorded it as a dye-lot defect. A full refund has been issued to your original payment method, and the batch has been reported to our quality team for review. If you have photos or the batch code, they would help us investigate further. We apologize for the inconvenience and appreciate your patience.",
+    "rationale": "The core issue is a dye-lot fading defect, which is a quality problem even though a refund was issued."
+  }
+}

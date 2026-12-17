@@ -1,0 +1,21 @@
+{
+  "key": "cf70b06e18b48c1a299014f95cf68a2d3ca0dde2",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.86,
+    "summary": "买家要求将订单数量从一件改为两件，但订单已交承运商；客服说明无法修改，并解释拒收后自动退款的流程。",
+    "suggested_answer": "Thanks for reaching out. Since your order has already been handed to the carrier, we’re unable to change the quantity or address at this stage. If you no longer want the item, you can refuse delivery when it arrives. Once the package is returned to our warehouse, your refund will be processed automatically and no return label is needed. If you still need two units, please place a separate order for the additional quantity. Let us know if you need help with that.",
+    "rationale": "Buyer primarily requests an order quantity change after shipment, with tracking and refusal/refund details as secondary topics."
+  }
+}

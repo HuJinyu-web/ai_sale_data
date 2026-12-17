@@ -1,0 +1,20 @@
+{
+  "key": "1bc0f3973d666db4bbf7766519f61f36bea6007f",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色商品，要求退款而非换货，客服已安排免费退货但退款尚未处理。",
+    "suggested_answer": "I'm sorry again for the wrong color and for the frustration this has caused. I understand you prefer a refund rather than the replacement. I've noted your request and will process the refund as soon as the return is received, with free prepaid return shipping. Please reply if you need the return label resent or have any questions about the refund timeline.",
+    "rationale": "Buyer received wrong color item and requested refund, which is a quality/fulfillment issue with a secondary return-refund request."
+  }
+}

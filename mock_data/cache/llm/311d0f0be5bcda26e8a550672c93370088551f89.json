@@ -1,0 +1,16 @@
+{
+  "key": "311d0f0be5bcda26e8a550672c93370088551f89",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.72,
+    "summary": "客服回复买家关于毛巾抽丝的反馈，已安排补发并转达工厂。",
+    "suggested_answer": "Thank you for letting us know about the pulled thread in your towel set. We're sorry for the defect and have arranged a replacement set to be sent to you at no cost. Your feedback has been shared with our mill so we can improve quality control. If the replacement hasn't arrived within the expected timeframe, or if you notice any issue with it, please reach out and we'll be glad to help.",
+    "rationale": "Buyer reported a pulled thread (product defect), so this is a quality issue handled with a replacement rather than a return/refund."
+  }
+}

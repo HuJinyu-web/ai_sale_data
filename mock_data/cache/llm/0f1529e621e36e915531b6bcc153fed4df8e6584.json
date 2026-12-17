@@ -1,0 +1,18 @@
+{
+  "key": "0f1529e621e36e915531b6bcc153fed4df8e6584",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.85,
+    "summary": "买家反映订单被重复扣款，客服却发送了商业发票，未直接核查扣款问题。",
+    "suggested_answer": "Thank you for reaching out. I understand you were charged twice for order D5441DF5. I have escalated this to our payments team to review the duplicate charge. You will receive an update within 1-2 business days. If the duplicate charge is confirmed, a refund will be issued to your original payment method. Please note I cannot confirm the charge status from this message alone. Thank you for your patience.",
+    "rationale": "Buyer reports a duplicate charge, which is a payment issue, but the agent responded with an invoice instead of addressing the billing concern."
+  }
+}

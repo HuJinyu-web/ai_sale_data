@@ -1,0 +1,16 @@
+{
+  "key": "c4bc7218e29dbb2f0ee1e977471b1f67d2530c89",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问商品是否有优惠券并提到上周价格更低，客服说明当前页面优惠券为九折且不可叠加。",
+    "suggested_answer": "Thanks for reaching out. The current offer on this item is a 10% off on-page coupon, which you can clip directly on the product page. Unfortunately, we're not able to stack additional discounts on top of that. Prices do change from time to time, so I'd recommend checking the page again before your next purchase. If you have any other questions, I'm happy to help.",
+    "rationale": "Buyer asks about a coupon and past lower price; agent explains the current on-page promotion without inventing discounts."
+  }
+}

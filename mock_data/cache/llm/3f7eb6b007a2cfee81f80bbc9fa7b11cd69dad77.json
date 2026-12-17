@@ -1,0 +1,18 @@
+{
+  "key": "3f7eb6b007a2cfee81f80bbc9fa7b11cd69dad77",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家已退货两周仍未收到退款，询问退款到账时间，客服回复偏离问题且未给出明确退款进度。",
+    "suggested_answer": "Thank you for your patience. I can see your return was shipped using the tracking number provided. Refunds are issued once the return is received and inspected at our warehouse, and then your bank may take up to 10 business days to post the credit. I'm unable to confirm the exact refund date from here, but I will escalate this to our returns team to check the status and follow up with you by email. You do not need to take any further action at this time.",
+    "rationale": "Buyer's main issue is a missing refund after return, which is a return/refund matter, and the agent's reply did not address the refund timeline."
+  }
+}

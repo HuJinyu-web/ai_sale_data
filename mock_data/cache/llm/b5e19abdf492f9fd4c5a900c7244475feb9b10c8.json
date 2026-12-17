@@ -1,0 +1,23 @@
+{
+  "key": "b5e19abdf492f9fd4c5a900c7244475feb9b10c8",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "quality_issue",
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因面料与宣传不符向亚马逊举报并威胁留差评，客服已全额退款并升级处理。",
+    "suggested_answer": "Thank you for your patience. I understand your frustration that the fabric did not match the listing, and I'm sorry we let you down. I have processed a full refund for order [ORDER:4BF87236] and escalated your case to our support lead, who will follow up with you today. A written confirmation is on its way to your email, and we have applied a goodwill credit with no obligation to use it. We take your feedback seriously and will review the listing details.",
+    "rationale": "Buyer reports listing misrepresentation and threatens a review, while agent resolves with refund and escalation."
+  }
+}

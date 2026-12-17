@@ -1,0 +1,16 @@
+{
+  "key": "3571ea23e696204a498c2dffb23e0aa25c3f1061",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家询问Full/Queen与King尺寸差异并提及床垫厚度，客服回复了窗帘面板尺寸和杆径信息。",
+    "suggested_answer": "Thank you for reaching out. Our curtain panels are sold as a pair, each measuring 52 by 96 inches, with eight grommets that fit a rod up to 1.6 inches in diameter. The rod is not included. For a 14-inch deep mattress, the 96-inch length should provide good coverage. If you need help choosing between Full/Queen and King, please let us know your window width and we will be happy to assist.",
+    "rationale": "Buyer asks about size differences and mattress depth; agent provides panel dimensions and grommet details, resolving the product consultation."
+  }
+}

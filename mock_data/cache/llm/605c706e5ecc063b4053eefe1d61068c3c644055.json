@@ -1,0 +1,16 @@
+{
+  "key": "605c706e5ecc063b4053eefe1d61068c3c644055",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问遮光窗帘是否适配96英寸窗户及是否含杆，客服答非所问地介绍面料与认证。",
+    "suggested_answer": "Thanks for reaching out! To confirm fit, please check the listed panel dimensions and the recommended rod width for your 96-inch window. The curtain rod is not included unless the listing states otherwise. If you share the exact SKU or listing link, I can verify the sizing and included hardware for you.",
+    "rationale": "Buyer asks a sizing and included-accessories question, but the agent replies with unrelated fabric details, leaving the consult unresolved."
+  }
+}

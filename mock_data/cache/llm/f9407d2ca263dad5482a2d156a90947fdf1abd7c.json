@@ -1,0 +1,16 @@
+{
+  "key": "f9407d2ca263dad5482a2d156a90947fdf1abd7c",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.98,
+    "summary": "买家咨询床品材质是否适合敏感肌，并询问搭配灰色床头板的颜色建议，客服已专业解答。",
+    "suggested_answer": "Thank you for reaching out! The {sku_title} is made of 100% long staple cotton with a 400 thread count and is OEKO-TEX certified, making it a gentle choice for sensitive skin. For a grey headboard, I recommend the Ivory shade—it adds warmth and pairs beautifully with grey. I'd be happy to send color swatch photos if that would help you decide.",
+    "rationale": "Buyer asks about material suitability and color matching, and the agent provides a clear, policy-compliant product answer."
+  }
+}

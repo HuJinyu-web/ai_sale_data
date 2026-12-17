@@ -1,0 +1,20 @@
+{
+  "key": "c6d52f08aab2b4c7674b1ce57ab298790b0f69fd",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "unresolved",
+    "quality_score": 2,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家请求修改订单收货地址，客服回复却答非所问地提到改为两套并产生额外费用。",
+    "suggested_answer": "Thank you for reaching out. I understand you need to update the shipping address on your order because it is going to your old apartment. I will check whether the address can still be changed before shipment. If the order has already shipped, we can review available options such as a delivery intercept or return. Please confirm the full new address so I can assist you accurately.",
+    "rationale": "Buyer asks to change shipping address, which is an order_change request; the agent reply is irrelevant and does not resolve it."
+  }
+}

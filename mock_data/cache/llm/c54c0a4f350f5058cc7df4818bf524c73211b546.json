@@ -1,0 +1,20 @@
+{
+  "key": "c54c0a4f350f5058cc7df4818bf524c73211b546",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.86,
+    "summary": "买家想将订单商品换成King尺寸并询问退货流程，同时要求将退货标签发到邮箱但表示没有打印机；客服回复退款已处理并说明到账时间。",
+    "suggested_answer": "Thanks for reaching out. For an exchange to King size, please start a return from Your Orders and select the exchange option so the replacement is reserved. Since you don't have a printer, choose the label-free return option at drop-off, or we can email the label to you—just confirm the email on file. Your refund for the returned item has been released and typically posts within 3–5 business days, up to 10 depending on your bank. Reply here if it hasn't posted by day 10 and we'll escalate.",
+    "rationale": "Buyer asks about exchange/return process and label delivery, so return_refund is primary with order_tracking secondary."
+  }
+}

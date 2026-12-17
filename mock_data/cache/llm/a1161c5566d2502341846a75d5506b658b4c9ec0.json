@@ -1,0 +1,16 @@
+{
+  "key": "a1161c5566d2502341846a75d5506b658b4c9ec0",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问捆绑折扣与购物车折扣不一致及优惠券能否与订阅省叠加，客服说明价格匹配政策及优惠券不可叠加规则。",
+    "suggested_answer": "Thanks for reaching out. The bundle discount shown on the product page may differ from the cart if the promotion has changed or if another offer is already applied. We honor a 14-day price match on our own listings—if the price drops, send us your order ID and we'll refund the difference. Regarding your question: the on-page coupon cannot be combined with Subscribe & Save, but Subscribe & Save already gives you 5% off every delivery. Let us know if you'd like help checking your cart.",
+    "rationale": "Buyer asks about discount discrepancy and coupon stacking; agent gives clear policy-compliant answers, making it a solid pricing_promo example."
+  }
+}

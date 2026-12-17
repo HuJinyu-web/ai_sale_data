@@ -1,0 +1,18 @@
+{
+  "key": "5ef764f04932c52fb81b0c1f09a0059bd3252f50",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家询问订单物流停滞多日，客服已开查件并退款加急运费，等待后续处理。",
+    "suggested_answer": "Thank you for your patience. I've confirmed your order is still in transit with the carrier and have escalated a trace with them. I've also refunded the expedited shipping fee to your original payment method. If the package is not located within 24 hours, I can arrange a replacement shipment or a full refund—just let me know which you prefer.",
+    "rationale": "Buyer's primary concern is stalled tracking for an order, and the agent handled it with a trace and shipping refund."
+  }
+}

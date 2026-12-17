@@ -1,0 +1,21 @@
+{
+  "key": "ef6d055c3a91615742c1e0230d774ab7e885e9d7",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.82,
+    "summary": "买家愤怒表示这是年度最差购物，要求全额退款并投诉卖家；客服已升级主管并承诺全额退款加免费换货。",
+    "suggested_answer": "I'm truly sorry this purchase left you so disappointed, and I understand your frustration. I've escalated your case to a supervisor and opened a review with our compliance team. To make this right, I can arrange a full refund and a free replacement at no cost to you. Please confirm whether you'd prefer the replacement or just the refund, and I'll process it right away. Thank you for giving us the chance to resolve this.",
+    "rationale": "Buyer's primary intent is an angry complaint with a refund demand and complaint threat, so complaint_review leads with return_refund secondary."
+  }
+}

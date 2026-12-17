@@ -1,0 +1,21 @@
+{
+  "key": "ff62a660b0c2dd243583823da00e22b04a65849b",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家愤怒投诉并要求全额退款，威胁投诉卖家；客服已退款、免运费并升级主管跟进。",
+    "suggested_answer": "I understand your frustration, and I'm sorry this purchase let you down. I've processed a full refund and removed the shipping charge. I've also flagged the listing for a description audit, and a supervisor will follow up within 24 hours. I'll send written confirmation of the refund to you. Your review is entirely your choice, and we've logged the root cause so this doesn't happen again. Please reply if you need anything else.",
+    "rationale": "Buyer's primary intent is an angry complaint with a refund request, and the agent resolved it with refund, fee waiver, and escalation."
+  }
+}

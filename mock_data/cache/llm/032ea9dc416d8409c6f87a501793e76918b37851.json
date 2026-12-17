@@ -1,0 +1,23 @@
+{
+  "key": "032ea9dc416d8409c6f87a501793e76918b37851",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因连续两单延迟且一周无人回复而愤怒，已留一星评价并威胁拒付；客服全额退款、升级处理并承诺书面确认。",
+    "suggested_answer": "Thank you for your patience, and I'm truly sorry for the repeated delays and the lack of response. I have refunded order {order_id} in full and escalated your case to our support lead. You will receive written confirmation by email today, along with a goodwill credit that you are under no obligation to use. If there is anything else we can do to make this right, please reply here and we will respond promptly.",
+    "rationale": "Buyer's primary issue is a complaint about repeated late deliveries and poor service, with a chargeback threat, and the agent resolved it via refund and escalation."
+  }
+}

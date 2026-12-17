@@ -1,0 +1,18 @@
+{
+  "key": "936227879afce464eb31660ce1aead2ee3e30325",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询窗帘尺寸适配及是否含杆，并询问洗涤缩水问题，客服解答后买家表示满意。",
+    "suggested_answer": "Thank you for reaching out. Our blackout curtains are available in multiple widths; please check the product listing for the exact panel dimensions to confirm fit for a 96-inch window. The curtain rod is not included. Regarding washing, the fabric is pre-shrunk and machine washable cold; tumble dry low for minimal shrinkage. If you need further sizing help, feel free to ask.",
+    "rationale": "Buyer asks product fit and care questions; agent answers, buyer satisfied."
+  }
+}

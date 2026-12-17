@@ -1,0 +1,19 @@
+{
+  "key": "eb469afd6b5dc25f7bf9171cf40fb6fcd7fb4b01",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单物流停滞且预计送达已过，询问包裹位置；客服称包裹在本地配送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I understand your order is past the estimated delivery date and the tracking has not updated. I can see the parcel is at the local delivery station and should be out for delivery soon. I will continue monitoring the tracking and notify you as soon as there is movement. If there is no update within 48 hours, please reply here and we will investigate further with the carrier.",
+    "rationale": "Buyer's primary issue is a stalled shipment past the estimated delivery date, which is order tracking."
+  }
+}

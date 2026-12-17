@@ -1,0 +1,21 @@
+{
+  "key": "5355ce44b369baf7193c12232a754b7492d7246c",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related",
+      "complaint_risk"
+    ],
+    "confidence": 0.9,
+    "summary": "买家投诉窗帘少孔且下摆歪斜，要求退款而非换货，客服却已安排换货。",
+    "suggested_answer": "I'm sorry the curtain arrived with missing grommets and a crooked hem. I understand you'd prefer a refund instead of a replacement. I'll cancel the replacement and process a full refund to your original payment method. You'll receive a prepaid return label by email; once the item is scanned by the carrier, the refund will be issued. Please allow 3–5 business days for the refund to appear. Thank you for your patience, and I apologize for the inconvenience.",
+    "rationale": "Buyer reports a manufacturing defect (missing grommets, crooked hem) and requests a refund, so the primary scenario is quality_issue with return_refund secondary."
+  }
+}

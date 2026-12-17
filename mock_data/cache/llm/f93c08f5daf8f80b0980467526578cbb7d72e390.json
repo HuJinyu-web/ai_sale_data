@@ -1,0 +1,18 @@
+{
+  "key": "f93c08f5daf8f80b0980467526578cbb7d72e390",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家已退货两周仍未收到退款，询问退款到账时间，客服说明3-5个工作日到账、银行最长10天并承诺超时升级。",
+    "suggested_answer": "Thanks for reaching out. I can see your return was submitted and is within our 30-day window. Refunds are issued once the return is scanned and typically post within 3–5 business days; some banks may take up to 10 business days to display the credit. If your refund has not appeared by day 10, please reply here and I will escalate it for you.",
+    "rationale": "Buyer's main issue is a missing refund after return, which is a return/refund matter, and the agent gave a clear policy-based timeline."
+  }
+}

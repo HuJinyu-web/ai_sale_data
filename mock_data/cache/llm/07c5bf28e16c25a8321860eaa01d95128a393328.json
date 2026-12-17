@@ -1,0 +1,19 @@
+{
+  "key": "07c5bf28e16c25a8321860eaa01d95128a393328",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反馈床品到货时接缝处撕裂，客服确认属生产缺陷并批准全额退款、上报质检且无需退货。",
+    "suggested_answer": "Thank you for sending the photos of the tear along the seam. We're sorry the item arrived damaged. This is a manufacturing defect, so we've approved a full refund of {refund_amount} to your original payment method, and no return is needed. We've also reported this batch to our QC team to prevent it from happening again. Please allow a few business days for the refund to appear. If you need anything else, just reply here.",
+    "rationale": "Buyer reports a seam tear on arrival, which is a quality defect; agent resolves with a full refund and QC escalation."
+  }
+}

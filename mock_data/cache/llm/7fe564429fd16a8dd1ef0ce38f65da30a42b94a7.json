@@ -1,0 +1,20 @@
+{
+  "key": "7fe564429fd16a8dd1ef0ce38f65da30a42b94a7",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞多日，急需周六前收到，并提及已付加急运费。",
+    "suggested_answer": "I'm sorry for the delay and understand you need this before Saturday. I can see the shipment has been stalled, so I've escalated it for priority handling. Please watch for updated tracking by email; if there is no movement by tomorrow, contact us again and we'll review the expedited shipping charge and next steps. I can't confirm a delivery date until the carrier updates the tracking.",
+    "rationale": "Buyer's main issue is stalled shipment tracking with a deadline, with a secondary mention of paid expedited shipping."
+  }
+}

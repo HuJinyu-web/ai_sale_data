@@ -1,0 +1,18 @@
+{
+  "key": "24d81f1b67bbc6e9fb4882291c9c202d12e08468",
+  "payload": {
+    "scenario": "stock_availability",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问King尺寸何时补货，客服告知补货日期并已加入到货通知名单。",
+    "suggested_answer": "Thanks for reaching out! The King size is scheduled to restock on the 18th, and we do prioritize backorders. I've added you to the notify list so you'll receive an email as soon as it's available. I've also noted your King size preference so fulfillment can prioritize it. If you'd like, I can help you place a backorder now so you're first in line.",
+    "rationale": "Buyer asks about restock timing for a specific size, which is a clear stock availability inquiry resolved by the agent."
+  }
+}

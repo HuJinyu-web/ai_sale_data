@@ -1,0 +1,18 @@
+{
+  "key": "b2d04c2df2cf8c284fdafa40a3f2fbd6d374a13e",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈收到的床品接缝处有撕裂，客服已安排换货并提供预付退货标签。",
+    "suggested_answer": "I'm sorry your item arrived with a tear along the seam. I've arranged a replacement to be sent to the address on file and will email you a prepaid return label for the damaged item. Please keep the original packaging until the replacement arrives. If you have any photos of the tear, feel free to share them so we can report the issue to our quality team. Thank you for your patience, and we apologize for the inconvenience.",
+    "rationale": "Buyer reports a torn seam on arrival, which is a quality issue; agent resolved with replacement and return label."
+  }
+}

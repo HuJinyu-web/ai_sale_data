@@ -1,0 +1,16 @@
+{
+  "key": "8b06da896495f3dda1348005438b2215c42a2a96",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套及洗涤后是否缩水，客服回复了材质、认证和预缩水信息但未直接回答枕套数量。",
+    "suggested_answer": "Thank you for your question. The duvet cover set includes matching pillow shams; the exact quantity depends on the size you select. For example, Twin usually includes one sham, while Queen and larger sizes include two. Please check the 'What's Included' section on the product page for your chosen size. The fabric is pre-shrunk, so shrinkage is minimal when washed cold and tumble dried low. If you need help confirming the exact contents for a specific size, just let us know.",
+    "rationale": "Buyer asks product details about included shams and shrinkage; agent gives general fabric care but does not directly confirm sham count."
+  }
+}

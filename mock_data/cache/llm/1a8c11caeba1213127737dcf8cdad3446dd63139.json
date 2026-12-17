@@ -1,0 +1,21 @@
+{
+  "key": "1a8c11caeba1213127737dcf8cdad3446dd63139",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "complaint_risk"
+    ],
+    "confidence": 0.9,
+    "summary": "买家愤怒投诉并要求全额退款，威胁投诉卖家并留差评；客服已退款并承诺主管跟进。",
+    "suggested_answer": "I'm truly sorry this purchase let you down. I've processed a full refund and removed the shipping charge. Your written confirmation is on its way, and a supervisor will follow up within 24 hours. We've also added a goodwill credit with no obligation to use it. I understand you may still leave a review, and I respect that. If there's anything else I can do to make this right, please let me know.",
+    "rationale": "Buyer expresses strong dissatisfaction, demands refund, and threatens a complaint/review, making complaint_review the primary scenario."
+  }
+}

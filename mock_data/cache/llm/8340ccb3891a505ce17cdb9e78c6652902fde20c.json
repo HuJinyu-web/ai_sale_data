@@ -1,0 +1,16 @@
+{
+  "key": "8340ccb3891a505ce17cdb9e78c6652902fde20c",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问Full/Queen与King尺寸差异并提及床垫厚度，客服未直接回答尺寸问题。",
+    "suggested_answer": "Thanks for reaching out! For a 14-inch deep mattress, both the Full/Queen and King sizes should fit well. The main difference is the dimensions: Full/Queen is typically 90 x 98 inches, while King is 108 x 98 inches. Please check the product listing for exact measurements of this set. If you share your mattress size, I can help confirm the best fit.",
+    "rationale": "Buyer asks about size differences for a product, which is a product consultation, but the agent reply does not address the question."
+  }
+}

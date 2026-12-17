@@ -1,0 +1,20 @@
+{
+  "key": "d0dc5b285c9b0795301aa3e57786ee629e5c08ac",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.96,
+    "summary": "买家反映订单物流停滞多日且预计送达已过期，并提到支付了加急运费；客服称包裹在本地派送站并安排补发优先处理。",
+    "suggested_answer": "Thank you for your patience. I understand your order is past the estimated delivery date and the tracking has not updated. I have escalated this to our carrier team for a status check. If there is no movement within 24 hours, we will arrange a replacement with priority shipping at no additional cost and email you the new tracking number. I am also reviewing the expedited shipping charge and will follow up with you directly.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, with expedited shipping cost as a secondary concern."
+  }
+}

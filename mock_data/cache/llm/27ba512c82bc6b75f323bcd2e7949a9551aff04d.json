@@ -1,0 +1,18 @@
+{
+  "key": "27ba512c82bc6b75f323bcd2e7949a9551aff04d",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问产品材质（棉或超细纤维）及洗涤烘干方式，客服未直接回答材质问题，仅提供套装内容和护理指南。",
+    "suggested_answer": "Thank you for your interest. This set is made of [material], which is gentle on sensitive skin. It is machine washable; please tumble dry on low and avoid bleach. For full care details, please refer to the care guide included with the product. Let us know if you have any other questions.",
+    "rationale": "Buyer asks about product material and care instructions, which is a product consultation; agent did not fully answer the material question."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "d1bd74a4f223df4a52e7863e9fe265bb52c5900c",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.82,
+    "summary": "买家在评论中给3星，称毛巾价格尚可但比预期薄，且有一条抽丝。",
+    "suggested_answer": "Thank you for sharing your feedback. We're sorry the towels felt thinner than expected and that one arrived with a pulled thread. We'd like to make this right—please reach out to us through your Amazon order so we can review the item and arrange a replacement or refund under our quality guarantee. We'll also share your comments with our production team to improve thickness consistency and quality checks.",
+    "rationale": "Buyer reports a product defect (thin fabric, pulled thread) in a review, which is a quality issue rather than a pricing complaint."
+  }
+}

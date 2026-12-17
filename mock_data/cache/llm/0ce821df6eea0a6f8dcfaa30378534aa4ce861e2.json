@@ -1,0 +1,18 @@
+{
+  "key": "0ce821df6eea0a6f8dcfaa30378534aa4ce861e2",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.9,
+    "summary": "买家咨询窗帘尺寸适配、是否含杆及洗涤缩水问题，客服回复了面料与洗护信息但未直接回答尺寸和配件问题。",
+    "suggested_answer": "Thanks for reaching out! For a 96-inch window, please check the panel width and total coverage listed on the product page to confirm the fit. The curtain rod is not included unless the listing states it is. This item is pre-shrunk and machine washable cold, tumble dry low, with less than 3% shrinkage. Let us know if you need help choosing the right size.",
+    "rationale": "Buyer asks pre-purchase product fit and care questions, and the agent partially answers but misses the rod inclusion and size fit."
+  }
+}

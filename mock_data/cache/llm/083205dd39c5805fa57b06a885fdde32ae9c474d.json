@@ -1,0 +1,16 @@
+{
+  "key": "083205dd39c5805fa57b06a885fdde32ae9c474d",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质是否适合敏感肌及洗涤烘干方式，客服回复了尺寸和洗涤信息但未直接回答材质问题。",
+    "suggested_answer": "Thank you for your question. This product is made of microfiber, which is soft and gentle on sensitive skin. It is machine washable in cold water and can be tumble dried on low. Please let us know if you need any further information.",
+    "rationale": "Buyer asks about material and care instructions, which is a product consultation; agent partially answered but missed the material question."
+  }
+}

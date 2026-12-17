@@ -1,0 +1,20 @@
+{
+  "key": "42eca339f2d6e4f92412104d9c25efeedd0be5c7",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家想将订单商品换成King尺寸并询问退货流程，客服已发放预付退货标签但未回应无打印机及邮件发送标签的请求。",
+    "suggested_answer": "Thanks for reaching out. I've issued a prepaid return label under Your Orders. Since you don't have a printer, you can show the QR code at a participating drop-off location, or I can email the label to the address on file. Once the return is scanned, your refund posts within 3–5 business days (some banks may take up to 10). For the King size exchange, please place a new order or let me know and I'll guide you through the options.",
+    "rationale": "Buyer asks about exchanging for a different size and the return process, which is a return/exchange request; the agent answered the refund timeline but did not address the label delivery/printer issue."
+  }
+}

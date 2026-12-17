@@ -1,0 +1,19 @@
+{
+  "key": "9c9db5b48c54fdc2a2565365a670167fc7f0db91",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服发起承运商调查并安排免费补发，最终提供优先发货和追踪信息。",
+    "suggested_answer": "I'm sorry for the worry caused by the stalled tracking. I've opened a carrier investigation for your package. If there's no movement within 48 hours, I'll arrange a free replacement with priority shipping and email you the new tracking number. Thank you for your patience.",
+    "rationale": "Buyer's primary concern is a stalled shipment, and the agent resolved it with a carrier investigation and replacement."
+  }
+}

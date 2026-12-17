@@ -1,0 +1,19 @@
+{
+  "key": "b8640cbda9a8f41d2d70ebed0475e011b4c336ee",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.98,
+    "summary": "买家订单物流轨迹停滞在“label created”，需在周六前收到，客服已发起承运商追踪并承诺次日更新及可能免费补发。",
+    "suggested_answer": "Hi, thank you for your patience. I've checked order [ORDER:07B8BAF0] and confirmed it is in transit with the carrier; the latest scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the tracking does not update by tomorrow, I have flagged your account for a free replacement. No action is needed from you at this time. We understand you need it before Saturday and will keep you informed.",
+    "rationale": "Buyer's primary issue is delayed tracking status for an order needed by a deadline, and the agent provided a concrete trace/escalation plan."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "53c0b5e6184628c11a534857df56b03a24ac871e",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.97,
+    "summary": "买家咨询Full/Queen与King尺寸差异及14英寸床垫适配性，客服给出King尺寸与适配深度说明。",
+    "suggested_answer": "Thanks for reaching out! The King size measures 108 x 90 inches and is designed to fit mattresses up to 18 inches deep, with fully elasticated corners for a secure fit. Your 14-inch mattress will fit comfortably. If you'd like, I can also share the Full/Queen dimensions for comparison so you can choose the best size for your bed.",
+    "rationale": "Buyer asks a sizing/fit product question and the agent answers with concrete dimensions and depth compatibility."
+  }
+}

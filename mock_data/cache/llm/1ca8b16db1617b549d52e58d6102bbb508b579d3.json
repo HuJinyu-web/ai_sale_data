@@ -1,0 +1,18 @@
+{
+  "key": "1ca8b16db1617b549d52e58d6102bbb508b579d3",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞且预计送达已过，询问包裹位置；客服已查询并开启承运商追踪，承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:A8096ADC] and see it is in transit with the carrier; the last scan was at the regional hub. I have opened a trace with the carrier and will follow up with you within 24 hours with an update. If there is no movement after that, we will review the next available options for you. We appreciate your patience.",
+    "rationale": "Buyer asks about a stalled shipment past the estimated delivery date, and the agent provides a concrete trace action."
+  }
+}

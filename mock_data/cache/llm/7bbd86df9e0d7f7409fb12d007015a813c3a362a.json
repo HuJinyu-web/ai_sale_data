@@ -1,0 +1,21 @@
+{
+  "key": "7bbd86df9e0d7f7409fb12d007015a813c3a362a",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈订单显示已送达但未收到包裹，催促承运商核查，并因加急运费未兑现而表达不满；客服称已安排补发并优先处理。",
+    "suggested_answer": "I'm sorry your package hasn't arrived despite the delivered scan. I've escalated this with the carrier and confirmed a replacement is being prepared with priority handling. You'll receive tracking by email once it ships. Because you paid for expedited shipping and the delivery did not meet that service, I've also noted your account for a shipping refund review. I'll continue monitoring and update you as soon as the carrier responds.",
+    "rationale": "Buyer's primary issue is a missing delivered package requiring carrier follow-up, with a secondary complaint about paid expedited shipping."
+  }
+}

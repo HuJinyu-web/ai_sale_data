@@ -1,0 +1,23 @@
+{
+  "key": "a22001ae9f726ed53d060e44f9044a92b7cf9300",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "complaint_risk",
+      "legal_risk",
+      "escalate",
+      "order_related"
+    ],
+    "confidence": 0.86,
+    "summary": "买家因问题未解决威胁联系律师并坚持留差评，客服已全额退款、升级处理并提供善意补偿。",
+    "suggested_answer": "I understand your frustration, and I'm sorry this has not been resolved to your satisfaction. Your order has been refunded in full, and I have escalated this case to our support lead for priority review today. You will receive a written confirmation by email shortly. We have also applied a goodwill credit to your account with no obligation to use it. If you would like to discuss this further, please reply here and we will make sure your concerns are reviewed directly.",
+    "rationale": "Buyer threatens legal action and a negative review over an unresolved complaint, making complaint_review the primary scenario with high urgency."
+  }
+}

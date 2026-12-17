@@ -1,0 +1,18 @@
+{
+  "key": "db8a2f6b6d33ea50296c99f634bae6a3baa58a38",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家已退货两周仍未收到退款，询问无打印机时是否有二维码退货方式，客服回复退款时效但未直接回答二维码问题。",
+    "suggested_answer": "Thanks for reaching out. I'm sorry your refund hasn't posted yet. Since your return was scanned, refunds typically post within 3–5 business days, and some banks may take up to 10. If it hasn't appeared by day 10, please reply here and I'll escalate. Regarding a printer-free option: many carriers offer a QR code return label that can be scanned at drop-off. Please check your return label in Your Orders for a QR code option, or let me know and I'll help confirm the available method for your return.",
+    "rationale": "Buyer's main issue is a missing refund after return, which is return_refund; the QR code question is secondary and the agent did not fully address it."
+  }
+}

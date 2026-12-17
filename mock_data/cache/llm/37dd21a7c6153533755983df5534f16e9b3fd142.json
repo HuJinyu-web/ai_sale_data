@@ -1,0 +1,22 @@
+{
+  "key": "37dd21a7c6153533755983df5534f16e9b3fd142",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund",
+      "quality_issue"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因面料与描述不符向亚马逊举报，要求退款并威胁留差评；客服已全额退款、免除运费并升级审核。",
+    "suggested_answer": "Thank you for bringing this to our attention. We take product description accuracy seriously and have escalated your report to our listing compliance team for a full audit. Your full refund has been processed, and the shipping charge has been removed. A supervisor will follow up with you within 24 hours. We appreciate your feedback and are committed to resolving this to your satisfaction.",
+    "rationale": "Buyer reports listing misrepresentation to Amazon and threatens a review, making complaint_review the primary scenario with return_refund and quality_issue secondary."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "c9a3a62c22280f87415e600b68e1d41301dfec38",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家因尺码错误申请换货，客服提供免费换货及预付退货标签，并解答无打印机时的二维码退货方式。",
+    "suggested_answer": "I can process the exchange for the King size today. I'll create the replacement and send a prepaid label for the original at no extra charge. If you don't have a printer, choose the No printer option on the return page and show the QR code at your nearest UPS location.",
+    "rationale": "Buyer requests a size exchange and the agent resolves it with a prepaid label and QR code option."
+  }
+}

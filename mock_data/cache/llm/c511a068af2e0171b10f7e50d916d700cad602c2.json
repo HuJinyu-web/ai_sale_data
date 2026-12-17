@@ -1,0 +1,14 @@
+{
+  "key": "c511a068af2e0171b10f7e50d916d700cad602c2",
+  "payload": {
+    "customer_says": "Buyer left a 1-star review complaining that the duvet cover faded unevenly after one cold wash and that the listing photos are misleading.",
+    "recommended_response": "Thank you for sharing your feedback. We're sorry to hear about the uneven fading after washing and that the listing photos did not meet your expectations. We take quality concerns seriously and will review this with our product team. To help resolve this, please contact us directly with your order details so we can discuss available options, such as a replacement or return under our policy. We appreciate your patience and the opportunity to make this right.",
+    "key_points": [
+      "判断口径：买家投诉为洗涤后褪色不均及商品图片误导，属质量与描述不符类差评。",
+      "处理动作：先致歉并感谢反馈，表示会向产品团队反馈，再引导买家私下提供订单信息以协商换货或退货。",
+      "红线：不得在公开回复中承认具体产品缺陷或承诺未核实的赔偿；不得泄露或索要敏感个人信息。",
+      "注意：原客服回复提及床笠尺寸问题，与买家投诉内容不符，不应作为模板复用。"
+    ],
+    "confidence": 0.85
+  }
+}

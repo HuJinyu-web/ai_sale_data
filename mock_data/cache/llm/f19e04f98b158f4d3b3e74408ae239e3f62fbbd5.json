@@ -1,0 +1,21 @@
+{
+  "key": "f19e04f98b158f4d3b3e74408ae239e3f62fbbd5",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞多日，要求周六前送达，客服已发起承运商调查并退还加急运费，等待后续处理。",
+    "suggested_answer": "I'm sorry your order is still showing 'label created' and that it hasn't arrived in time for Saturday. I've opened a lost-parcel claim with the carrier and refunded your expedited shipping fee. If there is no tracking movement within 48 hours, I can arrange a replacement shipment at no cost. Please reply if you'd prefer a reshipment now, and I'll take care of it.",
+    "rationale": "Buyer's primary issue is stalled tracking and delayed delivery, with a secondary request for refund/reshipment."
+  }
+}

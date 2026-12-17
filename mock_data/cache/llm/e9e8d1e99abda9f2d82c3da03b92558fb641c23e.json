@@ -1,0 +1,20 @@
+{
+  "key": "e9e8d1e99abda9f2d82c3da03b92558fb641c23e",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈床品洗后起球掉色，要求退款，客服已确认退款并记录缺陷。",
+    "suggested_answer": "I'm sorry the {sku_title} pilled and faded after one wash. I've confirmed your refund and noted the defect in our batch report so it doesn't happen again. You'll receive the refund to your original payment method; please allow the standard processing time. If you need anything else, let us know.",
+    "rationale": "Buyer reports pilling and color fading after washing, which is a quality defect; refund request is secondary."
+  }
+}

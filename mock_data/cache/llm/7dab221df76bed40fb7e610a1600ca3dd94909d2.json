@@ -1,0 +1,16 @@
+{
+  "key": "7dab221df76bed40fb7e610a1600ca3dd94909d2",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家咨询窗帘尺寸差异及洗涤是否缩水，客服未直接回答缩水问题。",
+    "suggested_answer": "Thanks for reaching out! For a 14-inch-deep mattress, the Full/Queen set includes two panels, each 52 x 96 inches, while the King set includes two panels, each 52 x 108 inches. Regarding washing: our curtains are machine washable on a gentle cycle in cold water and should be line dried; with proper care, shrinkage is minimal. I'd be happy to share the full care guide if helpful.",
+    "rationale": "Buyer asks product sizing and care questions; agent reply is partially off-topic and does not answer the shrinkage question."
+  }
+}

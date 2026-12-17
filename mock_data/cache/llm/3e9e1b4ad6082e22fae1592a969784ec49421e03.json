@@ -1,0 +1,20 @@
+{
+  "key": "3e9e1b4ad6082e22fae1592a969784ec49421e03",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家询问订单物流停滞，客服核查后开启承运商追踪并退款加急运费、启动丢件索赔，提供补发选项。",
+    "suggested_answer": "Hi, thanks for your patience. I checked order [ORDER:DD213497]: it is in transit with the carrier, and the last scan was at the regional hub. I've opened a trace with the carrier and will update you within 24 hours. Since the shipment has stalled, I've refunded the expedited shipping fee and opened a lost-parcel claim. If you'd prefer a reshipment instead, just reply and I'll arrange it right away.",
+    "rationale": "Buyer's primary issue is stalled tracking on an order, and the agent handled it with a trace, fee refund, and lost-parcel claim."
+  }
+}

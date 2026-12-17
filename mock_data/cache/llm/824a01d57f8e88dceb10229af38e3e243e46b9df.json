@@ -1,0 +1,20 @@
+{
+  "key": "824a01d57f8e88dceb10229af38e3e243e46b9df",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞多日且需周六前送达，客服发起承运商调查、退还加急运费并开启丢件索赔，买家表示接受。",
+    "suggested_answer": "I'm sorry your order is still showing only 'label created,' especially with your guests arriving Saturday. I've opened a lost-parcel claim with the carrier and refunded the expedited shipping fee. If you'd prefer a replacement shipment instead of waiting on the claim, just reply and I'll arrange it right away.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, with a secondary refund request for expedited shipping, resolved by the agent."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "eb3f871dd72d7454564a07e85aaf7e68652b77b7",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质是否适合敏感肌及洗涤方式，客服回复尺寸和颜色，未回答材质与洗护问题。",
+    "suggested_answer": "Thank you for reaching out. I’m sorry for the confusion—our previous reply did not address your questions. Could you please confirm the exact product title or SKU so I can verify the fabric content? For sensitive skin, we recommend checking the material label; many of our sets are microfiber or cotton depending on the style. Most of our bedding is machine washable; please follow the care label for tumble-dry settings. I’ll be happy to confirm the specifics once I have the product details.",
+    "rationale": "Buyer asks about fabric material and care instructions, but agent replies with unrelated sizing and color information, leaving the consult unresolved."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "key": "36d49409f07a9f3269ac4ee30a21d217df22cd7c",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "complaint_risk",
+      "has_pii"
+    ],
+    "confidence": 0.92,
+    "summary": "买家因面料与描述不符愤怒投诉并威胁向亚马逊举报，客服已退款并承诺跟进。",
+    "suggested_answer": "I understand your frustration, and I'm sorry the fabric did not match the listing. I've processed a full refund and removed the shipping charge, and I've flagged the listing for a description audit. A supervisor will follow up within 24 hours, and a written confirmation is on its way to your email. We've also applied a goodwill credit with no obligation to use it. Your feedback helps us correct the listing, and we appreciate you letting us know.",
+    "rationale": "Buyer's primary issue is an angry complaint about a misleading listing, with a refund request as secondary."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "0300a99dcc7ddb82df533a8a50a135eb3c745316",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家询问将订单商品换成King尺寸的退货流程，客服告知退货已收到并已退款。",
+    "suggested_answer": "Thanks for reaching out. I can see your return for order [ORDER:1EBFEB30] has been received and the refund has been issued to your original payment method. If you'd like to exchange for a King size instead, please place a new order for the King size and we'll be glad to help with any questions on sizing or availability. Let me know if you need anything else.",
+    "rationale": "Buyer asks about the return/exchange process for an order, which is a return_refund scenario."
+  }
+}

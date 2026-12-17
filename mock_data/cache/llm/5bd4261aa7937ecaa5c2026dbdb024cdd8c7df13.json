@@ -1,0 +1,18 @@
+{
+  "key": "5bd4261aa7937ecaa5c2026dbdb024cdd8c7df13",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因物流轨迹停滞多日且已付加急运费而催促，客服查询后开启承运商追踪并安排优先补发。",
+    "suggested_answer": "Hi, thank you for your patience. I understand your frustration with the stalled tracking and the expedited shipping you paid for. I have escalated this with the carrier and arranged a replacement to ship today with priority handling. You will receive the new tracking number by email shortly. If the original package arrives in the meantime, please let us know so we can assist accordingly. We appreciate your understanding and will keep you updated.",
+    "rationale": "Buyer asks about a stalled shipment and expedited shipping; agent traces and reships, so scenario is order_tracking."
+  }
+}

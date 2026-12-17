@@ -1,0 +1,20 @@
+{
+  "key": "dd69c545dca8ce78be3df2d3833ea65a513fbf1a",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈商品接缝处破损，客服主动补发并确认退款，买家最终接受。",
+    "suggested_answer": "I'm sorry the item arrived with a torn seam. I've arranged a replacement with priority shipping, and if you prefer a refund instead, just let me know and I'll process it right away. Return shipping for defective items is covered at no cost to you. I've also logged the seam defect with our quality team so it doesn't happen again. Thank you for letting us know.",
+    "rationale": "Buyer reports a torn seam on arrival, which is a quality defect; agent resolves with replacement/refund and buyer confirms."
+  }
+}

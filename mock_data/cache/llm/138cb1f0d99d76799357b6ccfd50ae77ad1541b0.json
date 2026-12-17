@@ -1,0 +1,141 @@
+{
+  "key": "138cb1f0d99d76799357b6ccfd50ae77ad1541b0",
+  "payload": {
+    "title": "HomeLoom 亚马逊运营综合能力测评（利润/广告/库存/合规/案例诊断）",
+    "questions": [
+      {
+        "type": "choice",
+        "domain": "profit",
+        "difficulty": "medium",
+        "stem": "以下哪项最准确地描述了 HomeLoom 产品 HL-BED-001 的毛利构成？",
+        "options": [
+          "售价 - 采购成本 - 佣金 - FBA费用 - 退货损失",
+          "售价 - 采购成本 - 佣金 - FBA费用",
+          "售价 - 采购成本 - 广告费 - FBA费用",
+          "售价 - 采购成本 - 佣金 - 仓储费"
+        ],
+        "standard_answer": 0,
+        "tolerance": 0.01,
+        "unit": "",
+        "explanation": "毛利需扣除退货损失，退货率会影响实际毛利。",
+        "reference_answer": "",
+        "rubric": []
+      },
+      {
+        "type": "calc",
+        "domain": "profit",
+        "difficulty": "medium",
+        "stem": "计算 HL-BED-001 的毛利率（gross_margin），结果保留四位小数。",
+        "options": [],
+        "standard_answer": 0.4068,
+        "tolerance": 0.0001,
+        "unit": "ratio",
+        "explanation": "直接使用产品数据中的 gross_margin 字段。",
+        "reference_answer": "",
+        "rubric": []
+      },
+      {
+        "type": "calc",
+        "domain": "ads",
+        "difficulty": "medium",
+        "stem": "计算广告活动 SB-Brand-HomeLoom 的 ACOS（广告花费/广告销售额），结果保留四位小数。",
+        "options": [],
+        "standard_answer": 0.1561,
+        "tolerance": 0.0001,
+        "unit": "ratio",
+        "explanation": "ACOS = spend / ad_sales = 11944.65 / 76498.48 ≈ 0.1561。",
+        "reference_answer": "",
+        "rubric": []
+      },
+      {
+        "type": "calc",
+        "domain": "ads",
+        "difficulty": "medium",
+        "stem": "计算广告活动 SB-Category-Towels 的 CPC（单次点击成本），结果保留两位小数。",
+        "options": [],
+        "standard_answer": 1.04,
+        "tolerance": 0.01,
+        "unit": "USD",
+        "explanation": "CPC = spend / clicks = 11395.31 / 10989 ≈ 1.04。",
+        "reference_answer": "",
+        "rubric": []
+      },
+      {
+        "type": "choice",
+        "domain": "inventory",
+        "difficulty": "medium",
+        "stem": "对于退货率较高的产品（如 HL-BED-001 退货率 11.01%），在库存管理中应优先采取哪项措施？",
+        "options": [
+          "增加备货量以应对退货换货",
+          "检查产品描述和尺寸表，减少因不符导致的退货",
+          "提高售价以弥补退货损失",
+          "减少广告投入以降低销量"
+        ],
+        "standard_answer": 1,
+        "tolerance": 0.01,
+        "unit": "",
+        "explanation": "高退货率通常源于产品描述不准确或质量问题，优化 listing 可降低退货。",
+        "reference_answer": "",
+        "rubric": []
+      },
+      {
+        "type": "choice",
+        "domain": "compliance",
+        "difficulty": "medium",
+        "stem": "在亚马逊美国站销售家用纺织品，以下哪项合规要求最可能被忽视？",
+        "options": [
+          "产品需符合加州 Proposition 65 的标签要求",
+          "必须提供美国农业部有机认证",
+          "所有纺织品必须通过 FDA 食品接触认证",
+          "必须注册 EPA 农药许可证"
+        ],
+        "standard_answer": 0,
+        "tolerance": 0.01,
+        "unit": "",
+        "explanation": "加州 Prop 65 要求对含有特定化学物质的产品提供警告标签，纺织品常涉及。",
+        "reference_answer": "",
+        "rubric": []
+      },
+      {
+        "type": "case",
+        "domain": "case_diagnosis",
+        "difficulty": "hard",
+        "stem": "某产品 HL-PIL-011（Set of 2 Satin Pillowcases）的毛利率仅为 11.69%，退货率 5%，FBA 费用 12.36 美元，售价 20.16 美元。请诊断其利润偏低的主要原因，并提出至少两条改进建议。",
+        "options": [],
+        "standard_answer": 0,
+        "tolerance": 0.01,
+        "unit": "",
+        "explanation": "",
+        "reference_answer": "主要原因：FBA费用占售价比例过高（12.36/20.16≈61.3%），且采购成本2.42美元，佣金15%，导致毛利空间被严重压缩。建议：1) 优化包装尺寸以降低FBA费用；2) 考虑提价或捆绑销售提高客单价；3) 与供应商谈判降低采购成本；4) 评估是否转为FBM或轻小件计划。",
+        "rubric": [
+          "指出FBA费用占比过高是主因",
+          "计算或提及FBA费用占售价比例超过60%",
+          "提出降低FBA费用的具体措施（如优化包装尺寸）",
+          "提出提价或捆绑销售等提高客单价建议",
+          "提出采购成本优化或供应链谈判",
+          "建议评估FBM或轻小件计划等替代方案"
+        ]
+      },
+      {
+        "type": "case",
+        "domain": "case_diagnosis",
+        "difficulty": "hard",
+        "stem": "广告活动 SB-Brand-HomeLoom 的 ACOS 为 15.61%，SB-Category-Towels 的 ACOS 为 13.95%。请分析这两个活动的广告效率，并给出优化方向。",
+        "options": [],
+        "standard_answer": 0,
+        "tolerance": 0.01,
+        "unit": "",
+        "explanation": "",
+        "reference_answer": "SB-Category-Towels 的 ACOS 更低（13.95% vs 15.61%），广告效率更高；但需结合毛利率判断。若产品毛利率高于ACOS，则广告盈利。优化方向：1) 对高ACOS活动优化关键词和否定词；2) 调整竞价策略；3) 将预算向低ACOS高转化活动倾斜；4) 检查广告位和受众设置。",
+        "rubric": [
+          "正确计算或引用两个活动的ACOS",
+          "指出SB-Category-Towels效率更高",
+          "结合毛利率分析广告是否盈利",
+          "提出关键词优化或否定词建议",
+          "提出竞价或预算调整建议",
+          "提出广告位或受众优化方向"
+        ]
+      }
+    ]
+  }
+}

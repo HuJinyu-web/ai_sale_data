@@ -1,0 +1,18 @@
+{
+  "key": "00830e1c58c12aa0e85bc7b6232d8743a06fcad5",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 2,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质是否适合敏感肌及洗涤方式，客服答非所问，未解决核心问题。",
+    "suggested_answer": "Thank you for reaching out. I want to make sure you get the right information for your sensitive skin. Could you confirm the exact product title or SKU? Once confirmed, I can share the material composition and care instructions, including whether it is machine washable and can be tumble dried on low. I’ll also check the listing details so you can review them before ordering.",
+    "rationale": "Buyer asks about material and care for sensitive skin, but agent replies with unrelated sizing and color info, leaving the consult unresolved."
+  }
+}

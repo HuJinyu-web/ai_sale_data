@@ -1,0 +1,20 @@
+{
+  "key": "95dae0e7779f481c3d2814e60b1932eac732c1d8",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，拒绝换货并要求退款，客服已确认退款并记录缺陷。",
+    "suggested_answer": "I'm sorry the curtain panel arrived with missing grommets and a crooked hem. I've confirmed your refund as requested and noted the defect in our batch report so it doesn't happen again. You should see the refund within 3-5 business days. If you need anything else, please let us know.",
+    "rationale": "Buyer reports a manufacturing defect (missing grommets, crooked hem), which is a quality issue even though a refund was requested."
+  }
+}

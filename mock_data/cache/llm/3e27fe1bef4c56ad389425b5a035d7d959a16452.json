@@ -1,0 +1,18 @@
+{
+  "key": "3e27fe1bef4c56ad389425b5a035d7d959a16452",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家称两周前已退货但未收到退款，客服回复退款时效并承诺超时升级。",
+    "suggested_answer": "Thank you for your patience. I can see your return was shipped. Refunds are typically issued within 3–5 business days after the return is received, and some banks may take up to 10 business days to post the credit. If your refund has not appeared by day 10, please reply here and I will escalate the case for you. If you need a return label emailed instead of printed, let me know and I can help with that.",
+    "rationale": "Buyer's main issue is a missing refund after return, which is a return/refund matter; the agent's reply is partly off-topic but provides refund timing."
+  }
+}

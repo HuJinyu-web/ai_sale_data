@@ -1,0 +1,20 @@
+{
+  "key": "a2734df966dd54340edf8b4be32cf7d3e007286c",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈床品洗涤后起球掉色，客服致歉并主动补发替换品，同时提供退款选项。",
+    "suggested_answer": "I'm very sorry to hear the item pilled and faded after one wash—that's not the quality we expect. I've arranged a replacement with priority shipping at no cost, and you can keep the original item. If you'd prefer a full refund instead, just reply and I'll process it right away. Thank you for letting us know so we can follow up with our quality team.",
+    "rationale": "Buyer reports pilling and color fading after washing, which is a product quality defect; agent offers replacement or refund."
+  }
+}

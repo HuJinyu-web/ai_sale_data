@@ -1,0 +1,20 @@
+{
+  "key": "5a473e49b0d8069d5aa34121c1b59fc5c91233be",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色商品，要求退款，客服已批准退款并承担退货运费。",
+    "suggested_answer": "I'm sorry we sent the wrong color. I've approved your refund and released it today, and the return shipping is on us. A prepaid return label will be emailed to you shortly. Please use it to send the Charcoal item back. I've also shared your feedback with our quality team so this doesn't happen again. Thank you for letting us know.",
+    "rationale": "Buyer received wrong color item, which is a fulfillment/quality issue, and requested a refund; agent resolved with refund and prepaid return."
+  }
+}

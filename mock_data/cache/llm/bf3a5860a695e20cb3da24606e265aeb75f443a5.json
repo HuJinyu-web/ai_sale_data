@@ -1,0 +1,19 @@
+{
+  "key": "bf3a5860a695e20cb3da24606e265aeb75f443a5",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问退货两周未退款，客服确认已收到退货并已退款，随后买家询问无打印机如何获取退货标签，客服提供二维码选项。",
+    "suggested_answer": "I've confirmed your return was received and the refund has been issued to your original payment method. For the return label, since you don't have a printer, please select the 'No printer' option on the return page to get a QR code. You can show this code at any UPS location and they will print the label for you.",
+    "rationale": "Buyer's primary issue is a missing refund after return, which is a return_refund scenario, and the agent resolved it with concrete policy-compliant steps."
+  }
+}

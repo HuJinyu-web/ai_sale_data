@@ -1,0 +1,23 @@
+{
+  "key": "325d0cd02514c12c251396f8ad795e95353ca25d",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [
+      "quality_issue",
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.72,
+    "summary": "买家因面料与宣传不符向亚马逊举报，客服已全额退款并升级处理。",
+    "suggested_answer": "Thank you for bringing this to our attention. We're sorry the fabric did not match the listing description. We have issued a full refund for your order and escalated your report to our support lead, who will follow up with you today. We are also reviewing the listing details to ensure accuracy. Please let us know if there is anything else we can do to make this right.",
+    "rationale": "Buyer reports the listing to Amazon over misrepresented fabric, which is a compliance/advertising-accuracy issue, with quality and refund as secondary."
+  }
+}

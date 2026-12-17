@@ -1,0 +1,20 @@
+{
+  "key": "210a7a6fe704aaa2371106e183010320fe9f25ab",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [
+      "complaint_review"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家反馈床笠尺寸不合，客服已免费补发深口袋款，买家留下邮箱要求联系。",
+    "suggested_answer": "Thank you for your message. We're glad our team could arrange the deep-pocket fitted sheet replacement for your deep mattress at no charge. For privacy and security, please continue communicating through Amazon Messages rather than email, and we'll be happy to confirm the replacement details and tracking for you there. If the new sheet still doesn't fit as expected, let us know and we'll make it right.",
+    "rationale": "Buyer's main need is resolving fitted-sheet fit via product guidance/replacement, with a secondary complaint-review element and PII shared."
+  }
+}

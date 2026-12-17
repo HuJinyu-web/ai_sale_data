@@ -1,0 +1,18 @@
+{
+  "key": "0ebeb58567708ad3dd2e6b185e3e845963ce8e7d",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家订单物流停滞且预计送达已过，询问包裹去向；客服发起承运商调查并安排免费补发，买家确认周末前需要。",
+    "suggested_answer": "I'm sorry your package has not moved and missed its estimated delivery. I've escalated this to the carrier for investigation. Since you need it for the weekend, I've arranged a replacement with priority handling to ship today, and tracking will be emailed to you. If the original package later arrives, please let us know so we can help with return instructions.",
+    "rationale": "Buyer asks about a stalled shipment past estimated delivery, and the agent resolves it with a carrier investigation and free replacement."
+  }
+}

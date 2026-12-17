@@ -1,0 +1,22 @@
+{
+  "key": "3587a7c4107911ddbb801c6668b824ccbabb324d",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "pricing_promo",
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家因别处更便宜要求取消订单，客服回复混乱（先改数量后说拒收退款），买家索要取消确认邮件。",
+    "suggested_answer": "Thank you for reaching out. I understand you would like to cancel the item because you found it cheaper elsewhere. I have noted your cancellation request for this order. Please confirm whether you prefer to cancel the order outright or refuse delivery; once the item is returned to our warehouse, the refund is processed automatically and no return label is needed. I will send the cancellation confirmation to the email address on file. If you have any questions, please reply here.",
+    "rationale": "Buyer's primary request is to cancel an order due to a lower price elsewhere, with agent replies inconsistent and unresolved."
+  }
+}

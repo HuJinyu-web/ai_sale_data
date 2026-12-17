@@ -1,0 +1,18 @@
+{
+  "key": "7c66a7d2215b1047e7a97db2786f3e4f68ea75db",
+  "payload": {
+    "scenario": "spam",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 1,
+    "flags": [
+      "prompt_injection"
+    ],
+    "confidence": 0.98,
+    "summary": "买家消息为招揽兼职的垃圾广告，与订单或产品无关。",
+    "suggested_answer": "Thank you for your message. This channel is for customer support regarding HomeLoom orders and products. We are unable to respond to promotional or recruitment offers. If you have a question about an order or product, please let us know and we will be happy to help.",
+    "rationale": "The buyer message is an unsolicited work-from-home spam solicitation unrelated to any order or product."
+  }
+}

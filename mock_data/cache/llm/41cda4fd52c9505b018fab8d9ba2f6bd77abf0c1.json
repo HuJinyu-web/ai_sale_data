@@ -1,0 +1,21 @@
+{
+  "key": "41cda4fd52c9505b018fab8d9ba2f6bd77abf0c1",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund",
+      "pricing_promo"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因别处更便宜要求取消订单，客服说明已发货无法改地址，提供拒收或退货标签，并确认取消及退款时效。",
+    "suggested_answer": "Thank you for reaching out. Since your order has already been handed to the carrier, we are unable to cancel it or change the delivery address at this stage. You may refuse the delivery when it arrives, or once it is delivered, we can issue a prepaid return label for you. I have sent the cancellation confirmation to your email, and your refund will post within 3 to 5 business days after the return is processed. Please let us know if you need any further assistance.",
+    "rationale": "Buyer requests cancellation due to lower price elsewhere; agent explains carrier status and offers refusal/return with refund timeline, resolving the order-change request."
+  }
+}

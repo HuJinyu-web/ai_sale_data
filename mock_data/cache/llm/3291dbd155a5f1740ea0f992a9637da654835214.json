@@ -1,0 +1,20 @@
+{
+  "key": "3291dbd155a5f1740ea0f992a9637da654835214",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因尺码错误要求取消订单，客服说明订单已交承运商无法更改，提供拒收或到货后退货标签方案。",
+    "suggested_answer": "Thank you for reaching out. Since your order has already been handed to the carrier, we're unable to cancel or modify it at this stage. You have two options: refuse the delivery when it arrives, or keep the package and let us know once it's delivered so we can issue a prepaid return label for a refund. Please reply with which option you prefer, and we'll be glad to assist further.",
+    "rationale": "Buyer requests cancellation due to wrong size; agent explains carrier status and offers refusal or prepaid return, fitting order_change with return_refund secondary."
+  }
+}

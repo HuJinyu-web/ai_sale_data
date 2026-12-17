@@ -1,0 +1,20 @@
+{
+  "key": "6b1e09bf7492c3ce66ca9f7ce64831a052b6c80c",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家给出五星好评并称赞遮光窗帘质量，随后留下邮箱要求联系。",
+    "suggested_answer": "Thank you so much for the 5-star review and for ordering a second pair of our blackout curtains! We're glad the light-blocking and grommets met your expectations. For your privacy, please avoid sharing personal contact details in reviews; if you need assistance, simply reply here or use the Amazon messaging system and our team will be happy to help.",
+    "rationale": "Buyer left a positive product review and then asked for contact, so this is a review/complaint segment with a PII flag."
+  }
+}

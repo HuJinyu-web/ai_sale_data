@@ -1,0 +1,23 @@
+{
+  "key": "b490bc289889826966cca5515c1db13a55c0bf72",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk",
+      "escalate"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因问题未解决威胁联系律师，客服已全额退款并升级处理，买家提供邮箱接收确认。",
+    "suggested_answer": "I understand how frustrating this has been, and I'm sorry we let you down. I've processed a full refund for your order and escalated your case to our support lead. You will receive a confirmation email shortly, and a supervisor will review the full thread and follow up with you today. If there is anything else I can do in the meantime, please let me know.",
+    "rationale": "Buyer threatens legal action over an unresolved complaint, making complaint_review the primary scenario with high urgency and legal risk."
+  }
+}

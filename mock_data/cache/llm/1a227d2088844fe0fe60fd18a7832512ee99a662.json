@@ -1,0 +1,20 @@
+{
+  "key": "1a227d2088844fe0fe60fd18a7832512ee99a662",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，已付加急运费，客服称已安排优先补发但尚未提供新单号。",
+    "suggested_answer": "I'm sorry for the delay and the frustration caused by the stalled tracking. I've escalated this to our logistics team and confirmed a replacement is being processed with priority handling. You will receive the new tracking number by email as soon as it is generated. Since you paid for expedited shipping, I've also noted your case for a shipping-fee review. Please allow a short window for the tracking to update, and reply here if it does not move.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, with a secondary complaint about paid expedited shipping."
+  }
+}

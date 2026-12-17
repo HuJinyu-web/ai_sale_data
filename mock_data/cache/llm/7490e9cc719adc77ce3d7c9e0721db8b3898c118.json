@@ -1,0 +1,22 @@
+{
+  "key": "7490e9cc719adc77ce3d7c9e0721db8b3898c118",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家强烈不满并要求全额退款及投诉卖家，客服已退款并安排主管跟进。",
+    "suggested_answer": "I'm very sorry this purchase fell short and caused you frustration. I've processed your full refund and removed the shipping charge, and a supervisor will follow up within 24 hours. A written confirmation is on its way to your email, along with a goodwill credit you're under no obligation to use. We've also flagged the listing for a description audit. I understand you may still leave a review, and I appreciate you telling us what went wrong so we can correct it.",
+    "rationale": "Buyer's primary issue is a complaint and threat to file a complaint/review, with refund as secondary; agent resolved with refund and escalation."
+  }
+}

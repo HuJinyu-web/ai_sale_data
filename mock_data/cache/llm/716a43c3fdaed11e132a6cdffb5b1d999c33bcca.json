@@ -1,0 +1,20 @@
+{
+  "key": "716a43c3fdaed11e132a6cdffb5b1d999c33bcca",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因商品颜色与图片不符申请退款，客服已提供退货标签并说明无打印机可用二维码退货。",
+    "suggested_answer": "I'm sorry the color wasn't as expected. Since you're within the 30-day window, I've issued a prepaid return label under Your Orders. Once the package is scanned, your refund will post within 3–5 business days. If you don't have a printer, select the QR code option on the return page and show it at your nearest UPS location.",
+    "rationale": "Buyer requests a refund due to color mismatch; agent provides a policy-compliant return label and QR code solution."
+  }
+}

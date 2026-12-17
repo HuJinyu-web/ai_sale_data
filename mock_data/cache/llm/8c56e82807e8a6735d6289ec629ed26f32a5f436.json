@@ -1,0 +1,20 @@
+{
+  "key": "8c56e82807e8a6735d6289ec629ed26f32a5f436",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈床品洗涤后起球掉色，客服确认为制造缺陷并批准全额退款，无需退货。",
+    "suggested_answer": "Thank you for reaching out and for the photos. We're sorry to hear the item pilled and faded after one wash. This falls under our quality guarantee, so we've approved a full refund of the amount noted on your order. You do not need to return the item. We've also reported this batch to our quality control team to prevent recurrence. If you have any further questions, please let us know.",
+    "rationale": "Buyer reports pilling and color fading after washing, which is a quality defect; agent resolves with refund."
+  }
+}

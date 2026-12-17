@@ -1,0 +1,18 @@
+{
+  "key": "150a06d20d87e7d8a79f96c2274c8bed37224798",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流仍显示标签已创建，需在周六前收到；客服称包裹已在本地配送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I understand you need this order before Saturday. I can see the parcel is at the local delivery station and should be out for delivery shortly. I will continue monitoring the tracking and update you as soon as there is movement. If it has not arrived by Friday, please contact us again so we can review the next options.",
+    "rationale": "Buyer asks about a shipment stuck at label created with a deadline, so the primary scenario is order tracking."
+  }
+}

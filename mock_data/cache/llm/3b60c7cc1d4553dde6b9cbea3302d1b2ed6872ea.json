@@ -1,0 +1,20 @@
+{
+  "key": "3b60c7cc1d4553dde6b9cbea3302d1b2ed6872ea",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "negative",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "complaint_risk"
+    ],
+    "confidence": 0.78,
+    "summary": "买家留1星评价称冷水洗一次后被套褪色不均、图片误导；客服回复感谢反馈但答非所问，误提床笠深袋问题并免费补发。",
+    "suggested_answer": "Thank you for your review, and I'm sorry the duvet cover faded after one cold wash. Uneven fading is not the quality we expect, and I understand the listing photos did not set the right expectation. I've shared your feedback with our product team. I'd like to make this right: please check your messages so we can arrange a replacement or refund for the affected item. If you can share a photo of the fading and your wash settings, that will help us review the batch.",
+    "rationale": "Buyer posts a negative review about fading and misleading photos; agent reply is off-topic, so scenario is complaint_review with quality_issue secondary."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "52a5cc1c4201f2ecb1d5a78f1acd8d03379f9957",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞且预计送达已过，询问包裹位置并要求若丢失则补发，客服已开查件并退款运费。",
+    "suggested_answer": "Hi, thanks for your patience. I've confirmed order [ORDER:96DD7471] is in transit with the carrier and opened a trace on the stalled shipment. I've also refunded the expedited shipping fee. If the carrier confirms the parcel is lost, I can arrange a reshipment or a full refund—please reply to let me know which you prefer. I'll update you within 24 hours.",
+    "rationale": "Buyer's primary issue is a stalled shipment and missing delivery, with a secondary request for reshipment if lost."
+  }
+}

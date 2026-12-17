@@ -1,0 +1,16 @@
+{
+  "key": "a80974b33b7df09c7655413885ea4983fdeee5af",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [],
+    "confidence": 0.97,
+    "summary": "买家询问床品材质是否适合敏感肌，客服说明为100%长绒棉并附OEKO-TEX认证。",
+    "suggested_answer": "Thank you for reaching out. This bedding set is made of 100% long-staple cotton with a 400 thread count and is OEKO-TEX certified, which means it has been tested for harmful substances and is generally suitable for sensitive skin. It also becomes softer with each wash. If you have specific allergies, we recommend checking the full material details on the product page or consulting your dermatologist.",
+    "rationale": "Buyer asks about fabric material for sensitive skin and agent gives a clear, certified product answer."
+  }
+}

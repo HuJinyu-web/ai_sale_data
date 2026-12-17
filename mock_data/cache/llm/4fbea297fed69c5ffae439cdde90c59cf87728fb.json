@@ -1,0 +1,20 @@
+{
+  "key": "4fbea297fed69c5ffae439cdde90c59cf87728fb",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.92,
+    "summary": "买家收到错误颜色商品，客服确认为生产缺陷并批准全额退款且无需退货，买家确认退货运费由卖家承担。",
+    "suggested_answer": "Thank you for confirming. Yes, the return shipping is fully covered by us, and your full refund has been approved and released today. You do not need to return the item. We have also logged your feedback with our QC team to prevent this from happening again. Please let us know if you need anything else.",
+    "rationale": "Buyer received wrong color item, which is a quality/fulfillment defect; agent resolved with full refund and covered return shipping."
+  }
+}

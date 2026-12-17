@@ -1,0 +1,18 @@
+{
+  "key": "d68fe7ecebf982255dfdf45f0f6d927b0f9f4cde",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家已退货两周仍未收到退款，询问无打印机时能否使用二维码退货。",
+    "suggested_answer": "I'm sorry for the delay with your refund. Your return is within the 30-day window, and once the return is scanned, the refund posts within 3 to 5 business days. Since you don't have a printer, please go to the return page under Your Orders, select \"No printer,\" and show the QR code at your nearest UPS location. If the refund still hasn't appeared after that timeframe, contact us again and we'll be glad to check the status for you.",
+    "rationale": "Buyer's main issue is a missing refund after return, with a follow-up about QR return labels, both handled by the agent."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "6f471d80493319d31090c1c8af7274ecafe54478",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家要求将订单数量从1件改为2件，客服说明订单已交承运商无法修改，建议拒收或到货后退货，买家询问取消确认邮件，客服确认拒收后自动退款。",
+    "suggested_answer": "Thank you for reaching out. Since your order has already been handed to the carrier, we're unable to change the quantity or cancel it at this stage. You may refuse delivery when the package arrives, and once it is returned to our warehouse, your refund will be processed automatically—no return label is needed. If you'd still like a second set, you're welcome to place a new order at any time. Please let us know if you have any other questions.",
+    "rationale": "Buyer requests a quantity change on an existing order, which is the primary scenario, with a secondary return/refund element from the refusal option."
+  }
+}

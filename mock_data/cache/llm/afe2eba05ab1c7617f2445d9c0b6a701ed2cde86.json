@@ -1,0 +1,18 @@
+{
+  "key": "afe2eba05ab1c7617f2445d9c0b6a701ed2cde86",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但未收到，要求联系承运商核查，并询问若丢失能否补发。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order {order_id} and see it is in transit with {carrier}, with the last scan at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. If the scan does not change by tomorrow, I have flagged your account for a free replacement. No action is needed from you at this time.",
+    "rationale": "Buyer reports a delivery discrepancy and asks for carrier trace and possible replacement, which is order tracking."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "945534d768b52483d97628e715c1183a86663a14",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色商品，客服确认属生产缺陷并批准全额退款且无需退货。",
+    "suggested_answer": "Thank you for letting us know about the color mismatch on order [ORDER:6557A54C]. We're sorry for the inconvenience. We've confirmed this as a fulfillment/quality error and approved a full refund of {refund_amount} to your original payment method. You do not need to return the item. We've also reported the issue to our QC team to prevent recurrence. Please allow 3–5 business days for the refund to appear. If you need anything else, just reply here.",
+    "rationale": "Buyer reports receiving the wrong color, which is a quality/fulfillment issue, and the agent resolves it with a full refund."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "2a8bb69402eab69ecf89f0f8624185f825a35c28",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色商品，要求退款而非换货，客服已安排换货但退款尚未处理。",
+    "suggested_answer": "I'm sorry again for the wrong color. I've noted your request for a refund instead of the replacement. I'll process the refund to your original payment method now, and you don't need to return the item. You'll receive a confirmation email once it's issued. Please allow 3-5 business days for the refund to appear. If you have any other questions, let me know.",
+    "rationale": "Buyer reports receiving wrong color item, which is a quality/fulfillment issue, and requests refund; agent response is partially resolved but refund pending."
+  }
+}

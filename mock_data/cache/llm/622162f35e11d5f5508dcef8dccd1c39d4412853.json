@@ -1,0 +1,16 @@
+{
+  "key": "622162f35e11d5f5508dcef8dccd1c39d4412853",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问商品页面显示8折但购物车仅应用9折，客服解释当前促销为9折且不可叠加，买家表示理解。",
+    "suggested_answer": "Thanks for reaching out. The current offer on this bundle is 10% off, applied through the on-page coupon at checkout. The 20% bundle discount you saw is not combinable with this promotion, so the cart is showing the correct price. I'm unable to stack an additional discount, but I'd be happy to notify you if the price changes in the future. Please let me know if you have any other questions.",
+    "rationale": "Buyer asks about a discount discrepancy and the agent clearly explains the promotion rules without promising unauthorized discounts."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "511cf6249e2799764d0b9d70125b647683e26415",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家给出五星好评，称赞遮光窗帘遮光效果好、孔环结实，并已回购第二套；随后留下邮箱要求联系。",
+    "suggested_answer": "Thank you for the 5-star review and for ordering a second pair of our blackout curtains! We're glad the light-blocking performance and sturdy grommets met your expectations. If there is anything we can help you with, please reach out through Amazon's Buyer-Seller Messaging so we can assist you securely.",
+    "rationale": "Buyer's main message is a positive product review with a repurchase, though a later email request adds minor PII risk."
+  }
+}

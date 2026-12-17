@@ -1,0 +1,16 @@
+{
+  "key": "1e29ab9e62358e9fc2b70117bec95723168791d9",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问黑色遮光窗帘是否适配96英寸窗户及是否含杆，客服答非所问地介绍床品材质。",
+    "suggested_answer": "Thanks for reaching out! To confirm fit, please check the curtain panel width and the total rod width for your 96-inch window; our listing shows the available panel sizes. The rod is not included unless the listing explicitly states it. If you share the exact SKU or listing link, I can verify the dimensions and what's in the package for you.",
+    "rationale": "Buyer asks a product fit and inclusion question, but the agent reply is off-topic and does not resolve it."
+  }
+}

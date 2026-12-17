@@ -1,0 +1,16 @@
+{
+  "key": "4fa17bfbc2f734a2fcf868164dfb99540548c6fb",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问遮光窗帘尺寸适配及是否含杆，并追问洗涤缩水问题，客服回复了材质与洗涤信息但未直接回答尺寸和配件。",
+    "suggested_answer": "Thank you for your interest. Please confirm the exact curtain panel dimensions on the product page to ensure a proper fit for a 96-inch window; the rod is not included unless the listing states otherwise. The fabric is pre-shrunk, machine washable cold, and tumble dry low, with minimal shrinkage. If you share your window width and preferred fullness, we can help you choose the right size.",
+    "rationale": "Buyer asks product fit and care questions; agent gives general fabric info but misses the rod and sizing details."
+  }
+}

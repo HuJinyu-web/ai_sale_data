@@ -1,0 +1,22 @@
+{
+  "key": "38e626e9b91fafa2de2c97f86e80adb6fa2298d4",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund",
+      "quality_issue"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因面料与描述不符向亚马逊举报，要求退款并威胁留评；客服已全额退款、免运费并升级审核。",
+    "suggested_answer": "Thank you for bringing this to our attention. We're sorry the fabric did not match the listing description. We have processed a full refund, including the shipping charge, and flagged the listing for a description audit. A supervisor will follow up within 24 hours, and a written confirmation is on its way to your email. We appreciate your feedback and are taking steps to correct the listing.",
+    "rationale": "Buyer reports listing misrepresentation to Amazon and demands refund, making complaint_review the primary scenario with return_refund and quality_issue secondary."
+  }
+}

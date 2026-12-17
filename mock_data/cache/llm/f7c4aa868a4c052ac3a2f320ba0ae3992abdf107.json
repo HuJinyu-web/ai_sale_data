@@ -1,0 +1,18 @@
+{
+  "key": "f7c4aa868a4c052ac3a2f320ba0ae3992abdf107",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质是否适合敏感肌及是否可机洗烘干，客服未直接回答材质与洗护问题。",
+    "suggested_answer": "Thanks for reaching out. I want to make sure you get accurate information for sensitive skin, so I will confirm the exact fabric content and care instructions for this set. In the meantime, please note the set includes one duvet cover and two pillow shams (one sham in Twin); decorative pillows shown in lifestyle photos are styling props only. Once confirmed, I will share whether it is machine washable and whether tumble drying on low is recommended.",
+    "rationale": "Buyer asks product material and care questions; agent reply is off-topic and does not resolve the consult."
+  }
+}

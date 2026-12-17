@@ -1,0 +1,18 @@
+{
+  "key": "4582676ff8e3df105dcac31e95afce872a9933e6",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码错误申请退货，客服确认退货已收到并已退款。",
+    "suggested_answer": "Thank you for reaching out. I've checked order [ORDER:4247A6D6] and can confirm your return has been received at our facility. The refund of {refund_amount} has been issued to your original payment method. Depending on your bank, it may take a few business days to appear. If you need help with a different size or have any other questions, please let us know.",
+    "rationale": "Buyer requests a return for wrong size and agent confirms receipt and refund, clearly a resolved return_refund case."
+  }
+}

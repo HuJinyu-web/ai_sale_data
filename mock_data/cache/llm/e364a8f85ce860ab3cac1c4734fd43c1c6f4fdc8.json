@@ -1,0 +1,18 @@
+{
+  "key": "e364a8f85ce860ab3cac1c4734fd43c1c6f4fdc8",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询窗帘尺寸、配件及洗涤缩水问题，客服回复了床品套装内容及预缩水信息，但未直接回答窗帘问题。",
+    "suggested_answer": "Thank you for your questions. For the blackout curtains, please check the product listing for the available panel sizes and whether a rod is included, as this varies by listing. Regarding shrinkage, the fabric is pre-shrunk and machine washable cold; tumble dry low for minimal shrinkage under 3%. If you need help confirming the right size for a 96-inch window, let us know the curtain style and we'll guide you.",
+    "rationale": "Buyer asks product fit and care questions; agent answers partially but mismatches curtain with bedding, so scenario is product_consult."
+  }
+}

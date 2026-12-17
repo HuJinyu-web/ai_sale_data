@@ -1,0 +1,364 @@
+# 亚马逊运营考核知识域（AI 运营培训）
+# 供出题器选择考核域、生成计算题模板、以及案例题评分时提供口径依据
+version: ops_v1
+
+domains:
+  - code: profit
+    label_zh: 利润核算
+    description: 售价拆解、平台费用、头程与尾程、退货损耗、汇率、净利与毛利率
+    topics:
+      - 商品成本与到岸成本（FOB + 头程 + 关税）
+      - Amazon 佣金 Referral Fee（家纺类目通常 15%）
+      - FBA Fulfillment Fee（按尺寸分段与重量计费）
+      - 月度仓储费与长期仓储费
+      - 退货处理费与退款损耗
+      - 广告花费（TACOS）对净利的侵蚀
+      - 汇率折算（本地币种 → USD）
+      - 盈亏平衡点与安全边际
+    formulas:
+      - code: gross_margin
+        label_zh: 毛利率
+        expression: "(售价 - 商品成本 - 平台佣金 - FBA配送费) / 售价"
+      - code: referral_fee
+        label_zh: 平台佣金
+        expression: "售价 × 佣金率"
+      - code: landed_cost
+        label_zh: 到岸成本
+        expression: "采购成本 + 头程运费 + 关税"
+      - code: net_profit
+        label_zh: 单件净利
+        expression: "售价 - 到岸成本 - 佣金 - FBA配送费 - 单件广告花费 - 退货损耗"
+      - code: net_margin
+        label_zh: 净利率
+        expression: "单件净利 / 售价"
+      - code: return_loss
+        label_zh: 退货损耗
+        expression: "退货率 × (头程运费 + 退货处理费 + 无法二次销售的货值)"
+
+  - code: ads
+    label_zh: 亚马逊广告投放
+    description: 广告类型、匹配方式、竞价策略、结构调整与核心指标计算
+    topics:
+      - Sponsored Products / Sponsored Brands / Sponsored Display 的差异与适用场景
+      - 自动广告与手动广告、四种自动匹配组（紧密/宽泛/同类/关联）
+      - 关键词匹配类型：广泛 / 词组 / 精确
+      - 否定关键词与否定商品（精准否定 vs 词组否定）
+      - 竞价策略：动态竞价-仅降低 / 提高和降低 / 固定竞价
+      - 广告位加价（搜索结果顶部、商品页面）
+      - 分时预算与预算规则
+      - 广告架构：单关键词单活动 vs 聚合活动的取舍
+      - 搜索词报告与拓词逻辑
+    formulas:
+      - code: ctr
+        label_zh: 点击率
+        expression: "点击量 / 曝光量"
+      - code: cpc
+        label_zh: 单次点击成本
+        expression: "广告花费 / 点击量"
+      - code: cvr
+        label_zh: 转化率
+        expression: "广告订单量 / 点击量"
+      - code: acos
+        label_zh: ACOS
+        expression: "广告花费 / 广告销售额"
+      - code: roas
+        label_zh: ROAS
+        expression: "广告销售额 / 广告花费"
+      - code: tacos
+        label_zh: TACOS
+        expression: "广告花费 / 总销售额"
+      - code: breakeven_acos
+        label_zh: 盈亏平衡 ACOS
+        expression: "毛利率（= 1 - 成本率）"
+      - code: cpa
+        label_zh: 单笔订单成本
+        expression: "广告花费 / 广告订单量"
+
+  - code: listing_ops
+    label_zh: Listing 与流量运营
+    description: 标题/五点/主图/A+、关键词布局、评分与评论、A9 索引
+    topics:
+      - 标题结构与核心词前置
+      - 五点描述（Bullet Points）卖点排序
+      - 主图与场景图规范、A+ 内容
+      - 后台 Search Terms 与关键词去重
+      - 评分维护、差评处理与 Vine
+      - 变体（Variation）合并与拆分
+      - 类目节点与 BSR
+
+  - code: inventory
+    label_zh: 库存与供应链
+    description: 周转天数、补货节奏、断货与滞销、FBA 入仓
+    topics:
+      - 库存周转天数与补货点
+      - 断货对 BSR 与广告质量分的影响
+      - 滞销与清库存手段（优惠券/秒杀/Outlet）
+      - FBA 入仓计划与旺季库容限制
+      - 海运/空运/快递的时效与成本权衡
+
+  - code: compliance
+    label_zh: 合规与服务政策
+    description: 认证、退货政策、账号健康、知识产权
+    topics:
+      - OEKO-TEX、Prop 65、阻燃标准（家纺关键）
+      - 亚马逊退货政策与退货窗口
+      - 账号健康指标（ODR、迟发率、有效追踪率）
+      - 知识产权与侵权投诉处理
+      - 产品安全与召回流程
+
+  - code: case_diagnosis
+    label_zh: 实战诊断
+    description: 由指标异常反推原因并给出行动方案
+    topics:
+      - ACOS 突增的排查路径
+      - 转化率下滑的分层定位
+      - 退货率上升与质量/描述不符的关联
+      - 广告花费正常但自然排名下降
+      - 竞品降价后的应对策略
+
+# 计算题模板：给定 mock 真实数据抽题，答案必须可复算
+calc_templates:
+  - code: calc_net_profit
+    domain: profit
+    prompt_template: >-
+      SKU {sku}（{title}）售价 {price} USD，采购与到岸成本 {cost} USD，平台佣金率 {referral_rate}
+      ，FBA 配送费 {fba_fee} USD，退货率 {return_rate}，退货处理与损耗合计 {return_loss} USD/件。
+      本月该 SKU 卖出 {units} 件，广告花费 {ad_spend} USD。请计算单件净利（USD，保留两位小数）。
+    answer_expression: "price - cost - price*referral_rate - fba_fee - return_rate*return_loss - ad_spend/units"
+    tolerance: 0.01
+    unit: USD
+
+  - code: calc_breakeven_acos
+    domain: profit
+    prompt_template: >-
+      SKU {sku} 售价 {price} USD，到岸成本 {cost} USD，佣金率 {referral_rate}，FBA 配送费 {fba_fee} USD。
+      请计算该 SKU 的盈亏平衡 ACOS（保留百分比两位小数）。
+    answer_expression: "(price - cost - price*referral_rate - fba_fee) / price"
+    tolerance: 0.0001
+    unit: ratio
+
+  - code: calc_acos
+    domain: ads
+    prompt_template: >-
+      广告活动「{campaign}」过去 7 天曝光 {impressions} 次、点击 {clicks} 次、广告花费 {spend} USD、
+      广告销售额 {ad_sales} USD。请计算 ACOS（保留百分比两位小数）。
+    answer_expression: "spend / ad_sales"
+    tolerance: 0.0001
+    unit: ratio
+
+  - code: calc_cpc_ctr
+    domain: ads
+    prompt_template: >-
+      广告活动「{campaign}」曝光 {impressions} 次、点击 {clicks} 次、花费 {spend} USD。
+      请计算 CTR（百分比，保留两位小数）与 CPC（USD，保留两位小数）。
+    answer_expression: "[clicks / impressions, spend / clicks]"
+    tolerance: 0.01
+    unit: "ratio,USD"
+
+  - code: calc_tacos
+    domain: ads
+    prompt_template: >-
+      某店铺本月总销售额 {total_sales} USD，广告花费 {spend} USD，其中广告带来的销售额 {ad_sales} USD。
+      请计算 TACOS 与 ROAS（均保留两位小数）。
+    answer_expression: "[spend / total_sales, ad_sales / spend]"
+    tolerance: 0.01
+    unit: "ratio,ratio"
+
+# 离线题库：选择题（无需 LLM 即可组卷）
+choice_bank:
+  - domain: ads
+    difficulty: easy
+    stem: Sponsored Products 与 Sponsored Brands 最核心的区别是什么？
+    options:
+      - Sponsored Products 只按点击收费，Sponsored Brands 按曝光收费
+      - Sponsored Products 针对单个商品并出现在搜索与详情页，Sponsored Brands 推广品牌并带品牌 Logo 与多个商品
+      - Sponsored Brands 只能投放在商品详情页
+      - 两者展示位置完全相同，只是命名不同
+    answer_index: 1
+    explanation: Sponsored Products 以单品为单位参与搜索与关联流量；Sponsored Brands 以品牌为单位并支持品牌旗舰店入口。
+
+  - domain: ads
+    difficulty: medium
+    stem: 自动广告的四种匹配组中，哪种更容易带来新词与拓词？
+    options:
+      - 紧密匹配与宽泛匹配
+      - 宽泛匹配
+      - 同类商品与关联商品
+      - 四种匹配组的拓词能力完全相同
+    answer_index: 0
+    explanation: 紧密匹配与宽泛匹配以买家搜索词为维度探索新词，同类与关联商品以商品为维度。
+
+  - domain: ads
+    difficulty: medium
+    stem: 某关键词 ACOS 长期高于盈亏平衡 ACOS 且转化率低于类目均值，最应优先采取的动作是：
+    options:
+      - 提高竞价争取更多曝光
+      - 加大预算
+      - 降低竞价或将该词否词并新建精准活动测试
+      - 更换主图
+    answer_index: 2
+    explanation: ACOS 高于盈亏平衡点且转化不足时，继续加价会放大亏损，应先收窄流量或否词。
+
+  - domain: ads
+    difficulty: hard
+    stem: 关于否定关键词，下列说法正确的是：
+    options:
+      - 否定关键词会删除历史数据
+      - 精准否定可以阻止不相关长尾词触发广告，词组否定会拦截包含该词序的所有搜索词
+      - 否定关键词只能用在自动广告
+      - 否定关键词不能与手动活动同时生效
+    answer_index: 1
+    explanation: 精准否定只拦截完全一致的搜索词，词组否定拦截包含该词组顺序的搜索词，需按实际搜索词报告选择。
+
+  - domain: ads
+    difficulty: medium
+    stem: 动态竞价「仅降低」策略的适用场景是：
+    options:
+      - 新品期需要最大化曝光
+      - 转化率稳定、希望控制 ACOS 的成熟活动
+      - 清库存必须冲销量
+      - 品牌词保护
+    answer_index: 1
+    explanation: 仅降低不会抬高出价，适合已成熟、以控 ACOS 为目标的投放。
+
+  - domain: profit
+    difficulty: easy
+    stem: 家纺类目在 Amazon.com 的 Referral Fee 通常是售价的：
+    options: ["8%", "15%", "20%", "30%"]
+    answer_index: 1
+    explanation: Home & Kitchen 类目大多为 15%，具体以后台费率表为准。
+
+  - domain: profit
+    difficulty: medium
+    stem: 某 SKU 售价 100 USD，到岸成本 45 USD，佣金 15%，FBA 配送费 11 USD。其盈亏平衡 ACOS 是：
+    options: ["29%", "33%", "44%", "55%"]
+    answer_index: 0
+    explanation: (100 - 45 - 15 - 11) / 100 = 29%，即 ACOS 低于 29% 才有广告毛利。
+
+  - domain: profit
+    difficulty: hard
+    stem: 单件净利计算中，下列哪一项最容易被漏算？
+    options:
+      - 售价与佣金
+      - FBA 配送费
+      - 退货损耗与仓储费
+      - 广告花费
+    answer_index: 2
+    explanation: 退货损耗（含无法二次销售货值与退货处理费）与月度仓储费常被忽略，会显著高估净利。
+
+  - domain: listing_ops
+    difficulty: easy
+    stem: 标题优化的合理做法是：
+    options:
+      - 堆砌尽可能多的关键词
+      - 核心词前置并保持自然可读，避免重复与无关词
+      - 全部大写提升点击
+      - 只写品牌名
+    answer_index: 1
+    explanation: 核心词前置、自然可读、无重复与无关词，是标题既进索引又不伤转化的关键。
+
+  - domain: listing_ops
+    difficulty: medium
+    stem: 变体合并（Variation）对转化的主要作用是：
+    options:
+      - 提高单品价格
+      - 集中评论与流量，提升整体转化与 BSR
+      - 降低 FBA 费用
+      - 避免差评
+    answer_index: 1
+    explanation: 变体合并让评论与流量集中，进而改善转化率与自然排名。
+
+  - domain: inventory
+    difficulty: medium
+    stem: 库存周转天数的合理算法是：
+    options:
+      - 当前库存 / 日均销量
+      - 月销量 / 库存
+      - 广告花费 / 库存
+      - 退货量 / 库存
+    answer_index: 0
+    explanation: 周转天数 = 当前可售库存 / 日均销量，用于推算补货点与断货风险。
+
+  - domain: inventory
+    difficulty: hard
+    stem: 断货对广告与自然流量的主要影响是：
+    options:
+      - 没有影响，补货后自动恢复
+      - 广告质量分与自然排名下滑，补货后需要时间与预算恢复
+      - 只影响广告，不影响自然流量
+      - 会提升转化率
+    answer_index: 1
+    explanation: 断货期间的转化数据缺失会拉低历史表现，恢复期需要额外投入重建权重。
+
+  - domain: compliance
+    difficulty: easy
+    stem: 家纺产品面向美国市场，常见的化学品安全与 flammability 相关要求是：
+    options:
+      - OEKO-TEX Standard 100 与 16 CFR 1632/1633
+      - CE 与 RoHS
+      - PSE 与 JIS
+      - GS 与 TUV
+    answer_index: 0
+    explanation: 家纺需关注 OEKO-TEX 有害物质检测与美国床垫/床品阻燃标准 16 CFR 1632/1633。
+
+  - domain: compliance
+    difficulty: medium
+    stem: 亚马逊账号健康指标中，ODR（订单缺陷率）的红线阈值是：
+    options: ["低于 5%", "低于 1%", "低于 3%", "低于 0.5%"]
+    answer_index: 1
+    explanation: ODR 需低于 1%，否则可能触发账号审核。
+
+  - domain: case_diagnosis
+    difficulty: medium
+    stem: 某活动 7 天内 ACOS 从 22% 涨到 45%，曝光与点击基本持平，最可能的直接原因是：
+    options:
+      - 竞价被提高，CPC 上涨
+      - 转化率下降导致相同花费带来的销售额减少
+      - 曝光量大幅下降
+      - 预算被削减
+    answer_index: 1
+    explanation: 花费与点击不变而销售额下降，说明转化率下滑，常见于库存断货、竞品降价、Listing 改动或差评。
+
+  - domain: case_diagnosis
+    difficulty: hard
+    stem: 退货率在某月从 6% 上升到 14%，最先应排查的是：
+    options:
+      - 广告投放结构
+      - 尺码/尺寸描述与实际不符、批次质量问题以及物流破损
+      - 关键词出价
+      - 品牌旗舰店装修
+    answer_index: 1
+    explanation: 家纺退货主要来自尺寸描述不符、质量问题（起球/掉色）与物流破损，需对照退货原因报表分层排查。
+
+# 离线题库：案例题（AI 评分 + 人工复核）
+case_bank:
+  - domain: case_diagnosis
+    difficulty: medium
+    stem: >-
+      某款四件套本月广告花费 3,200 USD，广告销售额 6,800 USD，上月分别为 3,100 USD 和 11,400 USD；
+      曝光与点击与上月基本持平，库存充足，Listing 未改动。请说明问题定位思路与三项以上具体动作。
+    reference_answer: >-
+      花费稳定、点击稳定而销售额腰斩，说明转化率大幅下降。排查顺序：搜索词报告是否引入不相关流量；
+      广告位与竞价结构是否变化；竞品是否降价或上新；退货/差评是否在期间集中出现；价格与 Coupon 是否失效。
+      动作：否掉高花费零转化词、恢复价格/Coupon 竞争力、补充 A+ 与主图、对高 ACOS 活动降竞价、用 SB/SD 拉回再营销流量。
+    rubric:
+      - 明确指出转化率下降而非流量问题
+      - 列出搜索词与竞品层面的排查步骤
+      - 给出可执行的价格/ Listing/ 竞价动作
+      - 提出后续监控指标（ACOS、CVR、退货率）
+
+  - domain: profit
+    difficulty: hard
+    stem: >-
+      某 SKU 售价 89.99 USD，到岸成本 41.00 USD，佣金 15%，FBA 配送费 11.36 USD，退货率 8%，
+      退货处理与损耗按 12.00 USD/件计。当前广告花费占销售额 22%。请判断该 SKU 当前是否盈利，并给出改进方向。
+    reference_answer: >-
+      单件毛利 = 89.99 - 41.00 - 13.50 - 11.36 = 24.13 USD，毛利率 26.8%（即盈亏平衡 ACOS 约 26.8%）。
+      叠加 8% × 12.00 = 0.96 USD 退货损耗后约 23.17 USD。广告 TACOS 22% 时净利约 3.4 USD/件，仍盈利但极薄。
+      改进：把 TACOS 降到 15% 以内、降低退货率（尺码/材质描述）、谈低采购成本或优化包装尺寸降 FBA 费。
+    rubric:
+      - 正确算出单件毛利与毛利率
+      - 正确换算盈亏平衡 ACOS
+      - 计入退货损耗
+      - 给出至少两项可执行改进动作
+

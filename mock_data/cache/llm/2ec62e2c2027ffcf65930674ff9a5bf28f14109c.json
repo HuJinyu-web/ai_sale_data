@@ -1,0 +1,16 @@
+{
+  "key": "2ec62e2c2027ffcf65930674ff9a5bf28f14109c",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问Full/Queen与King尺寸差异及14英寸床垫适配性，客服未直接回答尺寸问题。",
+    "suggested_answer": "Thanks for reaching out! For a 14-inch deep mattress, we recommend checking the pocket depth listed on the product page—our sheets typically fit mattresses up to 15 inches deep. Full/Queen measures 60 x 80 inches, while King measures 76 x 80 inches. If you share your mattress size, I can confirm the best fit for you.",
+    "rationale": "Buyer asks a sizing compatibility question, but the agent reply does not address the dimensions or mattress depth."
+  }
+}

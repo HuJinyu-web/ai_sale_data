@@ -1,0 +1,19 @@
+{
+  "key": "ce17af2fe6e48ff956763c9bf7c574a909e8d364",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码错误申请退货，客服已发放预付退货标签并说明退款时效及QR码退货方式。",
+    "suggested_answer": "I'm sorry the size wasn't right. Since you're within the 30-day window, I've issued a prepaid return label in your account under Your Orders. Once the carrier scans the package, your refund is typically posted within 3–5 business days, though your bank may take a few additional days to display it. If you don't have a printer, choose the QR code option on the return page and show it at a UPS location. Please let us know if you need anything else.",
+    "rationale": "Buyer requests a return for wrong size; agent provides label and refund timeline, fully resolving the return_refund request."
+  }
+}

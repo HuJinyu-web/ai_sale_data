@@ -1,0 +1,18 @@
+{
+  "key": "df0f504b616f0c3e58d8df34c2f238548b28987d",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，询问包裹去向，客服称已安排优先补发。",
+    "suggested_answer": "I'm sorry for the delay and the frustration this has caused. Your package is currently at the local delivery station, and I've flagged it for priority handling. A replacement is scheduled to ship today with expedited service, and you'll receive tracking by email as soon as it's available. I'll continue monitoring the shipment and update you as soon as there's movement. Thank you for your patience.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, which maps directly to order_tracking."
+  }
+}

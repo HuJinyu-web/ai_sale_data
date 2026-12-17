@@ -1,0 +1,20 @@
+{
+  "key": "18103a8f070c473dfdfcd9305eb7dff3f5f6a814",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因商品颜色与图片不符申请退款，并询问退款到账时间；客服提供换货及免打印退货标签方案。",
+    "suggested_answer": "I'm sorry the color was darker than expected. I can process a return for order [ORDER:97287CD2] and send a prepaid return label at no extra charge. Once the item is scanned by the carrier, refunds are typically issued within 3–5 business days, though your bank may take up to 10 days to post it. You can also use the QR code option—choose 'No printer' on the return page and show the code at a UPS location. Would you prefer a refund or an exchange?",
+    "rationale": "Buyer requests a refund due to color mismatch and asks about refund timing, so the primary scenario is return_refund with a quality_issue secondary."
+  }
+}

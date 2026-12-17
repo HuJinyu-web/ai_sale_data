@@ -1,0 +1,18 @@
+{
+  "key": "302fe3233044c42228e7a435c865f733c86e4bb4",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家要求将订单数量从一件改为两件，客服确认已修改并说明额外费用将在24小时内扣款。",
+    "suggested_answer": "Thank you for reaching out. I've updated your order to two sets as requested. The additional charge for the second set will appear on your statement within 24 hours. You'll receive a confirmation email with the updated order details shortly. If you need any further assistance, please let us know.",
+    "rationale": "Buyer explicitly requests a quantity change on an existing order, and the agent confirms the modification, making this a clear order_change case."
+  }
+}

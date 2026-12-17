@@ -1,0 +1,18 @@
+{
+  "key": "b1aec6b65559c504fec25a02cd10a87377ee8233",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流仍显示“标签已创建”，需在周六前收到货；客服称包裹已在本地派送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I understand you need this order before Saturday. I can see the tracking still shows \"label created,\" and I am checking the latest carrier status for you now. I will monitor the shipment and follow up as soon as there is an update. If the carrier confirms a delivery delay that would affect your Saturday deadline, please contact us again so we can review the available options for your order.",
+    "rationale": "Buyer's primary issue is shipment tracking status and delivery timing, with an agent reply that is still pending follow-up."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "829b8a8e25a862616e1aaf7acfabb10754280f29",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家要求将订单商品换为King尺寸并询问退货流程，同时询问无打印机时是否有QR码选项；客服承诺处理换货并发送预付标签，但未直接回答QR码问题，转而说明退款时效。",
+    "suggested_answer": "Thanks for reaching out. I can set up the King size exchange and send a prepaid return label for the original item at no extra charge. Since you don't have a printer, I'll check whether a QR code return option is available for your order and follow up with the exact steps. Once the original is scanned by the carrier, the replacement will be processed. Please keep the item in its original packaging until then.",
+    "rationale": "Buyer asks about exchange/return process and label options, which is a return_refund scenario; agent partially addresses it but leaves the QR code question unresolved."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "c00ea794fba6064c7946b49274080fa9771b76c1",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但门口无包裹，追踪多日无进展，已支付加急运费，客服称已安排优先补发。",
+    "suggested_answer": "I'm sorry your package hasn't arrived despite the delivered scan. I've escalated this to the carrier for a location check and confirmed a replacement is being prepared with priority handling. You'll receive new tracking by email once it ships. Because you paid for expedited shipping, I've also noted your case for a shipping-fee review. If the original parcel turns up, please let us know so we can update the case. We'll keep monitoring and follow up with you as soon as there's movement.",
+    "rationale": "Buyer reports a delivered-but-missing parcel and stalled tracking, which is an order tracking/delivery exception."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "key": "c9fb2a0b721c8b986171cf199961566f3cc20db6",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk",
+      "escalate"
+    ],
+    "confidence": 0.85,
+    "summary": "买家因问题威胁联系律师并坚持留差评，客服已全额退款并安排主管跟进。",
+    "suggested_answer": "I understand your frustration, and I'm sorry this experience led to a complaint. A full refund has been processed, and the shipping charge has been removed. A supervisor will follow up with you within 24 hours. Your feedback is important, and we've logged the issue for review so it can be addressed. Please let us know if there is anything else we can do to help.",
+    "rationale": "Buyer threatens legal action and insists on leaving a negative review despite a refund, making complaint_review the primary scenario."
+  }
+}

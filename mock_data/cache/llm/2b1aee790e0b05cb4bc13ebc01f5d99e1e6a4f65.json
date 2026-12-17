@@ -1,0 +1,20 @@
+{
+  "key": "2b1aee790e0b05cb4bc13ebc01f5d99e1e6a4f65",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询换货至King尺寸的退货流程及退款到账时间，客服提及退货已收到并退款已释放，但未明确回答到账时长。",
+    "suggested_answer": "Thanks for reaching out. I can confirm your return for order [ORDER:8928DEDF] has been received and the refund has been issued to your original payment method. Refunds typically post within 3–5 business days, though your bank may take up to 10 days to display it. For the King size exchange, please start a new return/exchange from your order page and select the King size option; you can use the QR code (No printer) at UPS. Let me know if you need help with the exchange.",
+    "rationale": "Buyer asks about exchange/return process and refund timing, which is a return_refund scenario with a secondary product_consult about size exchange."
+  }
+}

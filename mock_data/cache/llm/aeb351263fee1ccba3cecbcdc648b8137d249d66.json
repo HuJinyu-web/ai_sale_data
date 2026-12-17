@@ -1,0 +1,18 @@
+{
+  "key": "aeb351263fee1ccba3cecbcdc648b8137d249d66",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，要求若丢失则补发，客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Thank you for reaching out. I understand your order's tracking has not updated for several days and you need it for the weekend. I have escalated this to the carrier and will continue monitoring the shipment. If there is no tracking update by tomorrow, we will arrange a free replacement for you. No further action is needed on your part. I will notify you as soon as there is any movement.",
+    "rationale": "Buyer primarily asks about stalled tracking and possible replacement, which is order tracking with a pending carrier escalation."
+  }
+}

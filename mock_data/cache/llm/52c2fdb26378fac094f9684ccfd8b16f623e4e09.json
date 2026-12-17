@@ -1,0 +1,16 @@
+{
+  "key": "52c2fdb26378fac094f9684ccfd8b16f623e4e09",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家咨询遮光窗帘尺寸、是否含杆及洗涤缩水问题，客服回答了尺寸和杆不包含，但未回答缩水问题。",
+    "suggested_answer": "Thank you for your questions. The panels are sold as a pair, each 52 by 96 inches, with eight grommets that fit a rod up to 1.6 inches; the rod is not included. For washing, we recommend machine washing cold on a gentle cycle and line drying to help maintain the fabric's size and finish. Please avoid high heat. If you have any other questions, we're happy to help.",
+    "rationale": "Buyer asks product fit and care questions; agent partially answers but misses the shrinkage question."
+  }
+}

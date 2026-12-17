@@ -1,0 +1,18 @@
+{
+  "key": "36155a6463cdea52f8d48e7fa40feff681d65426",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询窗帘尺寸适配、是否含杆及洗涤缩水问题，客服解答后买家表示满意。",
+    "suggested_answer": "Thank you for reaching out. For a 96-inch window, please check the specific panel width and fullness ratio listed on the product page; the rod is not included unless explicitly stated. This item is pre-shrunk and machine washable cold, tumble dry low, with less than 3% shrinkage. If you share your window measurements, I can help confirm the best size.",
+    "rationale": "Buyer asks product fit and care questions; agent answers, buyer thanks, so product_consult is clear."
+  }
+}

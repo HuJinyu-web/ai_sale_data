@@ -1,0 +1,19 @@
+{
+  "key": "73d8bc33e16a7715aad92590172ad9d84b63ac8f",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞且预计送达已过，客服称包裹在本地站点并已退加急运费、开丢件索赔，等待后续处理。",
+    "suggested_answer": "Thank you for your patience. I've confirmed your parcel is at the local delivery station, and I've refunded the expedited shipping fee and opened a lost-parcel claim. I'll continue monitoring the tracking and update you as soon as it moves. If you would prefer a reshipment instead, just reply and I'll arrange it. We'll make sure this is resolved for you.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, handled with a refund and lost-parcel claim, so order_tracking is the dominant scenario."
+  }
+}

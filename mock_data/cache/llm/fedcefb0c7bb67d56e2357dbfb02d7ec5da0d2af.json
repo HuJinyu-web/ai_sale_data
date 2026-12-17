@@ -1,0 +1,18 @@
+{
+  "key": "fedcefb0c7bb67d56e2357dbfb02d7ec5da0d2af",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，询问包裹位置；客服查询后开启承运商追踪并安排优先补发。",
+    "suggested_answer": "Hi, thank you for your patience. I checked order [ORDER:6B6F56DE] and see the shipment has had no movement for several days past the estimated delivery date. I have opened a trace with the carrier and arranged a replacement to ship today with priority handling. You will receive tracking by email. I will also follow up within 24 hours to confirm the carrier's findings. We apologize for the delay and appreciate your understanding.",
+    "rationale": "Buyer's primary issue is stalled tracking and missing delivery, which the agent resolves with a carrier trace and replacement shipment."
+  }
+}

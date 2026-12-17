@@ -1,0 +1,16 @@
+{
+  "key": "4ea5c854f14108f4962914b3442829336c59d719",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问Full/Queen与King尺寸差异及14英寸床垫适配性，客服未直接回答尺寸问题。",
+    "suggested_answer": "Thanks for reaching out! For a 14-inch deep mattress, we recommend checking the pocket depth of the fitted sheet. Our Full/Queen set fits mattresses up to 15 inches deep, and the King set also fits up to 15 inches. The main difference is the dimensions: Full/Queen is designed for a 60x80 inch mattress, while King is for a 76x80 inch mattress. Please confirm your mattress size so we can help you choose the right one.",
+    "rationale": "Buyer asks about size differences and mattress fit, which is a product consultation; agent reply did not address the question."
+  }
+}

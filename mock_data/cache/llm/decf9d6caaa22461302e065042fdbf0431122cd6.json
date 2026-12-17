@@ -1,0 +1,22 @@
+{
+  "key": "decf9d6caaa22461302e065042fdbf0431122cd6",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因极差购物体验要求全额退款并威胁投诉，客服已退款、免运费并安排主管跟进。",
+    "suggested_answer": "I'm very sorry this purchase fell so far short of expectations. I've processed your full refund and removed the shipping charge, and I've flagged the listing for a description audit. A supervisor will follow up within 24 hours, and a written confirmation is on its way to your email. We've also applied a goodwill credit with no obligation to use it. Thank you for bringing this to our attention.",
+    "rationale": "Buyer's primary intent is a complaint and threat to file a complaint, with refund as secondary; agent resolved with refund and escalation."
+  }
+}

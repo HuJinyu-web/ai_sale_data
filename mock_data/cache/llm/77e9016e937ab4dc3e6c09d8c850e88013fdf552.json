@@ -1,0 +1,23 @@
+{
+  "key": "77e9016e937ab4dc3e6c09d8c850e88013fdf552",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因连续两单延迟且一周无人回复而留下差评并威胁拒付，客服升级主管并提供全额退款加免费换货，买家最终确认接受。",
+    "suggested_answer": "Thank you for your patience, and I'm sorry for the repeated delays and the slow response. I've escalated your case to a supervisor and opened a compliance case. As discussed, we will issue a full refund and send a replacement at no cost. A supervisor will review the full thread and follow up with you today. We understand your review reflects your experience, and we appreciate you giving us the chance to make this right.",
+    "rationale": "Buyer's main issue is a negative review and chargeback threat after repeated late deliveries and no response, which the agent escalated and resolved with refund and replacement."
+  }
+}

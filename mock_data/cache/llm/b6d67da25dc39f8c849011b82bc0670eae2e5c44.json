@@ -1,0 +1,20 @@
+{
+  "key": "b6d67da25dc39f8c849011b82bc0670eae2e5c44",
+  "payload": {
+    "scenario": "order_change",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 5,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家要求将订单数量从1件改为2件，客服称订单未进入履约已取消并退款，买家随后要求发送取消确认邮件，客服回复拒绝收货即可自动退款。",
+    "suggested_answer": "Thank you for your request. Since order [ORDER:72BCED47] had not yet entered fulfillment, we have cancelled it and the refund is being processed to your original payment method. A cancellation confirmation will be sent to the email address on file. If you would still like two units, please place a new order for quantity 2. If the shipment does arrive, you may refuse delivery and the refund will be issued automatically once it returns to our warehouse—no return label is needed.",
+    "rationale": "Buyer's primary request is a quantity change on an unfulfilled order, which the agent handled via cancellation and refund."
+  }
+}

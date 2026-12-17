@@ -1,0 +1,19 @@
+{
+  "key": "f6e3d4d11762fd67c432601ff469ddb4742b49f7",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞且预计送达已过，询问包裹去向；客服说明包裹在本地站点并已退款加急运费、开启丢件索赔。",
+    "suggested_answer": "Thank you for reaching out. I understand your order is past the estimated delivery date and the tracking has not updated. I have opened a lost-parcel claim with the carrier and refunded the expedited shipping fee. We will continue monitoring the tracking and update you as soon as there is movement. If you would prefer a reshipment instead of continuing the claim, please reply and I will arrange it for you.",
+    "rationale": "Buyer's primary issue is stalled tracking and missing delivery, which is order tracking; the agent handled it with a claim and shipping refund."
+  }
+}

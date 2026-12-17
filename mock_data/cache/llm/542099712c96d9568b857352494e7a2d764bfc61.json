@@ -1,0 +1,18 @@
+{
+  "key": "542099712c96d9568b857352494e7a2d764bfc61",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.85,
+    "summary": "买家反映订单被重复扣款，客服却发送了商业发票，未直接核查扣款问题。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry to hear you may have been charged twice for order [ORDER:D5441DF5]. I've flagged this for our payments team to review the charges on your order. If a duplicate charge is confirmed, it will be refunded to your original payment method, typically within 3–5 business days after processing. I've also sent the business invoice to the email address you provided. Please reply if you have any questions.",
+    "rationale": "Buyer reports a duplicate charge, which is a payment/billing issue, though the agent only handled an invoice request."
+  }
+}

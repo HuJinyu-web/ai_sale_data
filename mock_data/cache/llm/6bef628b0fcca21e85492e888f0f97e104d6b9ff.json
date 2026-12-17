@@ -1,0 +1,19 @@
+{
+  "key": "6bef628b0fcca21e85492e888f0f97e104d6b9ff",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞多日，担心包裹状态，客服回复包裹在本地配送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I understand your concern about the tracking not updating. I've checked your order and it is currently at the local delivery station, awaiting final dispatch. Delivery delays can occur during this stage, but your package is still on its way. I will continue monitoring the tracking and notify you as soon as there is any movement. If you don't see an update within a few days, please contact us again so we can investigate further.",
+    "rationale": "Buyer asks about stalled tracking for a specific order, which clearly maps to order_tracking."
+  }
+}

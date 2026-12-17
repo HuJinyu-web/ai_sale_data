@@ -1,0 +1,18 @@
+{
+  "key": "4a3a986c6322d511e9c5b5a57d26e1173abe7b82",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 3,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家称两周前已退货但未收到退款，客服却回复安排换货，未解决退款问题。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry to hear your refund hasn't arrived yet. I can see you returned the item and have the return tracking number. I'll check the return status with our warehouse team and follow up with you on the refund timeline. If you'd prefer an exchange instead, I can also arrange that at no extra charge. Please let me know which option you'd like, and I'll take care of it right away.",
+    "rationale": "Buyer asks about a missing refund after returning the item, which is a return/refund issue; the agent's exchange reply does not address the refund."
+  }
+}

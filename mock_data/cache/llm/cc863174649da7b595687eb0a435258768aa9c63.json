@@ -1,0 +1,18 @@
+{
+  "key": "cc863174649da7b595687eb0a435258768aa9c63",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.9,
+    "summary": "买家咨询遮光窗帘尺寸及是否含杆，并追问洗涤缩水问题，客服回复了尺寸与预缩水信息。",
+    "suggested_answer": "Thank you for reaching out. Our blackout curtains are available in multiple sizes; please confirm the exact panel width and length you need so we can match the right option. The curtain rod is not included. The fabric is pre-shrunk and machine washable cold with tumble dry low, with less than 3% shrinkage. Let us know if you have any other questions.",
+    "rationale": "Buyer asks product fit and care questions; agent answers with specs, though the first reply mismatches the curtain question."
+  }
+}

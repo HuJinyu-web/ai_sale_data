@@ -1,0 +1,18 @@
+{
+  "key": "77f3e5346846fe929b34304cb8ad2230681cdf57",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因尺码错误申请退货，客服确认退货已签收并已退款，买家询问退货标签发送方式。",
+    "suggested_answer": "Thanks for reaching out. Your return for order [ORDER:072F1E9F] has been received and the refund has been issued to your original payment method. Refunds typically post within 3–5 business days, though some banks may take up to 10. Since you don't have a printer, you can use the QR code option at a participating drop-off location instead of printing a label. If the refund hasn't appeared by day 10, just reply here and we'll escalate for you.",
+    "rationale": "Buyer requests a return for wrong size and the agent confirms receipt and refund, so the segment is a resolved return/refund case."
+  }
+}

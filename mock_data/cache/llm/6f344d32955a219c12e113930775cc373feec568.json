@@ -1,0 +1,19 @@
+{
+  "key": "6f344d32955a219c12e113930775cc373feec568",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单物流停滞且已超预计送达时间，询问包裹位置；客服称包裹在本地站点并会持续跟进，但后续回复提到换货发货，与物流查询不一致。",
+    "suggested_answer": "Thanks for reaching out. I'm sorry your package is delayed. I can see the tracking has not updated recently, so I've flagged this with the carrier for a status check. I'll follow up with you as soon as there is movement or a delivery update. If the carrier needs to contact you, they will use the contact details on file. Please let me know if you have any other questions in the meantime.",
+    "rationale": "Buyer's primary issue is a stalled shipment past the estimated delivery date, and the agent's final reply inconsistently mentions a replacement shipment."
+  }
+}

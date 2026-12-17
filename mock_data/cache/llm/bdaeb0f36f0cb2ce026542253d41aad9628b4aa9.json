@@ -1,0 +1,20 @@
+{
+  "key": "bdaeb0f36f0cb2ce026542253d41aad9628b4aa9",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.82,
+    "summary": "买家想将订单商品换成King尺寸并询问退货流程，同时提到没有打印机需要退货标签，客服回复了退款到账时间但未解决换货/标签问题。",
+    "suggested_answer": "Thanks for reaching out. To exchange for a King size, please start a return from Your Orders and select the exchange option if available; otherwise choose a return reason and we'll help with the replacement once the item is received. Since you don't have a printer, you can use a QR-code drop-off at a participating location or request a label-free return where supported. I can't send labels to email directly, but I can guide you through the options in your account. Let me know which is easiest for you.",
+    "rationale": "Buyer's main request is an exchange/return process question, with refund timing already addressed by the agent."
+  }
+}

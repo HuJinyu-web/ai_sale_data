@@ -1,0 +1,16 @@
+{
+  "key": "b5789fe233fe53f16ef4973793fda05bdc8a4311",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问面料阻燃性及合规证书，客服回复Prop 65合规并发送证书。",
+    "suggested_answer": "Thank you for your inquiry. Our fabric is Prop 65 compliant, and the required warning labeling is included on the packaging insert. We have sent the certificate as requested. If you need a signed copy or additional documentation for your hotel project, please let us know and we will be happy to assist.",
+    "rationale": "Buyer asks about flame retardancy and compliance certificates for a hotel project, and agent provides Prop 65 compliance and sends the certificate."
+  }
+}

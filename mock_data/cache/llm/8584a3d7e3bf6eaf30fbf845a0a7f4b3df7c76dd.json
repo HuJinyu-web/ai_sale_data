@@ -1,0 +1,18 @@
+{
+  "key": "8584a3d7e3bf6eaf30fbf845a0a7f4b3df7c76dd",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询床品材质是否适合敏感肌及是否可机洗烘干，客服未直接回答材质与洗护问题。",
+    "suggested_answer": "Thanks for reaching out! I'm sorry for the confusion earlier. Please check the product title and details on the listing page for the exact material composition, as it varies by SKU. For care, most of our sets are machine washable on a gentle cycle and can be tumble dried low, but please confirm on the specific product's care label. If you share the exact SKU, I can point you to the right details. For sensitive skin, we recommend reviewing the material info before purchase.",
+    "rationale": "Buyer asks about material and care for sensitive skin; agent replies are off-topic and do not resolve the product question."
+  }
+}

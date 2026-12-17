@@ -1,0 +1,19 @@
+{
+  "key": "b0fc48ef3c01b63070dffb96e50a09cecdd64912",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家订单物流停滞在“标签已创建”，需周六前收到，客服已发起承运商调查、退款加急运费并开启丢件索赔。",
+    "suggested_answer": "Thank you for your patience. I've opened a carrier investigation for your package and refunded the expedited shipping fee. If there is no tracking movement within 48 hours, I will arrange a free replacement shipment so it arrives as quickly as possible. Please reply if you would prefer a reshipment now instead of waiting for the claim result. We'll keep you updated on the investigation.",
+    "rationale": "Buyer reports stalled tracking with a deadline; agent handled it with a carrier investigation, shipping-fee refund, and replacement option."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "key": "c15453ca07a2b092f18eeb7024f4525c2e0776ab",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但门口无包裹，要求联系承运商核查；客服已开查件并退还加急运费，后续可安排补发。",
+    "suggested_answer": "Hi, thank you for your patience. I've confirmed the carrier trace is open for your order and the expedited shipping fee has been refunded. Since the parcel has not been located, I can arrange a reshipment or a full refund—please let me know which you prefer. I'll also follow up with the carrier within 24 hours and update you as soon as there is any scan activity.",
+    "rationale": "Buyer reports a delivered-but-missing parcel and asks the agent to check with the carrier, which is an order-tracking issue with a pending lost-parcel claim."
+  }
+}

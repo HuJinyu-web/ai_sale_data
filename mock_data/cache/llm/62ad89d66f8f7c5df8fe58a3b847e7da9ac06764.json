@@ -1,0 +1,18 @@
+{
+  "key": "62ad89d66f8f7c5df8fe58a3b847e7da9ac06764",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家咨询遮光窗帘尺寸适配、是否含杆及洗涤缩水问题，客服回复了面料与洗涤信息但未直接回答尺寸和配件。",
+    "suggested_answer": "Thank you for reaching out. For a 96-inch window, please check the product listing's size options to select the correct panel width; the rod is not included unless stated in the listing. Regarding care, the fabric is pre-shrunk and machine washable cold with minimal shrinkage. If you share your window measurements, I can help confirm the best fit.",
+    "rationale": "Buyer asks product fit and care questions; agent gives general fabric care but misses direct size/rod answers."
+  }
+}

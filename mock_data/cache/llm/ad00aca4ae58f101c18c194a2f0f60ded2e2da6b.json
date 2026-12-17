@@ -1,0 +1,20 @@
+{
+  "key": "ad00aca4ae58f101c18c194a2f0f60ded2e2da6b",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈床品洗涤后起球掉色，客服确认为制造缺陷并批准全额退款且无需退货。",
+    "suggested_answer": "Thank you for the photos and for letting us know. We're sorry the {sku_title} pilled and faded after one wash—this is a manufacturing defect. I've approved a full refund of {refund_amount}, and you do not need to return the item. I've also reported the batch to our QC team so this doesn't happen again. Please allow a few business days for the refund to appear. We appreciate your feedback and are here if you need anything else.",
+    "rationale": "Buyer reports pilling and color fading after washing, which is a quality defect; agent resolves with full refund and QC report."
+  }
+}

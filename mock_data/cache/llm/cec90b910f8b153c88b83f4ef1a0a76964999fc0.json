@@ -1,0 +1,18 @@
+{
+  "key": "cec90b910f8b153c88b83f4ef1a0a76964999fc0",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家因尺码错误申请退货，客服确认在30天窗口内并已发放预付退货标签，说明退款时效。",
+    "suggested_answer": "I'm sorry the size wasn't right. Since you're within our 30-day return window, I've issued a prepaid return label in your account under Your Orders. Once the item is scanned by the carrier, your refund will post within 3 to 5 business days. Please let us know if you need any further help.",
+    "rationale": "Buyer requests a return due to wrong size; agent confirms eligibility and provides return label and refund timeline, fully resolving the request."
+  }
+}

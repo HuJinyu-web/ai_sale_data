@@ -1,0 +1,18 @@
+{
+  "key": "3a0c6dcee8a24df68ab3d0be3202bbffea521030",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.82,
+    "summary": "买家反馈毛巾抽丝，客服已安排换货并转达工厂，买家留下邮箱要求联系。",
+    "suggested_answer": "Thank you for your message. We're glad to hear a replacement towel set is already on its way, and we've shared your feedback with our mill team. For any follow-up, please continue to communicate through Amazon's messaging system so we can keep your details secure and track the replacement for you. If the replacement has not arrived within the expected timeframe, just reply here and we'll be happy to check its status.",
+    "rationale": "Buyer's issue is a pulled thread defect, which is a quality issue even though a replacement was arranged."
+  }
+}

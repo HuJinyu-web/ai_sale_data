@@ -1,0 +1,20 @@
+{
+  "key": "c478ad36dff44397f21b9cf823c3421ccf355039",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色的商品，客服道歉并安排优先补发，同时提供退款选项。",
+    "suggested_answer": "I'm very sorry you received the wrong color. I've arranged a priority replacement at no cost, and you can keep the incorrect item. If you'd prefer a refund instead, just reply and I'll process it right away. Thank you for your patience.",
+    "rationale": "Buyer reports receiving the wrong color item, which is a fulfillment/quality issue, and the agent resolves it with a replacement or refund."
+  }
+}

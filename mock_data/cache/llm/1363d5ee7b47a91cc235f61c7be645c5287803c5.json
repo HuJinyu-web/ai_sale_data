@@ -1,0 +1,16 @@
+{
+  "key": "1363d5ee7b47a91cc235f61c7be645c5287803c5",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家询问购买后降价是否可价保，客服转而提供批量报价并安排邮件跟进，买家表示知悉。",
+    "suggested_answer": "Thanks for reaching out. Our price-match policy applies only to identical items purchased directly from us within the stated window, and we can't guarantee adjustments after purchase. For larger quantities, our business team can provide a volume quote. I've requested that they email you a quote within one business day. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks about post-purchase price matching, a pricing/promotion question, and the agent responds with a volume quote follow-up."
+  }
+}

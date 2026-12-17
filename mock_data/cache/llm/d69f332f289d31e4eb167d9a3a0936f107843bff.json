@@ -1,0 +1,20 @@
+{
+  "key": "d69f332f289d31e4eb167d9a3a0936f107843bff",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家申请将订单商品换为King尺寸并询问退货流程，客服已发预付退货标签，买家追问无打印机是否有二维码选项，客服未直接回答该问题。",
+    "suggested_answer": "Thanks for reaching out. Yes, a QR code return option is available for your order. In Your Orders, select Return or Replace Items, choose the reason, and pick the QR code drop-off option instead of printing a label. You can then bring the package to a participating drop-off location and show the QR code on your phone. Once the return is scanned, your refund will post within 3 to 5 business days, though some banks may take up to 10. If it hasn't posted by day 10, reply here and I'll escalate.",
+    "rationale": "Buyer asks about exchange/return process and QR code option, which is a return_refund request with a secondary product sizing consult."
+  }
+}

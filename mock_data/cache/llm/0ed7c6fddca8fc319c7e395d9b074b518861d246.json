@@ -1,0 +1,18 @@
+{
+  "key": "0ed7c6fddca8fc319c7e395d9b074b518861d246",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家询问商品是否有优惠券并提到上周价格更低，客服说明14天价保政策并解释优惠券与订阅折扣不可叠加。",
+    "suggested_answer": "Thanks for reaching out! We offer a 14-day price match on our own listings. If the price has dropped within that window, please share your order ID and we'll refund the difference. Note that the on-page coupon cannot be combined with Subscribe & Save, but the subscription already saves 5% on every delivery. Let us know if you'd like help checking your order.",
+    "rationale": "Buyer asks about a coupon and a lower prior price, which is a pricing/promotion inquiry resolved by the agent's price-match explanation."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "key": "aa3ca0db7ec48dbef05a7f5232644c92be637033",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，要求若丢失则补发，客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Thank you for reaching out. I've checked your order and see the tracking has not updated recently. I have escalated this to the carrier for a status update and will monitor it closely. If there is no movement by tomorrow, I will arrange a free replacement for you so it arrives in time for the weekend. No further action is needed from you at this time. I'll follow up as soon as I have an update.",
+    "rationale": "Buyer's primary concern is stalled tracking with a replacement request, handled by agent escalation and conditional replacement."
+  }
+}

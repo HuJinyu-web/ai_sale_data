@@ -1,0 +1,18 @@
+{
+  "key": "c60c51b9df85c86a450b5cedb6f210131032c6dd",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流仍显示标签已创建，需在周六前收到，客服已发起承运商追踪并承诺24小时内更新。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order [ORDER:2EB5F4A7] and see the tracking is still showing 'label created.' I have opened a trace with the carrier to locate the package and will update you within 24 hours. Since you need it before Saturday, I recommend monitoring the tracking link for the latest scan. If there is no movement by then, please reply here and we will review the available options for your order.",
+    "rationale": "Buyer asks about a stalled shipment with a deadline, and the agent gives a concrete trace action with a follow-up timeline."
+  }
+}

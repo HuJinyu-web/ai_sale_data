@@ -1,0 +1,23 @@
+{
+  "key": "fdbb7dd9bb47e91ee154bc29448e0afb9566c6b3",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "complaint_risk",
+      "legal_risk",
+      "escalate"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因问题威胁联系律师并提及差评，客服已全额退款并安排主管跟进，买家仍表示会留差评。",
+    "suggested_answer": "I understand your frustration, and I'm sorry this experience has been so upsetting. Your full refund has been processed, and the shipping charge has been removed. A supervisor will follow up with you within 24 hours. We've also flagged the listing for a description audit so this issue is addressed. Leaving a review is entirely your choice, and we respect that. If there is anything else I can do to help resolve this for you, please let me know.",
+    "rationale": "Buyer threatens legal action and negative review over an unresolved complaint, making complaint_review the primary scenario with high urgency."
+  }
+}

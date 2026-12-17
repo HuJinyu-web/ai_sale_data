@@ -1,0 +1,18 @@
+{
+  "key": "e5946cecd3e8739da753b1e699abe529664ad7df",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服告知包裹在本地派送站并承诺持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I checked your order and see the tracking has not updated recently. The parcel is currently at the local delivery station and should be out for delivery soon. I will continue monitoring it and will update you as soon as there is movement. If there is no update within the next 2 business days, please reply here and we will investigate further with the carrier.",
+    "rationale": "Buyer asks about stalled tracking for a specific order, which is clearly order tracking."
+  }
+}

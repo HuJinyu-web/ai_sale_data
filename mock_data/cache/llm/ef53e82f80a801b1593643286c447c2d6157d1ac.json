@@ -1,0 +1,16 @@
+{
+  "key": "ef53e82f80a801b1593643286c447c2d6157d1ac",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家询问购买后降价是否可价保，客服转而提供批量报价并安排邮件跟进，买家表示知悉。",
+    "suggested_answer": "Thanks for reaching out. We don't currently offer post-purchase price matching, but for larger quantities our business team can provide volume pricing. I've asked them to send you a quote within one business day. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks about price matching, which is a pricing/promotion inquiry; agent responds with volume pricing follow-up and buyer acknowledges."
+  }
+}

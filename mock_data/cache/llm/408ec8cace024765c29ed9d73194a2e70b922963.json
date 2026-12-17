@@ -1,0 +1,16 @@
+{
+  "key": "408ec8cace024765c29ed9d73194a2e70b922963",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问床品是否符合加州Prop 65，并要求提供签署的合规文件，客服承诺一个工作日内提供测试报告和签署文件。",
+    "suggested_answer": "Thank you for your inquiry. Our bedding is not chemically flame-retardant treated and meets the general flammability requirements of 16 CFR 1632 and 1633. Our compliance team will provide the full test reports and a signed compliance document within one business day. Please let us know if you need any additional documentation for your contract.",
+    "rationale": "Buyer explicitly asks about California Prop 65 compliance and signed documentation, matching compliance_cert."
+  }
+}

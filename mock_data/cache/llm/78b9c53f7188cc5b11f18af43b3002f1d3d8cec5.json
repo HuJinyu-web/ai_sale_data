@@ -1,0 +1,18 @@
+{
+  "key": "78b9c53f7188cc5b11f18af43b3002f1d3d8cec5",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家申请将订单商品换为King尺寸，询问退货流程及无打印机时的QR码选项，客服已创建换货并发送预付标签，但未直接回答QR码问题。",
+    "suggested_answer": "I've set up the King size exchange and a prepaid return label is on its way. For the QR code option: yes, you can return without a printer—just take the package to a participating drop-off location and show the QR code from your return confirmation email. If you don't see the QR code, reply here and I'll resend it. Refunds typically post in 3–5 business days, though some banks may take up to 10. If it hasn't posted by day 10, reply here and I'll escalate.",
+    "rationale": "Buyer requests an exchange and asks about the return process, which is a return/refund scenario; the agent's reply partially addresses it but misses the QR code question."
+  }
+}

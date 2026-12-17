@@ -1,0 +1,20 @@
+{
+  "key": "740efb8bd73abb76f4d14aedb2cf21aa28abcd3d",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.92,
+    "summary": "买家收到错误颜色（订的是{color}却收到Charcoal），客服确认属生产缺陷并批准全额退款、无需退货且承担退货运费。",
+    "suggested_answer": "Thank you for confirming. Yes — the return shipping is fully covered, and since this was a manufacturing defect, you do not need to return the item. Your full refund has been approved and released today. We have also reported the batch to our QC team. If you need anything else, please let us know.",
+    "rationale": "Buyer reports receiving the wrong color, which is a quality/fulfillment defect; agent resolves with a full refund and covered return shipping."
+  }
+}

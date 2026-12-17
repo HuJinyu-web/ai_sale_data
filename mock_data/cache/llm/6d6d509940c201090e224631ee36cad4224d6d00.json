@@ -1,0 +1,18 @@
+{
+  "key": "6d6d509940c201090e224631ee36cad4224d6d00",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈订单显示已送达但门口无包裹，要求联系承运商核查；客服已提交承运商调查并承诺48小时无进展则免费补发。",
+    "suggested_answer": "Hello, I'm sorry to hear your order shows as delivered but was not left at your door. I've submitted a carrier investigation for your tracking number. If there is no movement within 48 hours, I will ship a replacement at no cost to you. Please also check around your property and with neighbors in the meantime. We'll follow up with you as soon as the carrier responds.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks for carrier follow-up, which is a clear order tracking/delivery exception handled with a concrete investigation and replacement promise."
+  }
+}

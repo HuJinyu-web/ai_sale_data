@@ -1,0 +1,18 @@
+{
+  "key": "e4b491d721ec68cb090595f23b770dc52d11b1ca",
+  "payload": {
+    "scenario": "other",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 2,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.55,
+    "summary": "买家在评价渠道留下邮箱要求联系处理，但未说明具体问题，场景不明确。",
+    "suggested_answer": "Thank you for reaching out. To help you quickly, please share the details of the issue here in the message thread—such as the order number, the item, and what you need resolved. We can then review your options and follow up with the appropriate next steps. For your privacy, please avoid sharing personal contact information in public review channels.",
+    "rationale": "Buyer only asks for email contact without stating a concrete issue, so the scenario is ambiguous and the segment has low training value."
+  }
+}

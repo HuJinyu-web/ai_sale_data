@@ -1,0 +1,20 @@
+{
+  "key": "16e9d13afae7cf24b25f4bf89bcc96b95385d9a2",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家想将订单商品换成King尺寸并询问退货流程，客服已发放预付退货标签但未回应无打印机及邮件发送标签的请求。",
+    "suggested_answer": "I'm glad to help with the exchange to King size. Your prepaid return label is already available under Your Orders, and you can print it at any UPS or Staples location if you don't have a printer. For security, we can't email labels, but you can also show the QR code at a drop-off point. Once the return is scanned, your refund will post within 3–5 business days. If you'd like, I can help you place a new order for the King size now.",
+    "rationale": "Buyer explicitly asks about exchange/return process for an order, and the agent provides return-label and refund timing details, though the no-printer/email request remains unaddressed."
+  }
+}

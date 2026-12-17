@@ -1,0 +1,18 @@
+{
+  "key": "0c9691206ac416119eaf2052654acae4bdd96500",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因物流轨迹停滞多日而担忧，客服查询后发起承运商追踪并安排优先补发。",
+    "suggested_answer": "Hi, thank you for your patience. I checked order [ORDER:CFAA00F0] and see it is in transit with the carrier, with the last scan at the regional hub. I have opened a trace with the carrier and will follow up within 24 hours. Since the tracking has not updated for several days, I have also arranged a replacement to ship today with priority handling; you will receive tracking by email. We appreciate your understanding and apologize for the delay.",
+    "rationale": "Buyer asks about stalled tracking for a specific order; agent traces and reships, so scenario is order_tracking."
+  }
+}

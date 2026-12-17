@@ -1,0 +1,16 @@
+{
+  "key": "ba8963dd19e30d1048bf5b1cb39c25d7cd6d8e0a",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 2,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家询问遮光窗帘是否适配96英寸窗户及是否含窗帘杆，客服却回复了被套套装内容，答非所问。",
+    "suggested_answer": "Thanks for reaching out! Our blackout curtains are sold as panels, and the rod is not included. For a 96-inch window, we recommend checking the panel width and choosing enough panels to allow for a full, gathered look. Please refer to the size chart on the product page, or share the exact listing so we can confirm the best fit for you.",
+    "rationale": "Buyer asks a product-fit and inclusion question, but the agent reply addresses a different product and leaves the question unanswered."
+  }
+}

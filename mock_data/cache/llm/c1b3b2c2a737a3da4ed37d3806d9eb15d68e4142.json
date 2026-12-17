@@ -1,0 +1,16 @@
+{
+  "key": "c1b3b2c2a737a3da4ed37d3806d9eb15d68e4142",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套以及洗涤烘干方式，客服回复了材质认证和洗护说明但未直接回答枕套数量。",
+    "suggested_answer": "Thank you for your question. The duvet cover set includes matching pillow shams; the exact quantity is listed in the product details. It is machine washable in cold water and can be tumble dried on low. Please refer to the product page for full contents and care instructions.",
+    "rationale": "Buyer asks product details about included shams and care instructions, which is a product consultation."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "b67312fe433f58a13551b5c05be0c5383313c512",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套，客服答非所问地回复了尺寸和床垫适配信息。",
+    "suggested_answer": "Thank you for your question. Our duvet cover sets include matching pillow shams — the quantity depends on the size you select (for example, Twin sets typically include 1 sham, while Queen/King sets include 2). The product photos may only show one sham for display purposes. Please check the 'What's Included' section on the listing for your chosen size, and let us know if you'd like us to confirm the exact count for a specific size.",
+    "rationale": "Buyer asks a product-detail question about included pillow shams, but the agent's reply addresses sizing instead, leaving the question unanswered."
+  }
+}

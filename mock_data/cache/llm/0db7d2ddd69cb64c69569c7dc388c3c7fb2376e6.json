@@ -1,0 +1,23 @@
+{
+  "key": "0db7d2ddd69cb64c69569c7dc388c3c7fb2376e6",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "order_tracking",
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "complaint_risk",
+      "escalate",
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因连续两单延迟且一周无人回复而愤怒，已留一星评价并威胁拒付，客服升级主管并提供全额退款加免费换货，买家最终接受。",
+    "suggested_answer": "Thank you for your patience, and I'm truly sorry for the repeated late deliveries and the week-long delay in our response. I understand why you left a one-star review. I've escalated your case to a supervisor and opened a compliance case. We will process a full refund and send a free replacement. A supervisor will review the full thread and follow up with you today. Please let us know if there is anything else we can do.",
+    "rationale": "Buyer's main issue is a complaint about repeated late orders and poor service, with a review and chargeback threat, which the agent escalated and resolved."
+  }
+}

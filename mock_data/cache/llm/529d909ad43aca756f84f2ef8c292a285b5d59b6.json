@@ -1,0 +1,18 @@
+{
+  "key": "529d909ad43aca756f84f2ef8c292a285b5d59b6",
+  "payload": {
+    "scenario": "stock_availability",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问King尺寸何时补货，客服告知补货日期并已加入到货通知名单。",
+    "suggested_answer": "Thanks for reaching out! The King size is expected to restock on the 18th. I've added you to our back-in-stock notification list so you'll receive an email as soon as it's available. If you'd like, I can also note your King size preference for our fulfillment team. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks about restock timing for a specific size, which is a stock availability inquiry."
+  }
+}

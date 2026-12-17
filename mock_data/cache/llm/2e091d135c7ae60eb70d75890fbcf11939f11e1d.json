@@ -1,0 +1,20 @@
+{
+  "key": "2e091d135c7ae60eb70d75890fbcf11939f11e1d",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞多日，客服已发起承运商调查、退还加急运费并开启丢件索赔，提供补发选项。",
+    "suggested_answer": "I'm sorry your package has had no tracking movement for several days. I've opened a carrier investigation and a lost-parcel claim for tracking [TRACKING:10086F71], and I've refunded the expedited shipping fee. If there is still no movement within 48 hours, I can ship a replacement at no cost. Please reply if you would prefer a reshipment now, and I'll arrange it.",
+    "rationale": "Buyer's primary issue is stalled tracking on an order, and the agent handled it with investigation, fee refund, and reshipment option."
+  }
+}

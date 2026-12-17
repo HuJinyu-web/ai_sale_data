@@ -1,0 +1,18 @@
+{
+  "key": "8b5b471c876481832d8a27143f5db258da9a27fa",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“label created”，急需周六前收到，客服已升级承运商并承诺若明日无更新则免费补发。",
+    "suggested_answer": "Thank you for your patience. I've escalated this to the carrier and will monitor the tracking closely. If there is no scan update by tomorrow, we will arrange a free replacement so it arrives in time for your weekend guests. No action is needed from you—I'll follow up as soon as there's movement.",
+    "rationale": "Buyer's primary concern is delayed tracking and delivery timing, with a conditional replacement request, so order_tracking is the main scenario."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "1f94b74b8b0e84ee70efc52b7b7bd0e6edea6384",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "unresolved",
+    "quality_score": 2,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单被重复扣款，客服却回复已发送发票，未解决扣款问题。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry to hear about the duplicate charge concern. I've reviewed your order and will escalate this to our payments team to verify the charges. Please allow 1-2 business days for an update. If a duplicate charge is confirmed, a refund will be issued to your original payment method. You may also contact your bank to dispute any unauthorized charge. We appreciate your patience.",
+    "rationale": "Buyer reports a duplicate charge, which is a payment issue, and the agent's invoice reply does not address it."
+  }
+}

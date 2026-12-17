@@ -1,0 +1,21 @@
+{
+  "key": "a18ee7a6501b6bb530ff40b817a7729977c5b295",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "angry",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "complaint_risk",
+      "has_pii"
+    ],
+    "confidence": 0.9,
+    "summary": "买家愤怒投诉并威胁举报卖家，要求全额退款；客服已升级处理并提供退款、免费换货及善意补偿。",
+    "suggested_answer": "I'm truly sorry this purchase fell so far short of your expectations. I've escalated your case to a supervisor and our compliance team. We will process a full refund and send a free replacement, and a written confirmation is on its way to your email. A goodwill credit has also been applied with no obligation to use it. Please reply if you need anything else.",
+    "rationale": "The buyer's primary intent is an angry complaint with a threat to report the seller, while the refund request is secondary."
+  }
+}

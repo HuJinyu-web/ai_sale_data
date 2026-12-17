@@ -1,0 +1,19 @@
+{
+  "key": "db1086c8dbe03b247fb6f53938b2c13a228310bc",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家因物流轨迹停滞多日而担忧，客服发起承运商调查并安排免费补发，买家要求邮件更新。",
+    "suggested_answer": "I'm sorry your tracking hasn't updated. I've opened a carrier investigation for your package. If there is no movement within 48 hours, I will arrange a free replacement. I've noted your request for email updates and will send tracking information to the email address on file once available. Please reach out if you have any other questions.",
+    "rationale": "Buyer's primary concern is stalled tracking and missing delivery, which the agent resolves with a carrier investigation and replacement."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "80d01de63108931581111f332c9613cbfbd7c5a0",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家咨询床品尺寸差异及洗涤方式，客服部分回答但未回应洗涤问题。",
+    "suggested_answer": "The King size measures 108 by 90 inches and fits mattresses up to 18 inches deep with fully elasticated corners, so your 14-inch mattress will fit comfortably. Yes, the set is machine washable; please tumble dry on low and avoid bleach to keep the fabric soft. Let me know if you'd like the color swatch photos or any other details.",
+    "rationale": "Buyer asks product sizing and care questions; agent partially answers but misses the washing question."
+  }
+}

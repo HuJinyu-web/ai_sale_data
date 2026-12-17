@@ -1,0 +1,20 @@
+{
+  "key": "bcbab8812830ee70c4828e34e2db7324fb7def47",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.72,
+    "summary": "买家反馈床笠尺寸与深床垫不匹配，客服已免费补发深口袋款，买家留下邮箱要求进一步联系。",
+    "suggested_answer": "Thank you for your feedback. We're sorry the fitted sheet didn't fit your deep mattress as expected. We've arranged the deep-pocket version at no charge, and you'll receive tracking once it ships. For any follow-up, please reply here or through your Amazon order messages so we can keep your details secure. We're happy to help until this is fully resolved.",
+    "rationale": "The buyer's complaint is about fitted-sheet fit, a product quality issue, with a pending follow-up request."
+  }
+}

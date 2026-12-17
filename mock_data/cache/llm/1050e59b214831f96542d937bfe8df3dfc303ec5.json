@@ -1,0 +1,20 @@
+{
+  "key": "1050e59b214831f96542d937bfe8df3dfc303ec5",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，客服安排换货并承诺检查后发货。",
+    "suggested_answer": "Thank you for letting us know about the missing grommets and crooked hem on your curtain panel. I'm sorry for the defect. I've arranged a replacement and a prepaid return label for the incorrect item. I've also noted the issue with our quality team so the replacement is inspected before it ships. You'll receive tracking once it's on the way. Please let us know if you need anything else.",
+    "rationale": "Buyer reports a physical defect (missing grommets, crooked hem), which is a quality issue even though a replacement/refund is requested."
+  }
+}

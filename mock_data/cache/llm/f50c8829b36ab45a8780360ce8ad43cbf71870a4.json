@@ -1,0 +1,20 @@
+{
+  "key": "f50c8829b36ab45a8780360ce8ad43cbf71870a4",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，要求退款，客服却误发替换品并坚持已发货。",
+    "suggested_answer": "Thank you for the details about the missing grommets and crooked hem. I'm sorry for the defect and for the confusion with the replacement. Since you prefer a refund, I can arrange a return with a prepaid label and process the refund once the item is returned. Please confirm if you'd like me to proceed with the refund instead of the replacement.",
+    "rationale": "Buyer reports a manufacturing defect (missing grommets, crooked hem) and requests a refund, so the primary scenario is quality_issue with return_refund secondary."
+  }
+}

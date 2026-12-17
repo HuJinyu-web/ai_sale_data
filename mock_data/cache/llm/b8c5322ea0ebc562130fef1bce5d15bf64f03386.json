@@ -1,0 +1,18 @@
+{
+  "key": "b8c5322ea0ebc562130fef1bce5d15bf64f03386",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [
+      "product_consult"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.62,
+    "summary": "客服回应买家关于床笠尺寸不合的反馈，并免费补发深口袋版本。",
+    "suggested_answer": "Thank you for sharing your feedback about the fitted sheet fit. We understand deep mattresses can be tricky with this model, so we have arranged for the deep-pocket version to be sent to you at no charge. It should arrive within the standard delivery window. If the fit still isn't right once it arrives, please reach out and we'll be glad to help further.",
+    "rationale": "Only an agent reply is present, addressing a fit complaint with a free replacement, so it is a resolved complaint-review segment."
+  }
+}

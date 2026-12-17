@@ -1,0 +1,261 @@
+# 跨境电商客服会话场景分类体系（Amazon US · 家纺）
+version: taxonomy_v1
+
+scenarios:
+  product_consult:
+    label_zh: 商品咨询
+    description: 材质、尺寸、颜色、套装内容、适用床型、遮光率等售前咨询
+    quality_hint: 高价值，可沉淀为 Listing 卖点与话术
+    keywords:
+      - material
+      - cotton
+      - microfiber
+      - linen
+      - thread count
+      - gsm
+      - size
+      - dimensions
+      - king
+      - queen
+      - twin
+      - california king
+      - color
+      - colour
+      - shade
+      - what's included
+      - include
+      - sham
+      - pillowcase
+      - grommet
+      - blackout
+      - easy care
+      - machine washable
+      - shrink
+      - deep pocket
+      - mattress depth
+      - hypoallergenic
+
+  order_tracking:
+    label_zh: 订单轨迹物流
+    description: 未收到货、轨迹停滞、清关延误、派送异常、丢件
+    quality_hint: 高价值，直接影响退款与差评
+    keywords:
+      - where is my order
+      - where is my package
+      - tracking
+      - track
+      - not received
+      - haven't received
+      - never arrived
+      - delivered
+      - delivery
+      - delay
+      - delayed
+      - late
+      - stuck
+      - in transit
+      - label created
+      - customs
+      - customs clearance
+      - carrier
+      - ups
+      - fedex
+      - usps
+      - lost
+      - package
+      - parcel
+      - shipping
+      - estimated delivery
+
+  return_refund:
+    label_zh: 退货退款
+    description: 退货标签、退款进度、换货、退货窗口
+    quality_hint: 高价值，涉及政策口径与费用
+    keywords:
+      - return
+      - return label
+      - refund
+      - exchange
+      - send it back
+      - send back
+      - money back
+      - return window
+      - 30 days
+      - prepaid label
+      - qr code
+      - restocking fee
+      - refund status
+      - still no refund
+      - replacement
+
+  quality_issue:
+    label_zh: 质量破损
+    description: 破损、起球、掉色、缩水、少件、错发、缝合缺陷
+    quality_hint: 高价值，必须联动 QC 与退货原因
+    keywords:
+      - torn
+      - tear
+      - ripped
+      - hole
+      - pilling
+      - pills
+      - faded
+      - fading
+      - discolored
+      - shrank
+      - shrunk
+      - seam
+      - stitching
+      - defective
+      - damaged
+      - broken
+      - missing
+      - missing pieces
+      - wrong item
+      - wrong color
+      - crooked
+      - uneven
+      - poor quality
+      - cheap material
+
+  pricing_promo:
+    label_zh: 价格促销
+    description: 优惠券、折扣、价格保护、批量报价、套装优惠
+    quality_hint: 中价值，注意价格红线口径
+    keywords:
+      - coupon
+      - discount
+      - promo
+      - promotion
+      - price
+      - cheaper
+      - price match
+      - price drop
+      - on sale
+      - bundle
+      - bulk
+      - wholesale
+      - volume pricing
+      - quote
+      - subscribe and save
+      - deal
+
+  order_change:
+    label_zh: 改单改址
+    description: 取消订单、修改地址、修改数量
+    quality_hint: 中价值，窗口期与拦截能力是关键
+    keywords:
+      - cancel
+      - cancel my order
+      - change address
+      - wrong address
+      - edit order
+      - change quantity
+      - update address
+      - refuse delivery
+      - modify
+
+  payment_tax:
+    label_zh: 支付关税发票
+    description: 重复扣款、支付失败、税费、发票
+    quality_hint: 中价值，口径敏感
+    keywords:
+      - charged twice
+      - double charge
+      - authorization
+      - declined
+      - payment failed
+      - sales tax
+      - vat
+      - invoice
+      - receipt
+      - billing
+      - transaction
+
+  stock_availability:
+    label_zh: 缺货补货
+    description: 补货时间、预售、下架是否停产
+    quality_hint: 卖点与备货节奏的输入
+    keywords:
+      - back in stock
+      - restock
+      - out of stock
+      - unavailable
+      - discontinued
+      - preorder
+      - backorder
+      - notify me
+      - waitlist
+      - when will
+
+  complaint_review:
+    label_zh: 差评投诉
+    description: 差评、投诉、索赔、法律威胁、举报
+    quality_hint: 高风险，必须升级处理
+    keywords:
+      - complaint
+      - complain
+      - review
+      - 1 star
+      - one star
+      - bad review
+      - report you
+      - chargeback
+      - lawyer
+      - attorney
+      - lawsuit
+      - sue
+      - consumer protection
+      - bbb
+      - unacceptable
+      - worst
+      - ridiculous
+      - escalate
+      - supervisor
+
+  compliance_cert:
+    label_zh: 认证合规
+    description: OEKO-TEX、阻燃、Prop 65、REACH、测试报告
+    quality_hint: 高门槛，需证据链
+    keywords:
+      - oeko-tex
+      - oekotex
+      - certification
+      - certificate
+      - prop 65
+      - reach
+      - flame retardant
+      - flammability
+      - 16 cfr
+      - test report
+      - compliance
+      - safety standard
+      - formaldehyde
+      - azo
+
+  other:
+    label_zh: 其他
+    description: 无法归入上述场景的有效咨询
+    keywords: []
+
+  spam:
+    label_zh: 垃圾信息
+    description: 广告、拉群、刷单、无关推销
+    keywords:
+      - work from home
+      - earn $
+      - whatsapp me
+      - guaranteed reviews
+      - collaboration offer
+      - seo service
+      - buy followers
+
+  system:
+    label_zh: 系统通知
+    description: 自动回复、退信、平台通知
+    keywords:
+      - automatic reply
+      - out of office
+      - do not reply
+      - mail delivery failed
+      - undeliverable

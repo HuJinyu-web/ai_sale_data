@@ -1,0 +1,18 @@
+{
+  "key": "0bc11044cf1779e880b3e1ae59e5925d23fea302",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家询问订单物流停滞，客服已发起承运商调查、退款加急运费并开启丢件索赔，提供补发选项。",
+    "suggested_answer": "Thank you for reaching out. I've submitted a carrier investigation for your tracking number. If there is no movement within 48 hours, I will arrange a replacement at no cost. I've also refunded the expedited shipping fee and opened a lost-parcel claim. If you would prefer a reshipment instead, please reply and I'll arrange it. We'll keep you updated on the investigation status.",
+    "rationale": "Buyer asks about stalled tracking; agent provides concrete resolution steps, so scenario is order_tracking."
+  }
+}

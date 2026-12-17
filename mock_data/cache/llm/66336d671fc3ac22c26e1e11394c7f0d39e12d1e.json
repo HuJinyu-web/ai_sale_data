@@ -1,0 +1,19 @@
+{
+  "key": "66336d671fc3ac22c26e1e11394c7f0d39e12d1e",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但门口无包裹，客服核查后开启承运商追踪并安排优先补发。",
+    "suggested_answer": "Hi, thank you for reaching out. I checked order CE0486EF and see it is marked delivered, but I understand nothing was left at your door. I have opened a trace with the carrier and will follow up within 24 hours. In the meantime, I have arranged a replacement with priority handling; you will receive tracking by email once it ships. If the carrier needs to contact you, they may use the phone number on file. Please let us know if you have any further questions.",
+    "rationale": "Buyer reports a delivered-but-missing package, which is an order tracking/delivery exception; agent opened a trace and arranged a replacement."
+  }
+}

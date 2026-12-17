@@ -1,0 +1,16 @@
+{
+  "key": "db60cde1ef7cda8010c1dad7c7e6392bd5891f57",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问捆绑商品显示20%折扣但购物车仅应用10%，客服解释当前促销为10%且不可叠加，买家表示理解。",
+    "suggested_answer": "Thanks for reaching out. The current promotion on this bundle is 10% off, applied through the on-page coupon. The 20% discount shown on the bundle page may reflect a past or conditional offer that is no longer active, and discounts cannot be stacked. I'm unable to add an additional discount, but I'd be happy to notify you if the price changes. Please let me know if you have any other questions.",
+    "rationale": "Buyer asks about a discount discrepancy and the agent clearly explains the promotion terms without promising unauthorized discounts."
+  }
+}

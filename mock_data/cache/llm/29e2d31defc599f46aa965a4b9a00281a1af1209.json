@@ -1,0 +1,18 @@
+{
+  "key": "29e2d31defc599f46aa965a4b9a00281a1af1209",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“标签已创建”，急需周末前收到，客服已发起承运商调查并安排优先补发。",
+    "suggested_answer": "Thank you for your patience. I've escalated this with the carrier and, as you need it before Saturday, I've arranged a priority replacement to ship today. You'll receive tracking by email shortly. If the original package shows movement, you can refuse delivery at no cost. Please let us know if it doesn't arrive in time.",
+    "rationale": "Buyer's primary issue is stalled tracking and urgent delivery need, which the agent resolved with a carrier investigation and replacement."
+  }
+}

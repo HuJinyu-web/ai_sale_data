@@ -1,0 +1,16 @@
+{
+  "key": "12bdfe23d30a82bcb1aa38e30fb4ac76b1e74663",
+  "payload": {
+    "scenario": "stock_availability",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问商品显示不可用是停产还是暂时缺货，客服告知补货日期并加入通知名单。",
+    "suggested_answer": "Thanks for reaching out. The King size is temporarily out of stock and is scheduled to restock on the 18th. I've added you to our notify list so you'll receive an email as soon as it's available again. We've also noted your King size preference so fulfillment can prioritize it. Please let us know if you have any other questions.",
+    "rationale": "Buyer asks whether an unavailable listing is discontinued or a temporary stockout, and the agent provides restock timing and notify-list support."
+  }
+}

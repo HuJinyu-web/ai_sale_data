@@ -1,0 +1,19 @@
+{
+  "key": "344de35deb365bf9602c81c63313899d87faae19",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单显示已送达但门口无包裹，要求联系承运商核查；客服已发起承运商调查并承诺24小时内更新。",
+    "suggested_answer": "Hi [NAME], thank you for reaching out. I'm sorry to hear your order [ORDER:CFAA00F0] shows as delivered but wasn't at your door. I've opened a trace with the carrier and will follow up with you within 24 hours. In the meantime, please check around your property and with neighbors. If the package isn't located, we'll make sure this is resolved for you.",
+    "rationale": "Buyer reports a delivery discrepancy and asks the agent to check with the carrier, which is an order tracking issue."
+  }
+}

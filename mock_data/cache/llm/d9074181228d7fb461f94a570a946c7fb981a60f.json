@@ -1,0 +1,16 @@
+{
+  "key": "d9074181228d7fb461f94a570a946c7fb981a60f",
+  "payload": {
+    "scenario": "complaint_review",
+    "secondary_scenarios": [],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.72,
+    "summary": "买家留下五星好评，称赞遮光窗帘遮光效果好、金属环结实，并已回购第二套。",
+    "suggested_answer": "Thank you so much for the 5-star review! We're thrilled the blackout curtains block the light well and that the grommets feel sturdy. Hearing that you ordered a second pair truly means a lot to our team. If you ever need help with sizing, care instructions, or anything else, please reach out—we're happy to assist.",
+    "rationale": "A buyer posts a positive product review with no question or request, so it is a review/complaint_review segment with no agent reply needed."
+  }
+}

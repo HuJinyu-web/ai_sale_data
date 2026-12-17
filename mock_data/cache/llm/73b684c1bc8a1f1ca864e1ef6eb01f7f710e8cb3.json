@@ -1,0 +1,18 @@
+{
+  "key": "73b684c1bc8a1f1ca864e1ef6eb01f7f710e8cb3",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家因物流轨迹多日未更新而担忧，客服已发起承运商调查并承诺无进展则免费补发。",
+    "suggested_answer": "I'm sorry for the worry caused by the stalled tracking. I've opened a carrier investigation for your package and flagged your order for a free replacement if there is no scan movement within 48 hours. No action is needed from you right now—I'll follow up as soon as the carrier responds. If you'd like, you can share a contact number for the carrier, but it is not required.",
+    "rationale": "Buyer asks about a stalled shipment and the agent handles it with a carrier investigation and replacement promise, clearly order tracking."
+  }
+}

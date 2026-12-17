@@ -1,0 +1,18 @@
+{
+  "key": "f72c50f146aaa4453362437c8ccce7a9552dd3f2",
+  "payload": {
+    "scenario": "payment_tax",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家询问销售税为何高于上一单，并追问预授权冻结是否会自动解除；客服仅发送了商业发票，未回答冻结问题。",
+    "suggested_answer": "Thank you for reaching out. Sales tax is calculated based on the tax rate applicable to your shipping address at the time of purchase, and rates can change between orders. Regarding the hold you mentioned, I'm unable to confirm its status from this message. Please check your bank or card statement, or reply with the order number so I can review the payment details and follow up with you.",
+    "rationale": "Buyer asks about sales tax discrepancy and payment hold, which falls under payment_tax; agent reply does not address the hold question."
+  }
+}

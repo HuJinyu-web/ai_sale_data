@@ -1,0 +1,18 @@
+{
+  "key": "6e496eda19a31ccbdad749643497f6b0e14c8724",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单显示已送达但未收到包裹，客服已向承运商发起追踪并承诺次日无更新则免费补发。",
+    "suggested_answer": "Hi, thank you for your patience. I've confirmed your order is still with the carrier and have escalated the trace to their team. If the tracking scan does not update by tomorrow, we will arrange a free replacement for you at no cost. No further action is needed on your end — I'll follow up with you within 24 hours with an update.",
+    "rationale": "Buyer reports a delivered-but-not-received package and the agent handles it as a carrier trace/escalation, clearly order tracking."
+  }
+}

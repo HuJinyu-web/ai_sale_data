@@ -1,0 +1,20 @@
+{
+  "key": "2a5caaa0d9708f3e700730b6c80a2714fbcdab08",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家收到错误颜色（订的是{color}却收到Charcoal），客服确认为生产缺陷并批准全额退款，买家表示换货也可以但要求发货前检查。",
+    "suggested_answer": "Thank you for letting us know, and I'm sorry the wrong color arrived. I've noted the color mismatch on order [ORDER:6557A54C] and reported it to our QC team. Since you'd prefer a replacement, I can arrange a replacement in the correct color with a pre-shipment inspection, or process a full refund if you prefer. Please confirm which option you'd like and we'll take care of it right away.",
+    "rationale": "Buyer received the wrong color item, which is a fulfillment/quality defect, and the agent resolved it with a refund while the buyer requested a replacement."
+  }
+}

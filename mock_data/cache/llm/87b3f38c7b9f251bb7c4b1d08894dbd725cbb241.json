@@ -1,0 +1,16 @@
+{
+  "key": "87b3f38c7b9f251bb7c4b1d08894dbd725cbb241",
+  "payload": {
+    "scenario": "compliance_cert",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问床品是否通过OEKO-TEX认证，客服说明符合阻燃法规并提供证书。",
+    "suggested_answer": "Thank you for reaching out. Our bedding is not chemically flame-retardant treated; it meets the general flammability requirements of 16 CFR 1632 and 1633. We can share the full compliance test reports and certificates for your review. Please let us know if you need a signed copy, and we will be happy to provide it.",
+    "rationale": "Buyer asks about OEKO-TEX certification and agent provides compliance documentation, matching compliance_cert."
+  }
+}

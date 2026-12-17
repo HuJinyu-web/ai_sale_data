@@ -1,0 +1,18 @@
+{
+  "key": "d34f102b0fdf646961192ecba08ea0bea9ba727f",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.86,
+    "summary": "买家评价毛巾偏薄且有抽丝，客服误将问题当作褪色并已全额退款。",
+    "suggested_answer": "Thank you for your feedback. We're sorry the towels arrived thinner than expected and that one had a pulled thread. We've shared your comments with our quality team. If you'd like, we can arrange a replacement or return for the affected item—please let us know how you'd prefer to proceed.",
+    "rationale": "Buyer reports thin material and a pulled thread, which is a product quality complaint, though the agent's reply addresses a different defect."
+  }
+}

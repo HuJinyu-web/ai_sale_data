@@ -1,0 +1,18 @@
+{
+  "key": "03e75c9691a340cf0df2c402146b3cb3a3961027",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞多日且已超过预计送达时间，询问包裹位置；客服称包裹在本地派送站并会持续跟进。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry your order is running behind the estimated delivery date. I can see the tracking has not updated recently, and I'm escalating this with the carrier to confirm the parcel's current location and delivery timeline. I'll follow up with you as soon as I have an update. If the package is confirmed lost, we will arrange a replacement or refund per our policy. Thank you for your patience.",
+    "rationale": "Buyer's primary issue is stalled tracking and a late delivery, which is order tracking; the agent reply is generic and leaves the case pending."
+  }
+}

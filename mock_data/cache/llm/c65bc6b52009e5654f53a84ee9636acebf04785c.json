@@ -1,0 +1,18 @@
+{
+  "key": "c65bc6b52009e5654f53a84ee9636acebf04785c",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家因物流轨迹停滞多日而担忧，客服查询后发起承运商追踪并安排优先补发。",
+    "suggested_answer": "Hi, I understand your concern about the stalled tracking. I've checked order [ORDER:CFAA00F0] and confirmed it is in transit with the carrier; the last scan was at the regional hub. I have opened a trace with the carrier and will update you within 24 hours. Since you paid for expedited shipping, I've also arranged a replacement to ship today with priority handling, and you'll receive tracking by email. Thank you for your patience.",
+    "rationale": "Buyer asks about a stalled shipment and the agent provides tracking status plus a trace and replacement, so the scenario is order_tracking."
+  }
+}

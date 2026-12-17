@@ -1,0 +1,18 @@
+{
+  "key": "de2ca8c590cafda07f10d62f0c860e99b6225d9a",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反映订单物流停滞且预计送达已过，要求确认包裹位置并希望尽快补发；客服已发起承运商调查并安排优先补发。",
+    "suggested_answer": "I'm sorry your package has not moved and missed its estimated delivery. I have submitted a carrier investigation for your tracking number. If there is no movement within 48 hours, I will arrange a replacement at no cost. Since you need it for the weekend, I have scheduled the replacement to ship today with priority handling, and you will receive tracking by email.",
+    "rationale": "Buyer's primary issue is stalled tracking and a missing delivery, and the agent resolved it with a carrier investigation and replacement."
+  }
+}

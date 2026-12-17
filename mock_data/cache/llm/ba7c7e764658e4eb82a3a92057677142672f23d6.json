@@ -1,0 +1,19 @@
+{
+  "key": "ba7c7e764658e4eb82a3a92057677142672f23d6",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞且预计送达已过，客服已发起承运商追踪、退还加急运费并开启丢件索赔，等待后续处理。",
+    "suggested_answer": "Hi, thank you for your patience. I've confirmed your order is in transit with the carrier and opened a trace with them. I've also refunded the expedited shipping fee and started a lost-parcel claim. We'll update you within 24 hours. If you'd prefer a reshipment instead of a refund, just reply and I'll arrange it. Please note we can only communicate through Amazon messages for your security.",
+    "rationale": "Buyer's core issue is stalled tracking and late delivery, which the agent handled with a trace, shipping refund, and lost-parcel claim."
+  }
+}

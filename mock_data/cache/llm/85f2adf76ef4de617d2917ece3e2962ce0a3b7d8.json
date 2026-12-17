@@ -1,0 +1,18 @@
+{
+  "key": "85f2adf76ef4de617d2917ece3e2962ce0a3b7d8",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "has_pii"
+    ],
+    "confidence": 0.85,
+    "summary": "买家询问Full/Queen与King尺寸差异及14英寸床垫适配，客服回复了窗帘尺寸和杆径信息但未直接回答尺寸差异。",
+    "suggested_answer": "Thank you for reaching out. For our curtain panels, the Full/Queen set includes two panels, each 52 by 96 inches, while the King set includes two panels, each 52 by 108 inches. Both sets feature eight grommets and fit rods up to 1.6 inches in diameter. Since your mattress is 14 inches deep, the panel length you need depends on your desired drop; the 96-inch panels work well for standard ceiling heights, and the 108-inch panels offer extra length for floor-length coverage. Please let us know if you need help choosing.",
+    "rationale": "Buyer asks about size differences and mattress depth; agent gives panel dimensions but does not directly compare Full/Queen vs King."
+  }
+}

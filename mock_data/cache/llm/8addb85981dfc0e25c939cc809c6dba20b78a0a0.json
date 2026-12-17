@@ -1,0 +1,20 @@
+{
+  "key": "8addb85981dfc0e25c939cc809c6dba20b78a0a0",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家反馈窗帘少孔且下摆歪斜，要求退款，客服却误发替换品并称已质检发货。",
+    "suggested_answer": "I'm sorry the curtain panel arrived with missing grommets and a crooked hem. I understand you'd prefer a refund rather than a replacement. I'll cancel the replacement and process a full refund to your original payment method. Please keep the item; no return is needed. You'll receive a confirmation once the refund is issued. Thank you for your patience.",
+    "rationale": "Buyer reports a manufacturing defect (missing grommets, crooked hem) and requests a refund, so the primary scenario is quality_issue with return_refund secondary."
+  }
+}

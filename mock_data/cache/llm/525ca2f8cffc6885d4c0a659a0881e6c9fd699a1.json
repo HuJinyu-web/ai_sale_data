@@ -1,0 +1,20 @@
+{
+  "key": "525ca2f8cffc6885d4c0a659a0881e6c9fd699a1",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家订单物流停滞在“label created”，急需周六前收到；客服已开查件并退款加急运费，等待后续处理。",
+    "suggested_answer": "Hi, thank you for your patience. I've confirmed your order is in transit with the carrier and opened a trace; the last scan was at the regional hub. I've also refunded the expedited shipping fee and opened a lost-parcel claim. If you'd prefer a reshipment instead of a refund, just reply and I'll arrange it. I'll update you within 24 hours.",
+    "rationale": "Buyer's primary issue is delayed tracking with a weekend deadline, and the agent opened a trace and offered reshipment/refund options."
+  }
+}

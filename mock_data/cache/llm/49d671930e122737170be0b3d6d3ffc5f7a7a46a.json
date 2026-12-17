@@ -1,0 +1,16 @@
+{
+  "key": "49d671930e122737170be0b3d6d3ffc5f7a7a46a",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家咨询Full/Queen与King尺寸差异及洗涤是否缩水，客服回复未直接解答尺寸与缩水问题。",
+    "suggested_answer": "Thanks for reaching out! The Full/Queen set includes one duvet cover and two pillow shams, while the King set includes one duvet cover and two king-size shams; the duvet cover dimensions differ accordingly. For a 14-inch-deep mattress, both sizes should fit well. Regarding washing, please follow the care guide included with the set—most of our duvet covers are machine washable and designed to minimize shrinkage, but we recommend low-heat drying. I'm happy to share the full care guide if helpful.",
+    "rationale": "Buyer asks product sizing and care questions, but the agent's replies do not address the specific questions, leaving the consult unresolved."
+  }
+}

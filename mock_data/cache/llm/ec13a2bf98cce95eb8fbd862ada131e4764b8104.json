@@ -1,0 +1,21 @@
+{
+  "key": "ec13a2bf98cce95eb8fbd862ada131e4764b8104",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [
+      "quality_issue"
+    ],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.9,
+    "summary": "买家因商品颜色比图片深申请退款，客服确认在30天窗口内并已发放预付退货标签，同时说明退款时效。",
+    "suggested_answer": "I'm sorry the color wasn't as expected. Since you're within the 30-day window, I've issued a prepaid return label under Your Orders. If you don't have a printer, you can show the QR code at a participating drop-off location, or contact us and we'll help with an alternative. Once the return is scanned, your refund typically posts within 3–5 business days, though some banks may take up to 10. If it hasn't appeared by day 10, reply here and we'll escalate.",
+    "rationale": "Buyer requests a refund due to color mismatch; agent confirms eligibility and provides return/refund steps, so the primary scenario is return_refund with a secondary quality_issue."
+  }
+}

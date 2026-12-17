@@ -1,0 +1,19 @@
+{
+  "key": "f1323f44ae5b83cfbaf2299b2907c2559ad0173b",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 8,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反馈订单显示已送达但门口无包裹，客服已发起承运商调查并承诺48小时内无进展则免费补发。",
+    "suggested_answer": "I'm sorry your package wasn't left at your door. I've opened a carrier investigation for tracking AB57856B. If there's no scan movement within 48 hours, I'll ship a free replacement. I'll keep you updated here on Amazon messages; for security, we don't send order updates to external email addresses.",
+    "rationale": "Buyer reports a delivered-but-missing package and asks the agent to check with the carrier, which is order tracking."
+  }
+}

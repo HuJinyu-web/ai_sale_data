@@ -1,0 +1,13 @@
+{
+  "key": "6e12d0a3d964d28256c9f1dc5baa108e015c0495",
+  "payload": {
+    "customer_says": "The customer reports uneven fading on a textile product, indicating a possible dye lot defect.",
+    "recommended_response": "I'm sorry to hear about the uneven fade. This appears to be a dye lot defect, and I've issued a full refund for your order. I've also reported the batch to our quality control team so we can prevent this from happening again. Thank you for bringing it to our attention.",
+    "key_points": [
+      "判断口径：褪色不均匀属于染色批次缺陷，按质量问题处理。",
+      "处理动作：核实后提供全额退款，并将批次信息上报质检。",
+      "红线：不得要求客户自行承担退货运费或提供额外证明，除非政策另有规定。"
+    ],
+    "confidence": 0.9
+  }
+}

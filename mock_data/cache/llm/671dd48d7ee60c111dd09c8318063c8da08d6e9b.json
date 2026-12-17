@@ -1,0 +1,19 @@
+{
+  "key": "671dd48d7ee60c111dd09c8318063c8da08d6e9b",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 9,
+    "flags": [
+      "order_related",
+      "has_pii"
+    ],
+    "confidence": 0.98,
+    "summary": "买家询问订单物流停滞，客服发起承运商调查并退款加急运费、开启丢件索赔。",
+    "suggested_answer": "I'm sorry your tracking hasn't updated. I've opened a carrier investigation for your package. If there is no movement within 48 hours, I will arrange a free replacement. I've also refunded the expedited shipping fee and filed a lost-parcel claim. If you would prefer a reshipment instead, just reply and I'll set it up.",
+    "rationale": "Buyer asks about stalled tracking; agent handles with carrier investigation, refund, and replacement option."
+  }
+}

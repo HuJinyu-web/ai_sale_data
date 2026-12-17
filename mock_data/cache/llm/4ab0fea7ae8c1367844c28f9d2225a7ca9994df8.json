@@ -1,0 +1,18 @@
+{
+  "key": "4ab0fea7ae8c1367844c28f9d2225a7ca9994df8",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.97,
+    "summary": "买家反映订单物流停滞且预计送达已过，询问包裹去向；客服说明包裹在本地派送站并已退款加急运费、开启丢件索赔。",
+    "suggested_answer": "Thanks for reaching out. I'm sorry your order is delayed. I've checked the tracking and opened a lost-parcel claim with the carrier. I've also refunded the expedited shipping fee. If you'd prefer a reshipment instead of a refund, just reply and I'll arrange it. I'll keep monitoring the case and update you as soon as there's movement.",
+    "rationale": "Buyer's primary issue is stalled tracking and missing delivery, which maps directly to order_tracking."
+  }
+}

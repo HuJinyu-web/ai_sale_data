@@ -1,0 +1,20 @@
+{
+  "key": "d4bd74038a78b3f3e4731b52f764ce1f30c47fbd",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [
+      "order_tracking"
+    ],
+    "sentiment": "positive",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.92,
+    "summary": "买家咨询床品材质是否适合敏感肌及颜色搭配，客服未直接回答材质但提供了尺寸与护理信息，买家表示理解。",
+    "suggested_answer": "Thanks for reaching out! This set is made of microfiber, which is soft and gentle for sensitive skin. For a grey headboard, I'd recommend white, light grey, or a soft blue for a calm, coordinated look. If you'd like, you can share a room photo and I can suggest a color, and I'm happy to send the care guide as well.",
+    "rationale": "Buyer primarily asks about product material for sensitive skin and color recommendation, with order/tracking tokens present but not the main issue."
+  }
+}

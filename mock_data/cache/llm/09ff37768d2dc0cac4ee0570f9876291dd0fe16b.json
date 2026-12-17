@@ -1,0 +1,16 @@
+{
+  "key": "09ff37768d2dc0cac4ee0570f9876291dd0fe16b",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.9,
+    "summary": "买家询问购买后降价是否可补差价，客服转而提供批量报价并安排邮件跟进，买家表示知悉。",
+    "suggested_answer": "Thanks for reaching out! Our standard policy does not include automatic price matching after purchase, but for larger orders like yours our business team can prepare a volume pricing quote. I've asked them to email you a quote within one business day. If you have any other questions in the meantime, just let us know.",
+    "rationale": "Buyer asks about post-purchase price matching, a pricing/promotion question, and the agent responds with a volume quote follow-up."
+  }
+}

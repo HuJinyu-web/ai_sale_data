@@ -1,0 +1,20 @@
+{
+  "key": "a83f43c6002ed2fa6ed2642e6194c6b2e8f4ef29",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [
+      "pricing_promo"
+    ],
+    "sentiment": "negative",
+    "urgency": "high",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家反映订单物流停滞多日且预计送达已过，已支付加急运费，客服查询后安排补发并优先处理。",
+    "suggested_answer": "Hi, thank you for your patience. I understand your frustration with the delayed tracking and the missed delivery estimate. I have confirmed that a replacement has been scheduled to ship today with priority handling, and you will receive tracking information by email. If the original package arrives in the meantime, please let us know so we can assist with the return. We appreciate your understanding and are here if you need anything else.",
+    "rationale": "Buyer's primary issue is stalled tracking and late delivery, with a secondary mention of expedited shipping cost; agent provided a concrete resolution."
+  }
+}

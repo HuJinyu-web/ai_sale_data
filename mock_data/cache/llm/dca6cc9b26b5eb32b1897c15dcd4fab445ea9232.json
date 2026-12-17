@@ -1,0 +1,16 @@
+{
+  "key": "dca6cc9b26b5eb32b1897c15dcd4fab445ea9232",
+  "payload": {
+    "scenario": "pricing_promo",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 7,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问12套批量采购是否有折扣，客服表示业务团队将在一个工作日内邮件报价。",
+    "suggested_answer": "Thank you for your interest in ordering twelve sets for your rental property. Bulk orders of this size qualify for volume pricing, and our business team will email you a formal quote within one business day. If you'd like, you can also share your preferred color or size options so the quote matches your needs exactly. We appreciate your patience and look forward to supporting your project.",
+    "rationale": "Buyer asks about bulk discount pricing, which is a pricing/promo inquiry handled by routing to the business team."
+  }
+}

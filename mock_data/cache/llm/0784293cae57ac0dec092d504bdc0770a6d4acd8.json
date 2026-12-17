@@ -1,0 +1,20 @@
+{
+  "key": "0784293cae57ac0dec092d504bdc0770a6d4acd8",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 7,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.9,
+    "summary": "买家收到错误颜色（炭灰色而非订购色），客服确认为制造缺陷并批准全额退款，买家表示换货也可但要求发货前检查。",
+    "suggested_answer": "Thank you for bringing this to our attention. I'm sorry you received the wrong color. I've processed a full refund for your order and reported the issue to our quality team. Since you mentioned a replacement would be acceptable, I can arrange for a replacement to be sent after inspection, or you may keep the item at no extra cost. Please let me know which you prefer.",
+    "rationale": "Buyer reports wrong color received, which is a quality/fulfillment issue; agent resolves with refund and QC report."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "be32906029201c1b62b7b2c5c931534a35b68786",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "resolved",
+    "quality_score": 6,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问床品材质是否适合敏感肌及洗涤烘干方式，客服回答了尺寸和洗护信息但未直接回答材质问题。",
+    "suggested_answer": "Thank you for your question. This set is made of microfiber, which is soft and gentle on sensitive skin. It is pre-shrunk, machine washable in cold water, and can be tumble dried on low; shrinkage is under 3%. If you have any other questions, please let us know.",
+    "rationale": "Buyer asks product material and care questions; agent partially answers care but misses the material question."
+  }
+}

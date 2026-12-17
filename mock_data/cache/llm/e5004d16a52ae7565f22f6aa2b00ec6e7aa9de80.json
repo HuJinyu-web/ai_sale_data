@@ -1,0 +1,16 @@
+{
+  "key": "e5004d16a52ae7565f22f6aa2b00ec6e7aa9de80",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问被套是否包含枕套，客服未直接回答，仅介绍面料和认证信息。",
+    "suggested_answer": "Thanks for reaching out! The {sku_title} duvet cover set includes matching pillow shams—please check the 'What's Included' section on the product page for the exact quantity. If you need further confirmation, feel free to share the listing link and we'll verify for you.",
+    "rationale": "Buyer asks a product detail question about included pillow shams, but the agent's reply does not address it."
+  }
+}

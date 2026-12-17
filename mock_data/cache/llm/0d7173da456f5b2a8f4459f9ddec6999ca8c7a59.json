@@ -1,0 +1,16 @@
+{
+  "key": "0d7173da456f5b2a8f4459f9ddec6999ca8c7a59",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "unresolved",
+    "quality_score": 3,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家询问遮光窗帘是否适配96英寸窗户及是否含杆，客服答非所问地介绍面料与认证。",
+    "suggested_answer": "Thanks for reaching out! To confirm fit, please check the listed panel dimensions for this curtain style—each panel width and the total coverage are shown on the product page. For a 96-inch window, you would typically need enough panels to cover the width with some fullness. The curtain rod is not included unless the listing explicitly states it is. If you share the exact SKU or listing link, I can help verify the dimensions and what's in the package.",
+    "rationale": "Buyer asks about curtain sizing and rod inclusion, but the agent replies with unrelated fabric details, leaving the question unresolved."
+  }
+}

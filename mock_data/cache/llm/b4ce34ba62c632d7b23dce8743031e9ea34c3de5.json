@@ -1,0 +1,18 @@
+{
+  "key": "b4ce34ba62c632d7b23dce8743031e9ea34c3de5",
+  "payload": {
+    "scenario": "order_tracking",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 9,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.98,
+    "summary": "买家反馈订单显示已送达但门口无包裹，要求联系承运商核查；客服已提交承运商调查并承诺48小时无进展则免费补发。",
+    "suggested_answer": "Hello, I'm sorry to hear your order shows as delivered but no package was left at your door. I've submitted a carrier investigation for your tracking number. If there is no update within 48 hours, I will arrange a free replacement for you. Please keep an eye on your messages for updates. Thank you for your patience.",
+    "rationale": "Buyer reports a delivery discrepancy and asks the agent to check with the carrier, which is a clear order-tracking issue."
+  }
+}

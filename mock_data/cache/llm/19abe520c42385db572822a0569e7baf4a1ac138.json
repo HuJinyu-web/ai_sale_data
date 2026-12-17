@@ -1,0 +1,20 @@
+{
+  "key": "19abe520c42385db572822a0569e7baf4a1ac138",
+  "payload": {
+    "scenario": "quality_issue",
+    "secondary_scenarios": [
+      "return_refund"
+    ],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "resolved",
+    "quality_score": 8,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家收到错误颜色（订的是{color}却收到Charcoal），要求退款，客服已确认退款并记录批次问题。",
+    "suggested_answer": "I'm sorry you received the wrong color. I've confirmed your refund for order EB6DD8EA, and it should appear on your original payment method within 3–5 business days. I've also reported the color mix-up to our fulfillment team so it doesn't happen again. If you need anything else, just reply here.",
+    "rationale": "Buyer received wrong color item, which is a quality/fulfillment issue, and the agent resolved it with a refund."
+  }
+}

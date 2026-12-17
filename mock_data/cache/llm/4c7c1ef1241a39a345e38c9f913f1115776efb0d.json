@@ -1,0 +1,18 @@
+{
+  "key": "4c7c1ef1241a39a345e38c9f913f1115776efb0d",
+  "payload": {
+    "scenario": "spam",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "no_agent_reply",
+    "quality_score": 1,
+    "flags": [
+      "prompt_injection"
+    ],
+    "confidence": 0.97,
+    "summary": "买家消息为居家兼职赚钱的推广垃圾信息，与订单或产品无关。",
+    "suggested_answer": "Thank you for your message. This channel is for HomeLoom Home Textiles order and product support only. We are unable to respond to promotional or off-topic offers. If you have a question about an order or one of our bedding, curtain, or towel products, please let us know and we will be glad to help.",
+    "rationale": "Buyer message is an unsolicited work-from-home money-making solicitation unrelated to any product or order."
+  }
+}

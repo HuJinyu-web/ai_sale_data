@@ -1,0 +1,18 @@
+{
+  "key": "f741f05a35caf26074788fc9756cd4a5f95b2754",
+  "payload": {
+    "scenario": "return_refund",
+    "secondary_scenarios": [],
+    "sentiment": "negative",
+    "urgency": "medium",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [
+      "order_related"
+    ],
+    "confidence": 0.95,
+    "summary": "买家称两周前已退货但未收到退款，客服却回复安排换货并寄回寄标签，未回应退款问题。",
+    "suggested_answer": "Thank you for reaching out. I'm sorry to hear your refund hasn't arrived yet. I can see your return tracking number, and I'll check the return status with our returns team. Once the return is confirmed as received, refunds are typically processed within 3–5 business days to your original payment method. I'll follow up with you as soon as I have an update. If you'd prefer an exchange instead of a refund, please let me know and I can arrange that for you.",
+    "rationale": "Buyer asks about a missing refund for a returned item, which is a return/refund matter; the agent's exchange reply does not address it."
+  }
+}

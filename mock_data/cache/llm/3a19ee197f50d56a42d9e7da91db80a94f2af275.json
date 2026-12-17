@@ -1,0 +1,16 @@
+{
+  "key": "3a19ee197f50d56a42d9e7da91db80a94f2af275",
+  "payload": {
+    "scenario": "product_consult",
+    "secondary_scenarios": [],
+    "sentiment": "neutral",
+    "urgency": "low",
+    "resolution_status": "pending",
+    "quality_score": 4,
+    "flags": [],
+    "confidence": 0.95,
+    "summary": "买家咨询窗帘尺寸差异及洗涤是否缩水，客服未直接回答缩水问题。",
+    "suggested_answer": "Thanks for reaching out! For a 14-inch deep mattress, the Full/Queen set fits mattresses up to 14 inches, while the King set fits up to 15 inches. Regarding washing: our curtains are machine washable in cold water on a gentle cycle and should be line dried; minimal shrinkage may occur, so we recommend following the care guide included with your order. If you'd like, I can also share the full care guide or help you choose a color.",
+    "rationale": "Buyer asks product sizing and care questions; agent reply is incomplete and does not address shrinkage."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "seed": 20261217,
+  "start": "2026-09-18",
+  "days": 90,
+  "threads": 309,
+  "messages": 1197,
+  "products": 40,
+  "buyers": 160,
+  "orders": 520,
+  "ad_daily": 720,
+  "scenarios": {
+    "order_tracking": 26,
+    "return_refund": 18,
+    "quality_issue": 14,
+    "product_consult": 14,
+    "complaint_review": 7,
+    "pricing_promo": 6,
+    "order_change": 5,
+    "stock_availability": 4,
+    "payment_tax": 3,
+    "compliance_cert": 3
+  },
+  "hashes": {
+    "seller.json": "37b107e7775a471e37dfd4de866b1c77c48ec37d30f8fc6d77d776ebcce0bb1f",
+    "products.jsonl": "b056e203b4da4cdc417c3a02f796daf5a3b87b3dbd93a90919596a5c834c2d24",
+    "buyers.jsonl": "ea2999c76bb53fdd4b8a88b336fe3106dd35c806b33d9c9f52921c7e9cbeb59e",
+    "orders.jsonl": "163ae94474590499f8c97fc167ea266785b0f2f27881b0cb30c53063fc061041",
+    "ad_daily.jsonl": "6735bd55c15657d1bb39da14965c6851eab59c1aa7933882218a36fcd4e4def1",
+    "conversations.jsonl": "ed7ee2315907126ee84f0a37aaefabd3004858adbd0b6d4c6594dad23006cb29"
+  },
+  "output": "D:\\ai-sale\\mock_data\\amazon"
+}
